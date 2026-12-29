@@ -187,6 +187,19 @@ for(const r of relationships.filter(r=>isUncertain(r.status)))
   assert(notesForParentLink(r).some(note=>note.kind==='verify'),'Unexplained uncertain parent link: '+r.parent+' > '+r.child);
 for(const u of unions.filter(u=>isUncertain(u.status)))
   assert(notesForPartnerLink(u).some(note=>note.kind==='verify'),'Unexplained uncertain union: '+u.a+' & '+u.b);
+// A task's context and relation metadata must not turn it into somebody else's personal task.
+assert.deepEqual(notesForPerson('johann-ucitel').map(n=>n.id),['teacher-origin']);
+assert.deepEqual(notesForPerson('johanna-walsch').map(n=>n.id),[]);
+assert.deepEqual(notesForPerson('mathias-walsch').map(n=>n.id),[]);
+assert(!notesForPerson('adolf-1872').some(n=>n.id==='johann-identity'));
+assert(notesForParentLink({parent:'jan-1818',child:'adolf-1872'}).some(n=>n.id==='johann-identity'));
+assert(!notesForPerson('matej-duchacek').some(n=>n.id==='anna-duchacek-birth'));
+assert(!notesForPerson('katerina-kovarova').some(n=>n.id==='kovar-house'));
+assert(!notesForPerson('vaclav-kucera-1842').some(n=>n.id==='kucera-archive'));
+assert(notesForPerson('frantisek-1906').some(n=>n.id==='kucera-archive'));
+for(const p of people)
+  assert.deepEqual(notesForPerson(p.id).map(n=>n.id),researchNotes.filter(n=>n.people.includes(p.id)).map(n=>n.id));
+console.log('OK: personal research task scope is explicit; relatives and relationship endpoints do not inherit tasks.');
 assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].color)).size,4,'Evidence colors must differ');
 assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].marker)).size,4,'Evidence symbols must differ');
 console.log('OK: '+researchNotes.length+' specific source-linked research tasks; all explicitly uncertain persons and relationships are covered.');

@@ -26,6 +26,37 @@ function visit(id:string,path:Set<string>){
   for(const r of relationships.filter(r=>r.child===id))visit(r.parent,new Set([...path,id]));
 }
 for(const p of people)visit(p.id,new Set());
-for(const s of sources)if(s.url){const url=new URL(s.url);assert.equal(url.protocol,'https:');assert(['www.familysearch.org','ags.cuzk.cz','www.mza.cz'].includes(url.hostname),'Unapproved external source host');}
+for(const s of sources)if(s.url){const url=new URL(s.url);assert.equal(url.protocol,'https:');assert(['www.familysearch.org','ags.cuzk.cz','www.mza.cz','www.wikitree.com'].includes(url.hostname),'Unapproved external source host');}
 assert(people.find(p=>p.id==='adolf-1905')?.years.includes('1909'),'Conflicting year must remain visible');
 console.log('OK: '+people.length+' persons, '+relationships.length+' parent relationships, '+unions.length+' unions, '+sources.length+' sources; no broken references or ancestry cycles.');
+
+assert(people.find(p=>p.id==='public-root')?.placeholder,'Public root must be anonymous');
+const ancestry=new Set<string>();
+function collect(id:string){if(ancestry.has(id))return;ancestry.add(id);for(const r of relationships.filter(r=>r.child===id))collect(r.parent);}
+collect('public-root');
+for(const id of ['adolf-1934','vera-1940','marie-1930','frantisek-1932','anna-gazdova','tomas-1894','petr-salaj','jan-szalay','vaclav-kucera-st','fabian-sterba'])assert(ancestry.has(id),'Missing connected lineage: '+id);
+assert.equal(unions.find(u=>u.a==='frantisek-1906'&&u.b==='josefa-peterkova')?.date,'29. 4. 1930');
+console.log('OK: both sides of the family connect to the anonymous public root.');
+const {layout,groups,CARD_W,CARD_H}=await import('../src/graph.ts');
+for(const group of groups){
+  for(const hypotheses of [true,false]){
+    const graph=layout(group.roots,10,hypotheses);
+    const ids=new Set(graph.nodes.map(n=>n.person.id));
+    assert.equal(ids.size,graph.nodes.length,'Duplicate graph node: '+group.id);
+    for(const n of graph.nodes){
+      for(const m of graph.nodes){
+        if(n===m)continue;
+        assert(Math.abs(n.y-m.y)>=CARD_H||Math.abs(n.x-m.x)>=CARD_W,'Overlap '+n.person.id+' '+m.person.id);
+      }
+    }
+    for(const edge of graph.edges){
+      const parent=graph.nodes.find(n=>n.person.id===edge.parent)!;
+      const child=graph.nodes.find(n=>n.person.id===edge.child)!;
+      assert(parent.y<child.y,'Parent below child: '+edge.parent+' '+edge.child);
+      if(!hypotheses)assert(!['uncertain','probable'].includes(edge.status));
+    }
+  }
+}
+const full=layout(['public-root'],10,true);
+assert.equal(full.nodes.length,people.length,'A person is missing from complete graph');
+console.log('OK: '+full.nodes.length+' graph nodes, all persons visible, both lines connected, no card overlaps.');

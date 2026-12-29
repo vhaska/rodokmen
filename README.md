@@ -17,7 +17,7 @@ npm run build
 - `src/model.ts` – typy a čtyři stupně kvality důkazu.
 - `scripts/validate.mts` – unikátní ID, úplnost odkazů, cykly a základní kontrola veřejných pramenů.
 
-Výchozí veřejná data byla přepsána z rodinných soupisů z 26.–27. 12. 2026: Rodokmen Ducháčkových a Haškových, Rodokmen Salajových z Hut a souhrnný rodokmen. Přepis nenahrazuje nezávislé nové ověření matriky. Nejisté identifikace zůstávají hypotézami. U některých slovenských záznamů máme film a signaturu, ne přesný odkaz; odkazy nevymýšlíme. Rodinné dokumenty zůstávají v soukromém archivu. Nepřidávejte do veřejného GitHubu údaje žijících osob ani soukromé skeny; veřejný repozitář a jeho historie nejsou bezpečné úložiště.
+Výchozí veřejná data byla přepsána z rodinných soupisů z 26.–28. 12. 2026: Rodokmen Ducháčkových a Haškových, Rodokmen Salajových z Hut a souhrnný rodokmen. Přepis nenahrazuje nezávislé nové ověření matriky. Nejisté identifikace zůstávají hypotézami. U některých slovenských záznamů máme film a signaturu, ne přesný odkaz; odkazy nevymýšlíme. Rodinné dokumenty zůstávají v soukromém archivu. Nepřidávejte do veřejného GitHubu údaje žijících osob ani soukromé skeny; veřejný repozitář a jeho historie nejsou bezpečné úložiště.
 
 Export GEDCOM zachovává odhady a sporné události v poznámkách. Jiné genealogické programy nemusí zachovat všechny poznámky nebo úroveň jistoty; před importem do jiného rodokmenu data zkontrolujte.
 
@@ -33,4 +33,7 @@ Workflow je v `.github/workflows/pages.yml`; automaticky sestaví a nasadí po p
 
 ## Omezení
 
-Veřejný graf začíná u historických, zpravidla již zemřelých příbuzných, nikoliv u žijících osob. Mateřská a otcovská větev jsou proto oddělené. Archivní odkazy mohou vyžadovat přihlášení či návštěvu archivu. Graf má vrstvené automatické rozložení, není přímým editorem Draw.io. Data se mění v TypeScriptu, například přidáním nového pramene a nové rodičovské vazby.
+Veřejný graf spojuje obě strany přes anonymní uzly výchozí osoby, matky a otce. Jména a data žijících příbuzných nejsou veřejná. Export GEDCOM anonymní spojovací uzly vynechává. Samostatný filtr umožňuje prozkoumat každou větev. Archivní odkazy mohou vyžadovat přihlášení či návštěvu archivu. Graf má stromové rozložení zachovávající rodinné skupiny, není přímým editorem Draw.io. Data se mění v TypeScriptu, například přidáním nového pramene a nové rodičovské vazby.
+
+## Pravidelná aktualizace
+Nové genealogické nálezy přidávat do dat se zdrojem, přesným datem či viditelným odhadem, druhem důkazu a nejistotami. Návaznost obou stran a integritu pramenů kontroluje test.

@@ -35,3 +35,10 @@ export function lifeDates(p:Pick<Person,'years'>):string {
   const value=p.years.trim();
   return /^(?:(?:nar\.|křest|asi)\s+)?\d{4}(?:\s*\/\s*\d{4})?(?:\s*[–-]\s*(?:(?:před|asi)\s+)?\d{4})?$/.test(value)?value:'';
 }
+
+/** Display existing life dates next to a person's name without treating archival mentions as life dates. */
+export function nameWithLifeDates(p:Pick<Person,'name'|'years'>|undefined):string {
+  if(!p)return '';
+  const dates=lifeDates(p);
+  return dates?p.name+' ('+dates+')':p.name;
+}

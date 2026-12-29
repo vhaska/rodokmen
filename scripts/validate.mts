@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {existsSync,readdirSync} from 'node:fs';
 import { people, sources, relationships, unions } from '../src/data.ts';
-import { lifeDates } from '../src/model.ts';
+import { lifeDates, nameWithLifeDates } from '../src/model.ts';
 const personIds = new Set(people.map(p=>p.id));
 const sourceIds = new Set(sources.map(s=>s.id));
 assert.equal(personIds.size, people.length, 'Duplicate person id');
@@ -203,3 +203,10 @@ console.log('OK: personal research task scope is explicit; relatives and relatio
 assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].color)).size,4,'Evidence colors must differ');
 assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].marker)).size,4,'Evidence symbols must differ');
 console.log('OK: '+researchNotes.length+' specific source-linked research tasks; all explicitly uncertain persons and relationships are covered.');
+
+// Names show only life dates from the existing record, never the date of an archival mention.
+assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1872')), 'Adolf Haške (1872–1941)');
+assert.equal(nameWithLifeDates(people.find(p=>p.id==='johann-ucitel')), 'Johann Haschke');
+assert.equal(nameWithLifeDates(people.find(p=>p.id==='josef-1847')), 'Josef Ducháček (nar. 1847)');
+assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1905')), 'Adolf Haške (1905 / 1909–1937)');
+assert.equal(nameWithLifeDates(undefined), '');

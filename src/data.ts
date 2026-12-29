@@ -1,7 +1,8 @@
-import type { Person, Relationship, Union, Source, Confidence } from './model';
+import type { Person, Relationship, Union, Source, Confidence } from './model.ts';
+import {evidence} from './evidence.ts';
 const fs = (id:string, title:string, reference:string, description:string, ark:string, type:Source['type']='register'):Source => ({id,title,reference,description,archive:'FamilySearch',url:'https://www.familysearch.org/ark:/61903/3:1:'+ark,type});
 const s = (id:string,title:string,archive:string,reference:string,description:string,type:Source['type']='register',url?:string):Source => ({id,title,archive,reference,description,type,url});
-export const sources: Source[] = [
+const sourceBase: Source[] = [
   s('H1','Rodný list Adolfa (1934)','Rodinný archiv','Rodinný doklad, přepis v soupisu z 27. 12. 2026','Uvádí narození otce Adolfa 11. 5. 1905 a jeho rodiče Adolfa a Františku. Soukromý sken není publikován.','family'),
   s('H2','Rodinný náhrobek Haškových','Rodinný archiv','Fotografie náhrobku','Uvádí u mladšího Adolfa rok 1909, v rozporu s H1; dále data Adolfa staršího, Františky, Adolfa 1934 a Věry.','family'),
   fs('H3','Narození a křest Adolfa Haške','Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek','10. 12. 1872. Jan, pololáník, syn učitele Jana Haške ve Skleném č. 16 a Johany Válšové; matka Terezie Meisl.','3QS7-L9S1-V94X?i=38'),
@@ -15,7 +16,7 @@ export const sources: Source[] = [
   fs('D6','Sňatek Daniela a Anny Ducháčkových','Snímek 24, poslední řádek','22. 7. 1799. Daniel asi 23 let, Anna asi 25 let, dcera Matěje domkáře č. 66.','3QS7-L9S1-J2V5?i=23'),
   fs('D7','Křest Daniela Ducháčka','Snímek 20, strana 35, první zápis 1776 vpravo','2. 1. 1776. Rodiče Jakub, domkář č. 86, a Marina (nejisté čtení).','3QS7-L9S1-J46Q?i=19'),
   fs('D8','Jmenný rejstřík křtů 1670–1834','M-20 5592, snímek 19','Pomocný pramen; vlastní matrika D7 má vyšší důkazní váhu.','3QS7-99S1-JSKV?i=18','index'),
-  s('S1','Sňatek Petra Salaje a Veroniky Kuraňové','FamilySearch','Huty, sv. 288, film 004945131, zápis č. 4','30. 1. 1871. Petrus Szalay, 26 let, Huty č. 64; Veronica Kurany, 17 let, Malé Borové č. 24; oba svobodní a římskokatolického vyznání. Svědci Adamus Gajdos a Adamus Jurovcsin (čtení nejisté), trojí ohlášky, poznámka o pěším pluku patrně č. 70 a 7. rotě. Jméno Paulus v jiném záznamu 1870 označuje svědka, nikoliv tohoto ženicha. Přesný odkaz zatím není evidován.'),
+  s('S1','Sňatek Petra Salaje a Veroniky Kuraňové','FamilySearch','Huty, sv. 288, film 004945131, zápis č. 4','30. 1. 1871. Petrus Szalay, 26 let, Huty č. 64; Veronica Kurany, 17 let, Malé Borové č. 24; oba svobodní a římskokatolického vyznání. Svědci Adamus Gajdos a Adamus Jurovcsin (čtení nejisté), trojí ohlášky, poznámka o pěším pluku patrně č. 70 a 7. rotě. Jméno Paulus v jiném záznamu 1870 označuje svědka, nikoliv tohoto ženicha. Přesný odkaz na konkrétní snímek zatím není evidován; odkaz vede na celý film.'),
   s('S2','Křest Pétera Szalaye','FamilySearch','Huty, sv. 288, film 004945130','19. 3. 1845. Rodiče János Szalay a Mária Piszon, římskokatolíci. Kmotři pravděpodobně Tholt László a Mária Vakanová; farář Szurmay János. Totožnost s ženichem 1871 velmi pravděpodobná.'),
   s('S3','Křest Tomáše Salaje','FamilySearch','Huty, sv. 289, film 004945131, zápis č. 51','Narozen 21. 12. 1894, křest 23. 12. 1894, Huty č. 59. Rodiče Petrus Szalay, sklenář, a Veronica Kuran, prostého stavu; římskokatolíci. Kmotři Petrus Mikula, sklenář v Hutech, a Catharina Szalay (patrně Novoť); jejich příbuznost nedoložena. Přípis: sňatek s vdovou Annou (patrně Fuzia, dříve čteno Jurina) 15. 5. 1923 v Hutech; rodné příjmení neuvádí.'),
   s('S4','Rodinné matriční doklady Salajových a Kučerových','Rodinný archiv','Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026','Marie 1930 a František 1932, jejich rodiče, sňatek v Lutíně 1956 a data úmrtí. Soukromé skeny nejsou publikovány.','family'),
@@ -35,6 +36,7 @@ export const sources: Source[] = [
   s('M5','Vítějeves – císařský povinný otisk III','ČÚZK','1839','Územní kontext.','map','https://ags.cuzk.cz/archiv/openmap.html?typ=cioc&idrastru=B2_a_6C_8619-1_3'),
   s('M6','Sklené – indikační skica, čp. 16','Moravský zemský archiv','MZA D9, 1835, sign. 0579, MOR057918350','Čp. 16, stavební parcela 42. Není prokázáno, že šlo o školu nebo vlastnictví Haškových.','map','https://www.mza.cz/indikacniskici/skica/detail/MOR057918350')
 ];
+export const sources:Source[]=sourceBase.map(source=>({...source,...evidence[source.id]}));
 const p = (id: string,name:string,branch:Person['branch'],sex:Person['sex'],years:string,place:string,status:Confidence,summary:string,src:string[],occupation?:string,events?:Person['events']):Person=>({id,name,branch,sex,years,place,status,summary,sources:src,occupation,events});
 const e = (label:string,date:string,sources:string[],place?:string,note?:string)=>({label,date,sources,place,note});
 export const people:Person[]=[

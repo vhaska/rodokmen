@@ -8,7 +8,9 @@ export type Person = {
 };
 export type Relationship = { parent: string; child: string; status: Confidence; sources: string[]; note?: string };
 export type Union = { a: string; b: string; date?: string; status: Confidence; sources: string[]; note?: string };
-export type Source = { id: string; title: string; archive: string; reference: string; description: string; url?: string; type: 'register' | 'family' | 'map' | 'index' };
+export type SourceLinkKind = 'record' | 'film' | 'inventory' | 'map' | 'profile';
+export type SourceExcerpt = { file:string; caption:string };
+export type Source = { id: string; title: string; archive: string; reference: string; description: string; url?: string; linkKind?: SourceLinkKind; excerpts?: SourceExcerpt[]; type: 'register' | 'family' | 'map' | 'index' };
 export const branches: Record<Branch, {name:string;color:string}> = {
   haska:{name:'Haškovi',color:'#376b75'}, duchacek:{name:'Ducháčkovi',color:'#9b694c'},
   salaj:{name:'Salajovi',color:'#7a678f'}, kucera:{name:'Kučerovi a Peterkovi',color:'#74834a'},

@@ -37,3 +37,7 @@ Veřejný graf spojuje obě strany přes anonymní uzly výchozí osoby, matky a
 
 ## Pravidelná aktualizace
 Nové genealogické nálezy přidávat do dat se zdrojem, přesným datem či viditelným odhadem, druhem důkazu a nejistotami. Návaznost obou stran a integritu pramenů kontroluje test.
+
+### Evidence and archival excerpts
+
+Every source keeps its archive, reference, research notes and (where known) a direct, accurately labelled record, film, inventory, map or secondary-profile link. In person details, source references on events and relationships scroll to the associated evidence. Public historical scans are cropped from the existing research archive and stored in `public/evidence/`; click a thumbnail to open the full-size excerpt. Add new image metadata in `src/evidence.ts`. Preserve uncertainty, source IDs and exact archive references; distinguish film links from exact image permalinks. Private family documents and living persons' identifying details are not published. Run `npm test` before updating the repository.

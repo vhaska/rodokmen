@@ -1,5 +1,5 @@
 import { people, relationships, unions } from './data.ts';
-import type { Person, Relationship } from './model.ts';
+import type { Person, Relationship, Union } from './model.ts';
 export const CARD_W=230, CARD_H=99;
 const GAP=70, ROW=175;
 export type Positioned = {person:Person;x:number;y:number;depth:number};
@@ -73,12 +73,12 @@ export function layout(roots:string[],depthLimit:number,showHypotheses:boolean){
 }
 export function normalize(q:string){return q.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
 export function matchPerson(p:Person,q:string){return normalize([p.name,p.years,p.place,p.occupation,p.summary,...(p.aliases||[])].join(' ')).includes(normalize(q))}
-export function related(p:Person):{relation:string;person:Person;edge?:Relationship}[]{
- const result:{relation:string;person:Person;edge?:Relationship}[]=[];
+export function related(p:Person):{relation:string;person:Person;edge?:Relationship;union?:Union;sharedParentEdge?:Relationship}[]{
+ const result:{relation:string;person:Person;edge?:Relationship;union?:Union;sharedParentEdge?:Relationship}[]=[];
  const seen=new Set<string>([p.id]);
  for(const r of parentsOf(p.id)){const person=byId.get(r.parent);if(person){result.push({relation:'Rodič',person,edge:r});seen.add(person.id)}}
- for(const u of partnersOf(p.id)){const person=byId.get(u.a===p.id?u.b:u.a);if(person){result.push({relation:'Partner / partnerka',person});seen.add(person.id)}}
+ for(const u of partnersOf(p.id)){const person=byId.get(u.a===p.id?u.b:u.a);if(person){result.push({relation:'Partner / partnerka',person,union:u});seen.add(person.id)}}
  for(const r of childrenOf(p.id)){const person=byId.get(r.child);if(person){result.push({relation:'Dítě',person,edge:r});seen.add(person.id)}}
- for(const par of parentsOf(p.id))for(const r of childrenOf(par.parent)){const person=byId.get(r.child);if(person&&!seen.has(person.id)){result.push({relation:'Sourozenec / polosourozenec',person,edge:r});seen.add(person.id)}}
+ for(const par of parentsOf(p.id))for(const r of childrenOf(par.parent)){const person=byId.get(r.child);if(person&&!seen.has(person.id)){result.push({relation:'Sourozenec / polosourozenec',person,edge:r,sharedParentEdge:par});seen.add(person.id)}}
  return result;
 }

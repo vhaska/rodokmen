@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {existsSync,readdirSync} from 'node:fs';
 import { people, sources, relationships, unions } from '../src/data.ts';
 import { lifeDates } from '../src/model.ts';
 const personIds = new Set(people.map(p=>p.id));
@@ -27,7 +28,7 @@ function visit(id:string,path:Set<string>){
   for(const r of relationships.filter(r=>r.child===id))visit(r.parent,new Set([...path,id]));
 }
 for(const p of people)visit(p.id,new Set());
-for(const s of sources)if(s.url){const url=new URL(s.url);assert.equal(url.protocol,'https:');assert(['www.familysearch.org','ags.cuzk.cz','www.mza.cz','www.wikitree.com'].includes(url.hostname),'Unapproved external source host');}
+for(const s of sources)if(s.url){const url=new URL(s.url);assert.equal(url.protocol,'https:');assert(['www.familysearch.org','ags.cuzk.cz','www.mza.cz','www.wikitree.com','www.minv.sk'].includes(url.hostname),'Unapproved external source host');}
 assert(people.find(p=>p.id==='adolf-1905')?.years.includes('1909'),'Conflicting year must remain visible');
 console.log('OK: '+people.length+' persons, '+relationships.length+' parent relationships, '+unions.length+' unions, '+sources.length+' sources; no broken references or ancestry cycles.');
 
@@ -76,3 +77,19 @@ assert.equal(lifeDates(people.find(p=>p.id==='adolf-1905')!),'1905 / 1909–1937
 assert.equal(lifeDates(people.find(p=>p.id==='jan-szalay')!),'asi 1799–1800');
 assert.equal(lifeDates(people.find(p=>p.id==='vaclav-kucera-1842')!),'1842 – před 1896');
 console.log('OK: compact life-date labels exclude archival evidence dates; detailed notes preserved.');
+
+const excerptFiles=new Set<string>();
+for(const s of sources){
+  if(s.linkKind)assert(s.url,'Link kind without URL: '+s.id);
+  if(s.linkKind==='film')assert(s.url?.includes('/search/film/'),'Film must not be presented as a record: '+s.id);
+  if(s.linkKind==='record')assert(s.url?.includes('/ark:/'),'Record must have exact archive identifier: '+s.id);
+  if(s.type==='family')assert(!s.excerpts?.length,'Private family material must not be published: '+s.id);
+  for(const excerpt of s.excerpts||[]){
+    assert(excerpt.caption.trim(),'Missing excerpt caption: '+s.id);
+    assert(new RegExp('^'+s.id+'-[a-z]+\\.webp$').test(excerpt.file),'Invalid excerpt filename: '+excerpt.file);
+    assert(!excerptFiles.has(excerpt.file),'Duplicate excerpt: '+excerpt.file);excerptFiles.add(excerpt.file);
+    assert(existsSync(new URL('../public/evidence/'+excerpt.file,import.meta.url)),'Missing excerpt file: '+excerpt.file);
+  }
+}
+assert.deepEqual([...excerptFiles].sort(),readdirSync(new URL('../public/evidence/',import.meta.url)).sort(),'Orphaned or missing public excerpts');
+console.log('OK: '+excerptFiles.size+' archival excerpts across '+sources.filter(s=>s.excerpts?.length).length+' sources; no private scans, all local image files present.');

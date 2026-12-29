@@ -20,7 +20,7 @@ function PersonNode({data}:NodeProps<GraphNode>){
 }
 const nodeTypes={person:PersonNode};
 const fitOptions={padding:{top:'22px',bottom:'24px',left:'24px',right:'24px'},maxZoom:1.15} as const;
-function Graph({data,selected,onSelect}:{data:ReturnType<typeof layout>;selected:string;onSelect:(id:string)=>void}){
+function Graph({data,selected,onSelect,theme}:{theme:'light'|'dark';data:ReturnType<typeof layout>;selected:string;onSelect:(id:string)=>void}){
  const rf=useReactFlow();
  const surface=useRef<HTMLDivElement>(null);
  const nodes:GraphNode[]=useMemo(()=>data.nodes.map(n=>({id:n.person.id,type:'person',position:{x:n.x,y:n.y},data:{person:n.person,selected:n.person.id===selected,onSelect:()=>onSelect(n.person.id)},draggable:false,selectable:true,style:{width:CARD_W,height:CARD_H}})),[data,selected,onSelect]);
@@ -30,13 +30,13 @@ function Graph({data,selected,onSelect}:{data:ReturnType<typeof layout>;selected
  return [...parentEdges,...partnerEdges];
  },[data]);
  useEffect(()=>{let frame=0;const fit=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>rf.fitView({...fitOptions,duration:200}))};fit();const observer=new ResizeObserver(fit);if(surface.current)observer.observe(surface.current);return()=>{observer.disconnect();cancelAnimationFrame(frame)}},[data,rf]);
- return <div ref={surface} className="graph-surface"><ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodeClick={(_,n)=>onSelect(n.id)} fitView fitViewOptions={fitOptions} minZoom={.12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
+ return <div ref={surface} className="graph-surface"><ReactFlow colorMode={theme} nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodeClick={(_,n)=>onSelect(n.id)} fitView fitViewOptions={fitOptions} minZoom={.12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
  <Background variant={BackgroundVariant.Dots} gap={21} size={1} color="var(--dots)"/>
  <Controls position="bottom-left" showInteractive={false}/>
- <MiniMap position="bottom-right" pannable zoomable nodeColor={n=>evidenceStroke((n.data as GraphNode['data']).person.status)} maskColor="var(--minimap-mask)" style={{width:130,height:90}}/>
+ <MiniMap bgColor="var(--surface)" position="bottom-right" pannable zoomable nodeColor={n=>evidenceStroke((n.data as GraphNode['data']).person.status)} maskColor="var(--minimap-mask)" style={{width:130,height:90}}/>
  </ReactFlow></div>
 }
-export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShowDetails}:{controller:TreeViewController;details:boolean;onPersonSelect:(id:string)=>void;onGroupSelect:(id:string)=>void;onShowDetails:()=>void}){
+export function TreeView({theme,controller,details,onPersonSelect,onGroupSelect,onShowDetails}:{theme:'light'|'dark';controller:TreeViewController;details:boolean;onPersonSelect:(id:string)=>void;onGroupSelect:(id:string)=>void;onShowDetails:()=>void}){
  const {state,graph,selectedId:selected,canGoBack,goBack,setDepth}=controller;
  const {group,focusId:focus,depth}=state;
  const [exportOpen,setExportOpen]=useState(false);
@@ -72,6 +72,6 @@ export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShow
   <div className="export-wrap"><button className="toolbar-btn tool-icon" title="Export" aria-label="Export" aria-expanded={exportOpen} onClick={()=>{setExportOpen(!exportOpen);setLegendOpen(false)}}><Download size={16}/></button>{exportOpen&&<div className="export-menu"><button onClick={()=>{download('rodokmen.ged',gedcom(),'text/plain;charset=utf-8');setExportOpen(false)}}>Celý rodokmen · GEDCOM</button><button onClick={()=>{download('rodokmen.svg',graphSvg(graph.nodes,graph.edges),'image/svg+xml');setExportOpen(false)}}>Viditelný graf · SVG</button></div>}</div>
   {!details&&<button className="toolbar-btn tool-icon" title="Zobrazit detail" aria-label="Zobrazit detail" onClick={onShowDetails}><PanelRightOpen size={17}/></button>}
  </div>
- <div className="graph-content"><ReactFlowProvider key={group+":"+focus}><Graph data={graph} selected={selected} onSelect={onPersonSelect}/></ReactFlowProvider></div>
+ <div className="graph-content"><ReactFlowProvider key={group+":"+focus}><Graph theme={theme} data={graph} selected={selected} onSelect={onPersonSelect}/></ReactFlowProvider></div>
  </section>;
 }

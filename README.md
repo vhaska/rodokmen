@@ -28,6 +28,10 @@ Export GEDCOM zachovává odhady a sporné události v poznámkách. Jiné genea
 
 Kliknutí na libovolné jméno v grafu, ve vyhledávání nebo v detailu jiné osoby přepne kořen na vybranou osobu a zobrazí všechny její přímé předky (nikoli předky manžela/manželky, sourozence ani potomky). Detail s prameny zůstává dostupný a lze jej skrýt. Kompaktní nabídka rodové větve zahrnuje volby Po matce, Po otci, čtyři samostatné prarodiče i další rodové linie. Dvě úzké lišty ponechávají prostor grafu; legenda je dostupná pod ikonou i, nikoli trvale přes plátno. Detail osoby lze skrýt a znovu otevřít. Zpět vrací předchozí zobrazení včetně nastavení počtu generací; přepínání rodových větví a Celý rodokmen vrátí širší pohled. Odkaz `#osoba/frantisek-1932` otevře konkrétní osobní větev i po obnovení stránky. Neexistující ID bezpečně zobrazí výchozí rodokmen. Filtr generací mění pouze pohled, nikoliv zdrojová data. Nejisté a pravděpodobné vazby se vždy zobrazují, s odpovídajícím označením v detailu.
 
+## Vzhled
+
+Tmavý režim je výchozí. Ikona slunce/měsíce v horní liště přepíná světlý a tmavý vzhled včetně grafu, mapky, detailů a ostatních sekcí; volba se uloží v prohlížeči. Barvy důkazů a rodových větví zůstávají odlišitelné v obou režimech. SVG export zůstává světlý pro snadný tisk.
+
 ## GitHub Pages
 
 1. V repozitáři otevřete Settings → Pages → Build and deployment → Source: **GitHub Actions**.

@@ -34,7 +34,7 @@ function Graph({data,selected,onSelect}:{data:ReturnType<typeof layout>;selected
 const sourceLabels:Record<NonNullable<Source['linkKind']>,string>={
  record:'Otevřít matriční snímek',film:'Otevřít celý mikrofilm',inventory:'Otevřít inventář matrik',map:'Otevřít archivní mapu',profile:'Otevřít profil / vodítko'
 };
-const sourceNotes:Partial<Record<NonNullable<Source['linkKind']>,string>>>={
+const sourceNotes:Partial<Record<NonNullable<Source['linkKind']>,string>>={
  film:'Odkaz vede na celý mikrofilm, nikoli přímo na záznam.',inventory:'Odkaz vede na archivní inventář, nikoli na snímek matriky.',profile:'Sekundární vodítko, ne důkaz z matriky.'
 };
 function SourceRefs({ids}:{ids:string[]}){

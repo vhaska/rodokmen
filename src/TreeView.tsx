@@ -51,17 +51,19 @@ export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShow
   document.addEventListener('pointerdown',dismiss);document.addEventListener('keydown',escape);
   return()=>{document.removeEventListener('pointerdown',dismiss);document.removeEventListener('keydown',escape)};
  },[]);
+ const groupLabel=groups.find(g=>g.id===group)?.label||'Celý rodokmen';
+ const compactGroupLabels:Record<string,string>={'all':'Celý strom','maternal-grandfather':'Děda · matka','maternal-grandmother':'Babi · matka','paternal-grandfather':'Děda · otec','paternal-grandmother':'Babi · otec','salaj':'Salajovi','gazda':'Gazdovi','kucera':'Kučerovi','tomas':'Tomáš Salaj'};
  const branchOption=(g:(typeof groups)[number])=><option key={g.id} value={g.id}>{g.directOnly?g.label+' · '+g.subtitle:g.label}</option>;
  return <section className="tree-main" aria-label="Rodokmen">
  <div className="graph-toolbar" role="toolbar" aria-label="Ovládání rodokmenu">
   <button className="toolbar-btn tool-icon back-btn" disabled={!canGoBack} onClick={goBack} title="Předchozí zobrazení" aria-label="Zpět"><ArrowLeft size={17}/></button>
-  <label className="branch-select" title="Vyberte rodovou větev"><GitFork size={16}/><select aria-label="Rodová větev" value={focus?"person":group} onChange={e=>onGroupSelect(e.target.value)}>
+  <label className="branch-select" title="Vyberte rodovou větev"><GitFork size={16}/><span className="branch-label" aria-hidden="true"><span className="branch-label-full">{focus?"Osobní větev":groupLabel}</span><span className="branch-label-short">{focus?"Osobní větev":compactGroupLabels[group]||groupLabel}</span></span><ChevronDown size={13}/><select aria-label="Rodová větev" value={focus?"person":group} onChange={e=>onGroupSelect(e.target.value)}>
    {focus&&<option value="person" disabled>Osobní větev</option>}
    <optgroup label="Rodiče">{groups.slice(0,3).map(branchOption)}</optgroup>
    <optgroup label="Prarodiče">{groups.filter(g=>g.directOnly).map(branchOption)}</optgroup>
    <optgroup label="Další rodové linie">{groups.slice(7).map(branchOption)}</optgroup>
-  </select><ChevronDown size={13}/></label>
-  <label className="depth-select"><Layers size={15}/><select aria-label="Počet generací" value={depth} onChange={e=>setDepth(Number(e.target.value))}><option value={2}>3 generace</option><option value={3}>4 generace</option><option value={4}>5 generací</option><option value={6}>7 generací</option><option value={ALL_GENERATIONS}>Všechny generace</option></select></label>
+  </select></label>
+  <label className="depth-select"><Layers size={15}/><select aria-label="Počet generací" value={depth} onChange={e=>setDepth(Number(e.target.value))}><option value={2}>3 generace</option><option value={3}>4 generace</option><option value={4}>5 generací</option><option value={6}>7 generací</option><option value={ALL_GENERATIONS}>Všechny gen.</option></select></label>
   <span className="toolbar-stats" title="Počet osob a generací ve viditelné větvi">{graph.nodes.filter(n=>!n.person.placeholder).length} osob · {graph.nodes.length?graph.maxDepth+1:0} gen.</span>
   <div className="toolbar-spacer"/>
   <div className="legend-wrap"><button className={'toolbar-btn tool-icon '+(legendOpen?'pressed':'')} title="Legenda a ovládání plátna" aria-label="Legenda a ovládání plátna" aria-expanded={legendOpen} onClick={()=>{setLegendOpen(!legendOpen);setExportOpen(false)}}><Info size={16}/></button>

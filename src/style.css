@@ -145,7 +145,7 @@
 .detail-section{padding:13px 13px}
 @media(max-width:1250px){.main-nav button{padding:0 8px}.main-nav button svg{display:block}.toolbar-stats{display:none}}
 @media(max-width:960px){.topbar{height:46px}.main-nav{top:45px;margin:0}.main-nav button{height:42px;padding:0 7px}.detail-panel{width:300px}}
-@media(max-width:760px){.graph-toolbar{padding:5px 6px;gap:4px}.graph-toolbar .branch-select{flex:1;width:auto}.graph-toolbar .depth-select{width:130px}.graph-toolbar .branch-select>svg:first-child,.graph-toolbar .depth-select>svg{display:none}.graph-toolbar .branch-select,.graph-toolbar .depth-select{padding:5px 6px;font-size:11px}.graph-toolbar .tool-icon{width:31px;min-width:31px;height:33px}.toolbar-spacer{display:none}}
+@media(max-width:760px){.graph-toolbar{padding:5px 6px;gap:4px}.graph-toolbar .branch-select{flex:1;width:auto}.graph-toolbar .depth-select{width:113px}.graph-toolbar .branch-select>svg:first-child,.graph-toolbar .depth-select>svg{display:none}.graph-toolbar .branch-select,.graph-toolbar .depth-select{padding:5px 6px;font-size:11px}.graph-toolbar .tool-icon{width:31px;min-width:31px;height:33px}.toolbar-spacer{display:none}}
 @media(max-width:680px){
  .app{height:100dvh;min-height:0;overflow:hidden}
  .topbar{position:relative;padding:0 8px;gap:7px}
@@ -165,3 +165,13 @@
 @media(max-width:370px){.graph-toolbar .depth-select{width:102px}.graph-toolbar .tool-icon{width:29px;min-width:29px}.graph-toolbar{gap:3px;padding-inline:5px}.graph-toolbar .graph-legend{right:-45px}}
 
 .graph-surface{width:100%;height:100%}
+
+/* The selected branch stays readable without losing full names in the native menu. */
+.graph-toolbar .branch-select{position:relative;cursor:pointer}
+.graph-toolbar .branch-select select{position:absolute;inset:0;opacity:0;height:100%;width:100%;appearance:auto;cursor:pointer}
+.graph-toolbar .branch-select:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.branch-label{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.branch-label-full,.branch-label-short{overflow:hidden;text-overflow:ellipsis}
+.branch-label-full{display:block}
+.branch-label-short{display:none}
+@media(max-width:760px){.branch-label-full{display:none}.branch-label-short{display:block}}

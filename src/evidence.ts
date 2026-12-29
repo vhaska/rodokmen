@@ -7,6 +7,7 @@ const record=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'record',
 const film=(id:string,...excerpts:SourceExcerpt[]):Partial<Source>=>({url:'https://www.familysearch.org/search/film/'+id,linkKind:'film',excerpts});
 const map=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'map',excerpts});
 export const evidence:Record<string,Partial<Source>>={
+ K1:{excerpts:[img('K1-par','Snoubenci, rodiče a původ obou rodin'),img('K1-data','Data narození a ohlášky')]},
  H3:record(img('H3-detail','Křest Adolfa 1872 - výřez zápisu s rodiči')),
  H4:record(img('H4-detail','Oddací záznam z roku 1860 - ženich, nevěsta a rodinné údaje')),
  H5:record(img('H5-detail','Křest Johanna Antona 1818 - zápis vpravo')),

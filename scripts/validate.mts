@@ -93,3 +93,72 @@ for(const s of sources){
 }
 assert.deepEqual([...excerptFiles].sort(),readdirSync(new URL('../public/evidence/',import.meta.url)).sort(),'Orphaned or missing public excerpts');
 console.log('OK: '+excerptFiles.size+' archival excerpts across '+sources.filter(s=>s.excerpts?.length).length+' sources; no private scans, all local image files present.');
+
+// A focused view is exactly a pedigree, independent of global branch labels.
+const { ALL_GENERATIONS, groupView, personView, rootIds, visibleGraph, viewFromHash, viewHash, restoreView } = await import('../src/treeView.ts');
+function expectedAncestors(id: string, depth: number) {
+  const found = new Set([id]);
+  const queue = [{ id, depth: 0 }];
+  // Shortest path wins when a direct ancestor appears in more than one generation.
+  for (const curr of queue) {
+    if (curr.depth >= depth) continue;
+    for (const edge of relationships.filter(r => r.child === curr.id)) {
+      if (!found.has(edge.parent)) {
+        found.add(edge.parent);
+        queue.push({ id: edge.parent, depth: curr.depth+1 });
+      }
+    }
+  }
+  return found;
+}
+const baseView = groupView();
+for (const person of people) {
+  {
+    const focus = personView(groupView(), person.id);
+    assert.equal(focus.depth, ALL_GENERATIONS);
+    assert.deepEqual(rootIds(focus), [person.id]);
+    assert.deepEqual(viewFromHash(viewHash(focus)), focus);
+    for (const depth of [2,3,4,6,ALL_GENERATIONS]) {
+      const shown = visibleGraph({...focus,depth});
+      const ids = new Set(shown.nodes.map(n => n.person.id));
+      assert.deepEqual(ids, expectedAncestors(person.id, depth === ALL_GENERATIONS ? Infinity : depth), 'Wrong visible pedigree: '+person.id);
+      assert.equal(ids.size, shown.nodes.length);
+      for (const edge of shown.edges) {
+        assert(ids.has(edge.parent) && ids.has(edge.child));
+        assert(shown.nodes.find(n=>n.person.id===edge.parent)!.y < shown.nodes.find(n=>n.person.id===edge.child)!.y);
+      }
+    }
+  }
+}
+const grandfather = personView(baseView,'frantisek-1932');
+const grandfatherIds = new Set(visibleGraph(grandfather).nodes.map(n=>n.person.id));
+assert(grandfatherIds.has('frantisek-1906') && grandfatherIds.has('josefa-peterkova'));
+for(const excluded of ['marie-1930','public-mother','public-root','adolf-1905','tomas-1927']) assert(!grandfatherIds.has(excluded),'Unrelated branch leaked into grandfather view: '+excluded);
+assert(!visibleGraph(personView(baseView,'marie-1930')).nodes.some(n=>n.person.id==='tomas-1927'),'Collateral sibling in focused pedigree');
+assert.equal(personView(grandfather,'unknown'),grandfather);
+assert.equal(personView(grandfather,'frantisek-1932'),grandfather);
+assert.deepEqual(viewFromHash('#osoba/%oops'),baseView);
+assert.deepEqual(viewFromHash('#osoba/unknown'),baseView);
+assert.deepEqual(viewFromHash('#vetev/maternal'), groupView('maternal'));
+const saved = {...personView(groupView('maternal'), 'frantisek-1932'), depth: 4};
+assert.deepEqual(restoreView(viewHash(saved), saved), saved, 'History should restore depth');
+assert.deepEqual(restoreView('#vetev/paternal', saved), groupView('paternal'), 'An unrelated history state must not override URL');
+assert.deepEqual(restoreView(viewHash(saved), {...saved,depth:0}), viewFromHash(viewHash(saved)));
+assert.deepEqual(groupView('all'),baseView);
+assert.equal(visibleGraph({...baseView,depth:ALL_GENERATIONS}).nodes.length,people.length);
+console.log('OK: focused pedigree tests for every person, generation filters, collateral exclusion, URL and history restoration. František Kučera: '+grandfatherIds.size+' persons.');
+const grandparents = [
+  ['maternal-grandfather','frantisek-1932','public-mother'],
+  ['maternal-grandmother','marie-1930','public-mother'],
+  ['paternal-grandfather','adolf-1934','public-father'],
+  ['paternal-grandmother','vera-1940','public-father'],
+] as const;
+for (const [group, id, parent] of grandparents) {
+  assert(relationships.some(r=>r.child===parent && r.parent===id),'Grandparent shortcut points to wrong person');
+  assert.deepEqual(rootIds(groupView(group)), [id]);
+  assert.deepEqual(viewFromHash(viewHash(groupView(group))),groupView(group));
+  assert.deepEqual(new Set(visibleGraph(groupView(group)).nodes.map(n=>n.person.id)),expectedAncestors(id,Infinity));
+}
+console.log('OK: all four grandparent shortcuts show only the corresponding direct pedigree.');
+
+assert(visibleGraph({...baseView,depth:ALL_GENERATIONS}).edges.some(e=>['probable','uncertain'].includes(e.status)), 'Uncertain relationships must always remain visible');

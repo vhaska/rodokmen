@@ -9,8 +9,12 @@ export const childrenOf=(id:string)=>relationships.filter(r=>r.parent===id);
 export const partnersOf=(id:string)=>unions.filter(u=>u.a===id||u.b===id);
 export const groups=[
  {id:'all',label:'Celý rodokmen',subtitle:'Mateřská i otcovská větev',roots:['public-root']},
- {id:'maternal',label:'Po mamince',subtitle:'Kučerovi, Salajovi a Gazdovi',roots:['public-mother']},
- {id:'paternal',label:'Po tatínkovi',subtitle:'Haškovi, Ducháčkovi a Štěrbovi',roots:['public-father']},
+ {id:'maternal',label:'Po matce',subtitle:'Kučerovi, Salajovi a Gazdovi',roots:['public-mother']},
+ {id:'paternal',label:'Po otci',subtitle:'Haškovi, Ducháčkovi a Štěrbovi',roots:['public-father']},
+ {id:'maternal-grandfather',label:'Dědeček po matce',subtitle:'František Kučera',roots:['frantisek-1932'],directOnly:true},
+ {id:'maternal-grandmother',label:'Babička po matce',subtitle:'Marie Kučerová (Salajová)',roots:['marie-1930'],directOnly:true},
+ {id:'paternal-grandfather',label:'Dědeček po otci',subtitle:'Adolf Haške / Haška',roots:['adolf-1934'],directOnly:true},
+ {id:'paternal-grandmother',label:'Babička po otci',subtitle:'Věra Štěrbová / Hašková',roots:['vera-1940'],directOnly:true},
  {id:'haska',label:'Haškovi',subtitle:'Přímá linie',roots:['adolf-1905']},
  {id:'duchacek',label:'Ducháčkovi',subtitle:'Vítějeves',roots:['marie-1910']},
  {id:'sterba',label:'Štěrbovi',subtitle:'Bohuňov a Poříčí',roots:['vera-1940']},
@@ -23,7 +27,7 @@ const allowed=(r:Relationship,show:boolean)=>show||!['uncertain','probable'].inc
 // Contour-based pedigree layout. Each subtree stays in its own horizontal
 // interval at every shared level; unlike independent row centering, this
 // preserves the real family grouping and keeps parent pairs in order.
-export function layout(roots:string[],depthLimit:number,showHypotheses:boolean){
+export function layout(roots:string[],depthLimit:number,showHypotheses:boolean,options:{includeCollateral?:boolean}={}){
  const claimed=new Set<string>();
  const combine=(trees:Positioned[][]):Positioned[]=>{
   const result:Positioned[]=[];const rootXs:number[]=[];
@@ -57,7 +61,7 @@ export function layout(roots:string[],depthLimit:number,showHypotheses:boolean){
  // Known collateral brother of Marie is shown beside her, not as her parent.
  // Other unverified WikiTree candidates remain in research/source notes.
  const marie=nodes.find(n=>n.person.id==='marie-1930');
- if(marie&&!nodes.some(n=>n.person.id==='tomas-1927')&&nodes.some(n=>n.person.id==='tomas-1894')){
+ if(options.includeCollateral!==false&&marie&&!nodes.some(n=>n.person.id==='tomas-1927')&&nodes.some(n=>n.person.id==='tomas-1894')){
   const x=marie.x+CARD_W+GAP;
   const next=nodes.filter(n=>n.depth===marie.depth&&n.x>marie.x).sort((a,b)=>a.x-b.x)[0];
   const shift=next?Math.max(0,x+CARD_W+GAP-next.x):0;

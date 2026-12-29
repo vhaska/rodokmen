@@ -15,11 +15,18 @@ npm run build
 
 - `src/data.ts` – osoby, rodičovské vazby, partnerství, události a prameny.
 - `src/model.ts` – typy a čtyři stupně kvality důkazu.
+- `src/treeView.ts` – stav zobrazení a výpočet viditelné větve, nezávislé na rozhraní.
+- `src/useTreeView.ts` – řízení navigace, historie a generací.
+- `src/TreeView.tsx` – samostatný prohlížeč grafu (React Flow), ovladače a export viditelné větve.
 - `scripts/validate.mts` – unikátní ID, úplnost odkazů, cykly a základní kontrola veřejných pramenů.
 
 Výchozí veřejná data byla přepsána z rodinných soupisů z 26.–28. 12. 2026: Rodokmen Ducháčkových a Haškových, Rodokmen Salajových z Hut a souhrnný rodokmen. Přepis nenahrazuje nezávislé nové ověření matriky. Nejisté identifikace zůstávají hypotézami. U některých slovenských záznamů máme film a signaturu, ne přesný odkaz; odkazy nevymýšlíme. Rodinné dokumenty zůstávají v soukromém archivu. Nepřidávejte do veřejného GitHubu údaje žijících osob ani soukromé skeny; veřejný repozitář a jeho historie nejsou bezpečné úložiště.
 
 Export GEDCOM zachovává odhady a sporné události v poznámkách. Jiné genealogické programy nemusí zachovat všechny poznámky nebo úroveň jistoty; před importem do jiného rodokmenu data zkontrolujte.
+
+## Procházení rodokmenu
+
+Kliknutí na libovolné jméno v grafu, ve vyhledávání nebo v detailu jiné osoby přepne kořen na vybranou osobu a zobrazí všechny její přímé předky (nikoli předky manžela/manželky, sourozence ani potomky). Detail s prameny zůstává dostupný a lze jej skrýt. Zkratky Po matce, Po otci a čtyři samostatní prarodiče umožňují okamžitě zúžit zobrazení. Zpět vrací předchozí zobrazení včetně nastavení počtu generací; přepínání rodových větví a Celý rodokmen vrátí širší pohled. Odkaz `#osoba/frantisek-1932` otevře konkrétní osobní větev i po obnovení stránky. Neexistující ID bezpečně zobrazí výchozí rodokmen. Filtr generací mění pouze pohled, nikoliv zdrojová data. Nejisté a pravděpodobné vazby se vždy zobrazují, s odpovídajícím označením v detailu.
 
 ## GitHub Pages
 

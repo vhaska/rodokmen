@@ -48,3 +48,10 @@ Nové genealogické nálezy přidávat do dat se zdrojem, přesným datem či vi
 ### Evidence and archival excerpts
 
 Every source keeps its archive, reference, research notes and (where known) a direct, accurately labelled record, film, inventory, map or secondary-profile link. In person details, source references on events and relationships scroll to the associated evidence. Public historical scans are cropped from the existing research archive and stored in `public/evidence/`; click a thumbnail to open the full-size excerpt. Add new image metadata in `src/evidence.ts`. Preserve uncertainty, source IDs and exact archive references; distinguish film links from exact image permalinks. Private family documents and living persons' identifying details are not published. Run `npm test` before updating the repository.
+
+
+## Jistota důkazů a další výzkum
+
+Vizualizace rozlišuje čtyři stupně evidence: zelená (✓ doloženo), modrá (R rodinný doklad/údaj), jantarová (≈ pravděpodobné) a červená (? nejisté). Barva levého proužku zůstává barvou rodové větve. Barva osoby se týká její evidence; barva a typ čáry se týká konkrétní vazby. Osoba může být v matrice doložena, i když její návaznost na přímou větev jistá není. Všechny vazby zůstávají zobrazené. Doplňkový kroužek s otazníkem u doložené nebo rodinné osoby znamená otevřenou otázku k některému údaji či vazbě, nikoli změnu jistoty celé osoby.
+
+`src/researchNotes.ts` uchovává strukturované otevřené otázky: co je nejisté nebo chybí, proč, jaký je další konkrétní krok, osoby, přesné vazby a ID dosavadních pramenů. Zobrazuje se v detailu dotčených osob i v sekci Výzkum. Úkoly jsou pracovní návrhy, nikoli nově dohledané genealogické důkazy. Při změně stupně jistoty aktualizujte také poznámku, prameny a případně vazbu; neslučujte čtení jména s potvrzením rodičovství.

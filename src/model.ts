@@ -18,6 +18,17 @@ export const branches: Record<Branch, {name:string;color:string}> = {
 };
 export const confidence: Record<Confidence,string> = {documented:'Doloženo v prameni', probable:'Pravděpodobné', uncertain:'K ověření', family:'Rodinný doklad / údaj'};
 
+/** A person's status concerns the evidence for that person, not every detail or ancestral link. */
+export const confidenceVisual: Record<Confidence,{marker:string;color:string;dash?:string}> = {
+  documented:{marker:'✓',color:'#397e58'},
+  family:{marker:'R',color:'#3576a4'},
+  probable:{marker:'≈',color:'#b17313',dash:'7 4'},
+  uncertain:{marker:'?',color:'#b84540',dash:'3 4'}
+};
+export const confidenceOrder:Confidence[] = ['documented','family','probable','uncertain'];
+export const evidenceStroke=(status:Confidence)=>'var(--evidence-'+status+', '+confidenceVisual[status].color+')';
+
+
 // The detailed years field also stores archival mentions and broad research notes.
 // Compact cards and diagrams may only show the person's own life-date labels.
 export function lifeDates(p:Pick<Person,'years'>):string {

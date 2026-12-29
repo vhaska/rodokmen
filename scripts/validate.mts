@@ -162,3 +162,31 @@ for (const [group, id, parent] of grandparents) {
 console.log('OK: all four grandparent shortcuts show only the corresponding direct pedigree.');
 
 assert(visibleGraph({...baseView,depth:ALL_GENERATIONS}).edges.some(e=>['probable','uncertain'].includes(e.status)), 'Uncertain relationships must always remain visible');
+
+// Every explicit uncertainty must have a concrete, source-linked research task.
+// A documented identity may still have tasks about an individual fact or a different relationship.
+const {researchNotes,notesForPerson,notesForParentLink,notesForPartnerLink}=await import('../src/researchNotes.ts');
+const {confidenceVisual,confidenceOrder}=await import('../src/model.ts');
+const researchIds=new Set<string>();
+for(const note of researchNotes){
+  assert(note.id&&note.title.trim()&&note.reason.trim()&&note.next.trim(),'Incomplete research note');
+  assert(!researchIds.has(note.id),'Duplicate research task '+note.id);
+  researchIds.add(note.id);
+  assert(note.people.length>0,'Research task without affected persons: '+note.id);
+  for(const id of note.people)assert(personIds.has(id),'Unknown person on '+note.id+': '+id);
+  validateSources(note.sources,'Research task '+note.id);
+  for(const [parent,child] of note.parentLinks||[])
+    assert(relationships.some(r=>r.parent===parent&&r.child===child),'Unknown research parent link '+note.id);
+  for(const [a,b] of note.partnerLinks||[])
+    assert(unions.some(u=>u.a===a&&u.b===b||u.a===b&&u.b===a),'Unknown research partner link '+note.id);
+}
+const isUncertain=(status:string)=>status==='uncertain'||status==='probable';
+for(const p of people.filter(p=>isUncertain(p.status)))
+  assert(notesForPerson(p.id).some(note=>note.kind==='verify'),'Missing verification task for '+p.id);
+for(const r of relationships.filter(r=>isUncertain(r.status)))
+  assert(notesForParentLink(r).some(note=>note.kind==='verify'),'Unexplained uncertain parent link: '+r.parent+' > '+r.child);
+for(const u of unions.filter(u=>isUncertain(u.status)))
+  assert(notesForPartnerLink(u).some(note=>note.kind==='verify'),'Unexplained uncertain union: '+u.a+' & '+u.b);
+assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].color)).size,4,'Evidence colors must differ');
+assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].marker)).size,4,'Evidence symbols must differ');
+console.log('OK: '+researchNotes.length+' specific source-linked research tasks; all explicitly uncertain persons and relationships are covered.');

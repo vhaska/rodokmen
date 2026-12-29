@@ -2,18 +2,19 @@ import { useEffect, useMemo, useState } from 'react';
 import { ReactFlow, Background, BackgroundVariant, Controls, MiniMap, Handle, Position, useReactFlow, ReactFlowProvider, type Node, type Edge, type NodeProps } from '@xyflow/react';
 import { MapPin, Users, GitBranch, GitFork, Layers, X, ChevronDown, Download, Focus, PanelRightOpen, ArrowLeft } from 'lucide-react';
 import { people, sources, unions } from './data';
-import { branches, confidence, lifeDates, type Person } from './model';
+import { branches, confidence, confidenceVisual, confidenceOrder, evidenceStroke, lifeDates, type Person } from './model';
 import { byId, groups, layout, CARD_W, CARD_H } from './graph';
 import { download, gedcom, graphSvg } from './export';
 import { ALL_GENERATIONS } from './treeView';
 import type { TreeViewController } from './useTreeView';
+import { notesForPerson } from './researchNotes';
 
 type GraphNode=Node<{person:Person;selected:boolean;onSelect:()=>void},'person'>;
 function PersonNode({data}:NodeProps<GraphNode>){
- const p=data.person;const dates=lifeDates(p);return <div role="button" tabIndex={0} aria-label={'Zobrazit předky: '+p.name} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();data.onSelect()}}} className={'person-node '+(data.selected?'selected':'')+(p.placeholder?' placeholder':'')} style={{'--branch':branches[p.branch].color} as React.CSSProperties}>
+ const p=data.person;const dates=lifeDates(p);const hasOpenQuestion=['documented','family'].includes(p.status)&&notesForPerson(p.id).some(note=>note.kind==='verify');return <div role="button" tabIndex={0} aria-label={'Zobrazit předky: '+p.name+(dates?' '+dates:'')} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();data.onSelect()}}} className={'person-node evidence-'+p.status+' '+(data.selected?'selected':'')+(p.placeholder?' placeholder':'')} style={{'--branch':branches[p.branch].color} as React.CSSProperties}>
  <Handle type="target" position={Position.Top} className="handle"/>
  <div className="node-top"><span className="node-avatar">{p.name[0]}</span><div className="node-text"><strong>{p.name}</strong>{dates&&<span>{dates}</span>}</div></div>
- <div className="node-footer"><span>{p.placeholder?<><Users size={11}/>Soukromá osoba</>:<><MapPin size={11}/>{p.place||'Místo neznámé'}</>}</span><span className={'status-dot '+p.status} title={confidence[p.status]}/></div>
+ <div className="node-footer"><span>{p.placeholder?<><Users size={11}/>Soukromá osoba</>:<><MapPin size={11}/>{p.place||'Místo neznámé'}</>}</span><span className="node-evidence">{hasOpenQuestion&&<span className="open-question-mark" title="Některý údaj nebo vazba potřebuje ověření (viz detail)">?</span>}<span className={'evidence-mark evidence-'+p.status} title={confidence[p.status]} aria-label={confidence[p.status]}>{confidenceVisual[p.status].marker}</span></span></div>
  <Handle type="source" position={Position.Bottom} className="handle"/><Handle id="spouse-left" type="target" position={Position.Left} className="handle"/><Handle id="spouse-right" type="source" position={Position.Right} className="handle"/>
  </div>;
 }
@@ -22,15 +23,15 @@ function Graph({data,selected,onSelect}:{data:ReturnType<typeof layout>;selected
  const rf=useReactFlow();
  const nodes:GraphNode[]=useMemo(()=>data.nodes.map(n=>({id:n.person.id,type:'person',position:{x:n.x,y:n.y},data:{person:n.person,selected:n.person.id===selected,onSelect:()=>onSelect(n.person.id)},draggable:false,selectable:true,style:{width:CARD_W,height:CARD_H}})),[data,selected,onSelect]);
  const edges:Edge[]=useMemo(()=>{
- const parentEdges:Edge[]=data.edges.map(r=>({id:r.parent+'-'+r.child,source:r.parent,target:r.child,type:'smoothstep',style:{stroke:['uncertain','probable'].includes(r.status)?'#bd8a46':'#81978f',strokeWidth:1.75,strokeDasharray:['uncertain','probable'].includes(r.status)?'6 4':undefined}}));
- const partnerEdges:Edge[]=unions.flatMap(u=>{const a=data.nodes.find(n=>n.person.id===u.a),b=data.nodes.find(n=>n.person.id===u.b);if(!a||!b||a.y!==b.y)return [];const [left,right]=a.x<b.x?[a,b]:[b,a];if(data.nodes.some(n=>n.y===a.y&&n.x>left.x&&n.x<right.x))return [];return [{id:'union-'+u.a+'-'+u.b,source:left.person.id,target:right.person.id,sourceHandle:'spouse-right',targetHandle:'spouse-left',type:'straight',style:{stroke:['uncertain','probable'].includes(u.status)?'#bd8a46':'#a0a9a0',strokeWidth:1.7,strokeDasharray:'3 3'}}];});
+ const parentEdges:Edge[]=data.edges.map(r=>({id:r.parent+'-'+r.child,source:r.parent,target:r.child,type:'smoothstep',style:{stroke:evidenceStroke(r.status),strokeWidth:2.2,strokeDasharray:confidenceVisual[r.status].dash}}));
+ const partnerEdges:Edge[]=unions.flatMap(u=>{const a=data.nodes.find(n=>n.person.id===u.a),b=data.nodes.find(n=>n.person.id===u.b);if(!a||!b||a.y!==b.y)return [];const [left,right]=a.x<b.x?[a,b]:[b,a];if(data.nodes.some(n=>n.y===a.y&&n.x>left.x&&n.x<right.x))return [];return [{id:'union-'+u.a+'-'+u.b,source:left.person.id,target:right.person.id,sourceHandle:'spouse-right',targetHandle:'spouse-left',type:'straight',style:{stroke:evidenceStroke(u.status),strokeWidth:2,strokeDasharray:'2 4'}}];});
  return [...parentEdges,...partnerEdges];
  },[data]);
  useEffect(()=>{const frame=requestAnimationFrame(()=>rf.fitView({padding:{top:'60px',bottom:'28px',left:'28px',right:'28px'},duration:350,maxZoom:1.15}));return()=>cancelAnimationFrame(frame);},[data,rf]);
  return <ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodeClick={(_,n)=>onSelect(n.id)} fitView fitViewOptions={{padding:{top:'60px',bottom:'28px',left:'28px',right:'28px'},maxZoom:1.15}} minZoom={.12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
  <Background variant={BackgroundVariant.Dots} gap={21} size={1} color="var(--dots)"/>
  <Controls position="bottom-left" showInteractive={false}/>
- <MiniMap position="bottom-right" pannable zoomable nodeColor={n=>branches[(n.data as GraphNode['data']).person.branch].color} maskColor="var(--minimap-mask)" style={{width:130,height:90}}/>
+ <MiniMap position="bottom-right" pannable zoomable nodeColor={n=>evidenceStroke((n.data as GraphNode['data']).person.status)} maskColor="var(--minimap-mask)" style={{width:130,height:90}}/>
  </ReactFlow>
 }
 export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShowDetails}:{controller:TreeViewController;details:boolean;onPersonSelect:(id:string)=>void;onGroupSelect:(id:string)=>void;onShowDetails:()=>void}){
@@ -53,7 +54,7 @@ export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShow
  <label className="depth-select"><Layers size={15}/><select aria-label="Počet generací" value={depth} onChange={e=>setDepth(Number(e.target.value))}><option value={2}>3 generace</option><option value={3}>4 generace</option><option value={4}>5 generací</option><option value={6}>7 generací</option><option value={ALL_GENERATIONS}>Všechny generace</option></select></label>{depth!==ALL_GENERATIONS&&<button className="toolbar-btn all-generations" onClick={()=>setDepth(ALL_GENERATIONS)}><Layers size={15}/> Všechny generace</button>}
  <div className="toolbar-spacer"/><div className="export-wrap"><button className="toolbar-btn" onClick={()=>setExportOpen(!exportOpen)}><Download size={15}/><span>Export</span><ChevronDown size={13}/></button>{exportOpen&&<div className="export-menu"><button onClick={()=>{download('rodokmen.ged',gedcom(),'text/plain;charset=utf-8');setExportOpen(false)}}>Celý rodokmen · GEDCOM</button><button onClick={()=>{download('rodokmen.svg',graphSvg(graph.nodes,graph.edges),'image/svg+xml');setExportOpen(false)}}>Viditelný graf · SVG</button></div>}</div>
  {!details&&<button className="icon-btn" title="Zobrazit detail" onClick={onShowDetails}><PanelRightOpen size={18}/></button>}</div>
- <div className="graph-content"><ReactFlowProvider key={group+":"+focus}><Graph data={graph} selected={selected} onSelect={onPersonSelect}/></ReactFlowProvider><div className="graph-legend"><span><i className="legend-line"/>Doložená / rodinná vazba</span><span><i className="legend-line dashed"/>Pravděpodobná / nejistá</span><span><i className="legend-line spouse"/>Partneři</span></div></div>
+ <div className="graph-content"><ReactFlowProvider key={group+":"+focus}><Graph data={graph} selected={selected} onSelect={onPersonSelect}/></ReactFlowProvider><div className="graph-legend evidence-legend" aria-label="Legenda jistoty osob a rodinných vazeb">{confidenceOrder.map(status=><span key={status} title={confidence[status]}><i className={'legend-line evidence-'+status}/><b className={'evidence-mark evidence-'+status}>{confidenceVisual[status].marker}</b>{status==='documented'?'Doloženo':status==='family'?'Rodinný údaj':status==='probable'?'Pravděpodobné':'Nejisté'}</span>)}<span><i className="legend-line spouse"/>Partneři</span><span><b className="open-question-mark">?</b>Otevřená otázka v detailu</span></div></div>
  <footer className="tree-footer"><span><Focus size={14}/> Posunujte plátno, kolečkem přibližujte. Kliknutím na jméno zobrazíte předky dané osoby.</span><span>{people.filter(p=>!p.placeholder).length} historických osob · {sources.length} pramenů</span></footer>
  </section>;
 }

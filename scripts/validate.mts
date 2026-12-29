@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { people, sources, relationships, unions } from '../src/data.ts';
+import { lifeDates } from '../src/model.ts';
 const personIds = new Set(people.map(p=>p.id));
 const sourceIds = new Set(sources.map(s=>s.id));
 assert.equal(personIds.size, people.length, 'Duplicate person id');
@@ -60,3 +61,18 @@ for(const group of groups){
 const full=layout(['public-root'],10,true);
 assert.equal(full.nodes.length,people.length,'A person is missing from complete graph');
 console.log('OK: '+full.nodes.length+' graph nodes, all persons visible, both lines connected, no card overlaps.');
+
+// Parent mentions in children's records must not look like birth/death dates.
+for (const p of people) {
+  if (/^(doložen|datum neznámé|\d+\. století)/i.test(p.years)) assert.equal(lifeDates(p),'','Archival mention shown on card: '+p.id);
+}
+for (const id of ['johann-ucitel','johanna-walsch','terezie-meisl','vaclav-peterka']) {
+  const p=people.find(p=>p.id===id)!;
+  assert.equal(lifeDates(p),'');
+  assert(p.years.includes('doložen'),'Detailed archival mention must remain: '+id);
+}
+assert.equal(lifeDates(people.find(p=>p.id==='jan-1818')!),'křest 1818');
+assert.equal(lifeDates(people.find(p=>p.id==='adolf-1905')!),'1905 / 1909–1937');
+assert.equal(lifeDates(people.find(p=>p.id==='jan-szalay')!),'asi 1799–1800');
+assert.equal(lifeDates(people.find(p=>p.id==='vaclav-kucera-1842')!),'1842 – před 1896');
+console.log('OK: compact life-date labels exclude archival evidence dates; detailed notes preserved.');

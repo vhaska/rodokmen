@@ -15,3 +15,10 @@ export const branches: Record<Branch, {name:string;color:string}> = {
   gazda:{name:'Gazdovi / Jakdovi',color:'#b78243'}, sterba:{name:'Štěrbovi',color:'#467caa'}, root:{name:'Současná generace',color:'#52685f'}
 };
 export const confidence: Record<Confidence,string> = {documented:'Doloženo v prameni', probable:'Pravděpodobné', uncertain:'K ověření', family:'Rodinný doklad / údaj'};
+
+// The detailed years field also stores archival mentions and broad research notes.
+// Compact cards and diagrams may only show the person's own life-date labels.
+export function lifeDates(p:Pick<Person,'years'>):string {
+  const value=p.years.trim();
+  return /^(?:(?:nar\.|křest|asi)\s+)?\d{4}(?:\s*\/\s*\d{4})?(?:\s*[–-]\s*(?:(?:před|asi)\s+)?\d{4})?$/.test(value)?value:'';
+}

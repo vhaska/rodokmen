@@ -82,3 +82,7 @@ Commit: 6964b68e
 ## 30. 12. 2026 | Radišov jako neprokázaná stopa Haschke
 - Vojtěch poskytl vodítko z MyHeritage (Johann Haschke *1688, Radišov, žena Anna Hertl). Ve FamilySearch nalezen rejstřík Staré Město a dva originální křty: Anna 20. 7. 1723 (otec Johann, matka Anna), Maria 17. 8. 1725 (otec Johann, matka Maria). Zaznamenány H6–H8 a samostatný výzkumný protokol; žádná nepotvrzená osoba nevstoupila do grafu.
 - Huty: orientačně prohlédnuty jmenné indexy oddaných DGS 004945131, snímky 81–88. Cílové dvojice nenalezeny; index není náhradou pro úplnou kontrolu originálů. Žádné nové životní datum přímého předka. ARON nepoužit.
+
+## 30. 12. 2026 | Hledání sňatku Haschke–Walsch
+- Vojtěch navrhl zaměřit se na sňatek učitele a Johanny Walsch před narozením jejich syna 1818. Znovu zkontrolován H5; orientačně prohlédnuty oddavky Sklené, index Křenov/Šnekov a svitavská kniha.
+- Sňatek zatím nenalezen, žádná změna přímých předků. Přesné signatury, rozsah kontroly a další pořadí stahování uloženy do [výzkumného protokolu](haschke-walsch-marriage.md). ARON nepoužit.

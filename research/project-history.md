@@ -65,3 +65,7 @@ Commit: 6964b68e
 ## 30. 12. 2026 | Jeden společný bod pro rodiče na časové ose
 - Na základě Vojtěchova obrázku jsme obnovili společný uzel rodičovské dvojice v časovém režimu. Čáry se sbíhají a pokračují k dítěti, karty přitom zůstávají na vlastních životních datech.
 - Přidali jsme automatické kontroly společného uzlu u Szalayových, filtrování jednoho rodiče i více dětí. Nejde o nový genealogický nález.
+
+## 30. 12. 2026 | Prioritní plán stahování matrik
+- Zmapovali jsme signatury potřebné pro Sklené a Křetín, přidali postup pro spolehlivé stahování a kontrolu ZIP na Macu. Seznam je v research/download-plan.md.
+- V originálu FamilySearch zkontrolován zápis kandidátky Anny Vahanové z 31. 1. 1870, včetně rodičů a čp. 91. Totožnost s Annou ze sňatku 1892 dosud není potvrzená, proto graf neměníme.

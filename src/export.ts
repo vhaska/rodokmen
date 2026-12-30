@@ -1,4 +1,4 @@
-import { people, relationships, unions, sources } from './data';
+import { people, relationships, unions, sources, collateralIds } from './data';
 import type { Positioned } from './graph';
 import type { Relationship } from './model';
 import { branches,confidence,confidenceVisual,lifeDates } from './model';
@@ -6,8 +6,8 @@ import { CARD_H,CARD_W } from './graph';
 export function download(name:string,content:string,mime:string){
  const url=URL.createObjectURL(new Blob([content],{type:mime}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
 }
-export function gedcom(){
- const publicPeople=people.filter(p=>!p.placeholder);
+export function gedcom(includeCollateral = false){
+ const publicPeople=people.filter(p=>!p.placeholder&&(includeCollateral||!collateralIds.has(p.id)));
  const ids=new Map(publicPeople.map((p,i)=>[p.id,'I'+(i+1)]));
  const sid=new Map(sources.map((s,i)=>[s.id,'S'+(i+1)]));
  const families:{id:string;parents:string[];children:string[];note:string;sources:string[];date?:string}[]=[];
@@ -55,3 +55,4 @@ export function graphSvg(nodes:Positioned[],edges:Relationship[]){
  for(const {person:p,x,y} of nodes){svg+='<g transform="translate('+x+' '+y+')"><rect width="'+CARD_W+'" height="'+CARD_H+'" rx="10" fill="#fffdf8" stroke="'+confidenceVisual[p.status].color+'"/><rect width="5" height="'+CARD_H+'" rx="2" fill="'+branches[p.branch].color+'"/><text x="15" y="28" font-size="12" font-weight="bold" fill="#243b35">'+xml(p.name)+'</text><text x="15" y="50" font-size="12" fill="#69756e">'+xml(lifeDates(p))+'</text><text x="15" y="71" font-size="11" fill="#69756e">'+xml((p.place||'').length>31?(p.place||'').slice(0,30)+'…':p.place||'')+'</text><g><title>'+xml(confidence[p.status])+'</title><rect x="'+(CARD_W-25)+'" y="'+(CARD_H-26)+'" width="18" height="18" rx="4" fill="#ffffff" stroke="'+confidenceVisual[p.status].color+'"/><text x="'+(CARD_W-16)+'" y="'+(CARD_H-13)+'" font-size="12" text-anchor="middle" font-weight="bold" fill="'+confidenceVisual[p.status].color+'">'+xml(confidenceVisual[p.status].marker)+'</text></g></g>';}
  return svg+'</g></svg>';
 }
+

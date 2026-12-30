@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {existsSync,readdirSync} from 'node:fs';
-import { people, sources, relationships, unions } from '../src/data.ts';
+import { people, sources, relationships, unions, directPeople, directRelationships, collateralPeople, collateralIds } from '../src/data.ts';
 import { lifeDates, nameWithLifeDates } from '../src/model.ts';
 const personIds = new Set(people.map(p=>p.id));
 const sourceIds = new Set(sources.map(s=>s.id));
@@ -42,7 +42,7 @@ console.log('OK: both sides of the family connect to the anonymous public root.'
 const {layout,groups,CARD_W,CARD_H}=await import('../src/graph.ts');
 for(const group of groups){
   for(const hypotheses of [true,false]){
-    const graph=layout(group.roots,10,hypotheses);
+    const graph=layout(group.roots,10,hypotheses,{includeCollateral:true});
     const ids=new Set(graph.nodes.map(n=>n.person.id));
     assert.equal(ids.size,graph.nodes.length,'Duplicate graph node: '+group.id);
     for(const n of graph.nodes){
@@ -59,7 +59,7 @@ for(const group of groups){
     }
   }
 }
-const full=layout(['public-root'],10,true);
+const full=layout(['public-root'],10,true,{includeCollateral:true});
 assert.equal(full.nodes.length,people.length,'A person is missing from complete graph');
 console.log('OK: '+full.nodes.length+' graph nodes, all persons visible, both lines connected, no card overlaps.');
 
@@ -73,6 +73,7 @@ for (const id of ['johann-ucitel','johanna-walsch','terezie-meisl','vaclav-peter
   assert(p.years.includes('doložen'),'Detailed archival mention must remain: '+id);
 }
 assert.equal(lifeDates(people.find(p=>p.id==='jan-1818')!),'křest 1818');
+assert.equal(lifeDates(people.find(p=>p.id==='anna-gazdova')!),'1894–?');
 assert.equal(lifeDates(people.find(p=>p.id==='adolf-1905')!),'1905 / 1909–1937');
 assert.equal(lifeDates(people.find(p=>p.id==='jan-szalay')!),'asi 1799–1800');
 assert.equal(lifeDates(people.find(p=>p.id==='vaclav-kucera-1842')!),'1842 – před 1896');
@@ -145,7 +146,14 @@ assert.deepEqual(restoreView(viewHash(saved), saved), saved, 'History should res
 assert.deepEqual(restoreView('#vetev/paternal', saved), groupView('paternal'), 'An unrelated history state must not override URL');
 assert.deepEqual(restoreView(viewHash(saved), {...saved,depth:0}), viewFromHash(viewHash(saved)));
 assert.deepEqual(groupView('all'),baseView);
-assert.equal(visibleGraph({...baseView,depth:ALL_GENERATIONS}).nodes.length,people.length);
+assert.equal(visibleGraph({...baseView,depth:ALL_GENERATIONS}).nodes.length,directPeople.length);
+assert.equal(visibleGraph({...baseView,depth:ALL_GENERATIONS},true).nodes.length,people.length);
+assert(collateralPeople.every(p=>!ancestry.has(p.id)), 'Collateral person is a direct ancestor');
+assert(directPeople.every(p=>ancestry.has(p.id)), 'Direct dataset contains non-ancestor');
+assert(directRelationships.every(r=>!collateralIds.has(r.parent)&&!collateralIds.has(r.child)));
+assert(!visibleGraph(groupView('maternal-grandmother')).nodes.some(n=>collateralIds.has(n.person.id)));
+assert(visibleGraph(groupView('maternal-grandmother'),true).nodes.some(n=>n.person.id==='tomas-1927'));
+assert(visibleGraph(personView(baseView,'marie-1930'),true).nodes.some(n=>n.person.id==='tomas-1927'));
 console.log('OK: focused pedigree tests for every person, generation filters, collateral exclusion, URL and history restoration. František Kučera: '+grandfatherIds.size+' persons.');
 const grandparents = [
   ['maternal-grandfather','frantisek-1932','public-mother'],
@@ -207,6 +215,7 @@ console.log('OK: '+researchNotes.length+' specific source-linked research tasks;
 // Names show only life dates from the existing record, never the date of an archival mention.
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1872')), 'Adolf Haške (1872–1941)');
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='johann-ucitel')), 'Johann Haschke');
-assert.equal(nameWithLifeDates(people.find(p=>p.id==='josef-1847')), 'Josef Ducháček (nar. 1847)');
+assert.equal(nameWithLifeDates(people.find(p=>p.id==='josef-1847')), 'Josef Ducháček (1847–?)');
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1905')), 'Adolf Haške (1905 / 1909–1937)');
 assert.equal(nameWithLifeDates(undefined), '');
+

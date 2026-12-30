@@ -19,7 +19,7 @@ const sourceBase: Source[] = [
   s('S1','Sňatek Petra Salaje a Veroniky Kuraňové','FamilySearch','Huty, sv. 288, film 004945131, zápis č. 4','30. 1. 1871. Petrus Szalay, 26 let, Huty č. 64; Veronica Kurany, 17 let, Malé Borové č. 24; oba svobodní a římskokatolického vyznání. Svědci Adamus Gajdos a Adamus Jurovcsin (čtení nejisté), trojí ohlášky, poznámka o pěším pluku patrně č. 70 a 7. rotě. Jméno Paulus v jiném záznamu 1870 označuje svědka, nikoliv tohoto ženicha. Přesný odkaz na konkrétní snímek zatím není evidován; odkaz vede na celý film.'),
   s('S2','Křest Pétera Szalaye','FamilySearch','Huty, sv. 288, film 004945130','19. 3. 1845. Rodiče János Szalay a Mária Piszon, římskokatolíci. Kmotři pravděpodobně Tholt László a Mária Vakanová; farář Szurmay János. Totožnost s ženichem 1871 velmi pravděpodobná.'),
   s('S3','Křest Tomáše Salaje','FamilySearch','Huty, sv. 289, film 004945131, zápis č. 51','Narozen 21. 12. 1894, křest 23. 12. 1894, Huty č. 59. Rodiče Petrus Szalay, sklenář, a Veronica Kuran, prostého stavu; římskokatolíci. Kmotři Petrus Mikula, sklenář v Hutech, a Catharina Szalay (patrně Novoť); jejich příbuznost nedoložena. Přípis: sňatek s vdovou Annou (patrně Fuzia, dříve čteno Jurina) 15. 5. 1923 v Hutech; rodné příjmení neuvádí.'),
-  s('S4','Rodinné matriční doklady Salajových a Kučerových','Rodinný archiv','Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026','Marie 1930 a František 1932, jejich rodiče, sňatek v Lutíně 1956 a data úmrtí. Soukromé skeny nejsou publikovány.','family'),
+  s('S4','Rodinné matriční doklady Salajových a Kučerových','Rodinný archiv','Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026','Originály z rodinného archivu znovu přečteny 30. 12. 2026. Rodný list Marie, Slatinice, sv. V, 1930, str. 117, č. 4, vydán 24. 11. 1956: matka Anna Salajová, narozená 6. 2. 1894, v domácnosti; její rodiče v přepisu „Michal Jakda a jeho manželka Anna Vakano… v Kutách na Slovensku“. Oddací list, Lutín, sv. 1, 1956, str. 69, č. 21, 29. 12. 1956: matka nevěsty „Anna roz. Gyzdová nar. 6.2.1894.“ Úmrtní listy Marie (13. 10. 2012), Františka (19. 4. 2004) a Tomáše (5. 7. 2001) znovu ověřeny, data odpovídají. Soukromé skeny nejsou publikovány.','family'),
   s('S5','Sňatek Jána Szalaye a Márie Piszonyové','FamilySearch','Huty, sv. 287, film 004945130','8. 2. 1824. Joan. Szallay 24 let, Mária Piszony 18 let, oba svobodní. Svědci Joannes Szivak a Michael Polešan (čtení nejisté). Dispenz pokrevní příbuznosti ve čtvrtém rovném stupni; společný předek není jmenován.'),
   s('S6','Možný křest Jána Szalaye','FamilySearch','Huty, sv. 287, film 004945130','26. 12. 1800. Joannes, rodiče Math. Szalay a Mar. Viparina, římskokatolíci. Kmotři pravděpodobně Josephus Kucsmik a Susanna Doru(y)ak. Při sňatku 1824 by mu bylo 23 let a měsíc, matrika uvádí 24 let. Totožnost není jistá.'),
   s('S7','Sňatek Matyáše Szalaje a Márie Vipariny','FamilySearch','Huty, sv. 287, film 004945130','30. 1. 1797. Mathias Szalaj 25 let, Maria Viperina / Viparina 21 let, katolíci, svobodní. Svědci patrně Mathias Figus a Joannes Figus, oddával kaplan, bez dispenzu (sine). Vazba na přímou větev čeká na ověření.'),
@@ -39,7 +39,7 @@ const sourceBase: Source[] = [
 export const sources:Source[]=sourceBase.map(source=>({...source,...evidence[source.id]}));
 const p = (id: string,name:string,branch:Person['branch'],sex:Person['sex'],years:string,place:string,status:Confidence,summary:string,src:string[],occupation?:string,events?:Person['events']):Person=>({id,name,branch,sex,years,place,status,summary,sources:src,occupation,events});
 const e = (label:string,date:string,sources:string[],place?:string,note?:string)=>({label,date,sources,place,note});
-export const people:Person[]=[
+export const directPeople:Person[]=[
   p('mathias-walsch','Mathias Walsch','haska','M','doložen 1818','Sklené','documented','Otec Johanny, uveden v křtu jejího syna roku 1818.',['H5']),
   p('johann-ucitel','Johann Haschke','haska','M','doložen 1818','Sklené','documented','Učitel. V retrospektivním zápisu 1872 uvedeno Sklené č. 16. Jeho původ nebyl zatím zjištěn.',['H3','H5','M6'],'učitel'),
   p('johanna-walsch','Johanna Walsch','haska','F','doložena 1818','Sklené','documented','Také Johana Válšová. Dcera Mathiase Walsche, matka Jana Antonína.',['H3','H5']),
@@ -71,12 +71,11 @@ export const people:Person[]=[
   p('maria-piszony','Mária Piszonyová','salaj','F','asi 1805–1806','Huty','probable','V křtu Petra jako Mária Piszon. Její sňatek je doložen.',['S2','S5']),
   p('petr-salaj','Petr Salaj','salaj','M','křest 1845','Huty','probable','Petrus / Péter Szalay. Sklenář, při sňatku bydlel v Hutech č. 64. Křest 1845 je velmi pravděpodobně jeho. Možní další potomci jsou uvedeni u pramene S9.',['S1','S2','S3','S9'],'sklenář',[e('Křest (pravděpodobný)','19. 3. 1845',['S2'],'Huty')]),
   p('veronika-kuranova','Veronika Kuraňová','salaj','F','asi 1853–1854','Malé Borové','documented','Veronica Kurany / Kuran. Při sňatku 1871 jí bylo 17 let, bydliště Malé Borové č. 24. Vlastní křest hledáme ve sv. 288, str. 1–159.',['S1','S3']),
-  p('michal-jakda','Michal Jakda','gazda','M','datum neznámé','Slovensko','uncertain','V rodném listu Marie uveden u její matky; rozpor s příjmením Gazdová je třeba vyřešit.',['S4']),
-  p('anna-vakano','Anna Vakano…','gazda','F','datum neznámé','Slovensko','uncertain','Příjmení a vazba nejsou bezpečně přečteny.',['S4']),
+  p('michal-jakda','Michal Jakda / Gazda (?)','gazda','M','datum neznámé','Slovensko (v Kutách)','uncertain','Rodný list Marie, vydaný 24. 11. 1956, výslovně strojopisem uvádí Michal Jakda. Podle rodinného vodítka může být skutečné příjmení Gazda; oddací list Marie uvádí u jeho dcery Gyzdová. Kúty jsou možná lokalita rodičů, nikoli potvrzené místo narození.',['S4']),
+  p('anna-vakano','Anna Vakano…','gazda','F','datum neznámé','Slovensko (v Kutách)','uncertain','Rodný list Marie uvádí manželku Michala Jakdy jako Anna Vakano… Závěr příjmení není bezpečně čitelný. Za jmény stojí v Kutách na Slovensku; možná obec Kúty.',['S4']),
   p('tomas-1894','Tomáš Salaj','salaj','M','nar. 1894','Huty / Slatinice','documented','Sklenář ve Slatinicích, narozen v Hutech čp. 59. Křestní přípis uvádí sňatek s vdovou Annou 1923 (patrně Fuzia). Možné sourozence podle WikiTree je nutno ověřit v matrikách.',['S3','S4','S9'],'sklenář',[e('Narození','21. 12. 1894',['S3'],'Huty'),e('Křest','23. 12. 1894',['S3'],'Huty')]),
-  p('anna-gazdova','Anna Gazdová','gazda','F','nar. 1894','Slovensko','uncertain','Mariin oddací list uvádí Annu Salajovou rozenou Gazdovou, zatímco rodný list Marie zmiňuje u matky rodiče Michala Jakdu a Annu s nejistě čitelným příjmením Vakano… ze Slovenska. Anna byla v domácnosti. Totožnost s vdovou Fuzia z přípisu 1923 a rodičovství Jakdových vyžadují kontrolu.',['S3','S4'],undefined,[e('Narození','6. 2. 1894',['S4'])]),
+  p('anna-gazdova','Anna Gyzdová / Gazdová (?)','gazda','F','nar. 1894','Slovensko','uncertain','Mariin oddací list z 29. 12. 1956 uvádí Annu rozenou Gyzdovou (dřívější čtení Gazdová), narozenou 6. 2. 1894. Mariin rodný list z 24. 11. 1956 uvádí totéž datum narození, rodiče Michala Jakdu a Annu Vakano… v Kutách na Slovensku. Anna byla v domácnosti. Rodiště není ve výpisu uvedeno. Totožnost s vdovou Fuzia z přípisu 1923 a vztah příjmení Jakda, Gyzda a Gazda vyžadují kontrolu.',['S3','S4'],undefined,[e('Narození','6. 2. 1894',['S4'])]),
   p('marie-1930','Marie Kučerová, roz. Salajová','salaj','F','1930–2012','Slatinice / Rozhraní','family','Dcera Tomáše a Anny, zdravotní sestra. Rodný list: Slatinice, sv. V, roč. 1930, str. 117, č. 4, vydán 24. 11. 1956. Sňatek v Lutíně, sv. 1, roč. 1956, str. 69, č. 21. Úmrtní zápis Brněnec, sv. 1, roč. 2012, str. 21, č. 3.',['S4'],'zdravotní sestra',[e('Narození','28. 5. 1930',['S4'],'Slatinice'),e('Úmrtí','13. 10. 2012',['S4'],'Rozhraní')]),
-  p('tomas-1927','Tomáš Salaj','salaj','M','1927–2001','Huty / Rozhraní','family','Bratr Marie podle rodinné informace, svobodný, zemřel v Boskovicích. Úmrtní zápis Boskovice, sv. 1, roč. 2001, list 2, č. 3.',['S4'],undefined,[e('Narození','19. 2. 1927',['S4'],'Huty'),e('Úmrtí','5. 7. 2001',['S4'],'Boskovice')]),
   p('josef-kucera','Josef Kučera','kucera','M','asi 1869–1870','Svitávka / Sulkovec','documented','V roce 1930 uveden jako zemědělský dělník v Sulkovci čp. 15. Tkadlec ze Svitávky, 26 let při sňatku 1896. Syn Václava Kučery a Františky Kinclové, otec Františka 1906.',['K1','K2'],'tkadlec'),
   p('vaclav-peterka','Václav Peterka','kucera','M','doložen 1930','Hlásnice','documented','V oddacím zápisu dcery Josefy uveden jako domkář v Hlásnici čp. 22.',['K1'],'domkář'),
   p('marie-peterkova','Marie Peterková, roz. Peterková','kucera','F','doložena 1930','Hlásnice','documented','Matka Josefy. Oddací zápis dcery přímo uvádí rodné příjmení Peterková a původ z Hlásnice čp. 14.',['K1']),
@@ -100,8 +99,14 @@ export const people:Person[]=[
   {...p('public-mother','Maminka','root','F','mateřská větev','','family','Dcera Františka Kučery a Marie Salajové. Veřejný anonymní uzel.',['R1']),placeholder:true},
   {...p('public-father','Tatínek','root','M','otcovská větev','','family','Syn Adolfa Hašky a Věry Štěrbové. Veřejný anonymní uzel.',['R1']),placeholder:true}
 ];
+// Kept separately from the direct pedigree; never inferred from surname.
+export const collateralPeople:Person[]=[
+  p('tomas-1927','Tomáš Salaj','salaj','M','1927–2001','Huty / Rozhraní','family','Bratr Marie podle rodinné informace, svobodný, zemřel v Boskovicích. Úmrtní zápis Boskovice, sv. 1, roč. 2001, list 2, č. 3.',['S4'],undefined,[e('Narození','19. 2. 1927',['S4'],'Huty'),e('Úmrtí','5. 7. 2001',['S4'],'Boskovice')])
+];
+export const people:Person[]=[...directPeople,...collateralPeople];
+export const collateralIds=new Set(collateralPeople.map(p=>p.id));
 const r=(parent:string,child:string,status:Confidence,sources:string[],note?:string):Relationship=>({parent,child,status,sources,note});
-export const relationships:Relationship[]=[
+export const directRelationships:Relationship[]=[
   r('mathias-walsch','johanna-walsch','documented',['H5']),
   r('johann-ucitel','jan-1818','documented',['H5']),r('johanna-walsch','jan-1818','documented',['H5']),
   r('jan-1818','adolf-1872','probable',['H3','H5'],'Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.'),
@@ -119,7 +124,6 @@ export const relationships:Relationship[]=[
   r('petr-salaj','tomas-1894','documented',['S3']),r('veronika-kuranova','tomas-1894','documented',['S3']),
   r('michal-jakda','anna-gazdova','uncertain',['S4']),r('anna-vakano','anna-gazdova','uncertain',['S4']),
   r('tomas-1894','marie-1930','family',['S4']),r('anna-gazdova','marie-1930','family',['S4']),
-  r('tomas-1894','tomas-1927','family',['S4']),r('anna-gazdova','tomas-1927','family',['S4']),
   r('josef-kucera','frantisek-1906','documented',['K1']),r('marie-peterkova','josefa-peterkova','documented',['K1']),r('vaclav-peterka','josefa-peterkova','documented',['K1']),
   r('frantisek-1906','frantisek-1932','family',['S4']),r('josefa-peterkova','frantisek-1932','family',['S4']),
   r('josefa-krcilova','frantisek-1906','documented',['K1','K2']),
@@ -134,6 +138,10 @@ export const relationships:Relationship[]=[
   r('adolf-1934','public-father','family',['R1']),r('vera-1940','public-father','family',['R1']),
   r('public-mother','public-root','family',['R1']),r('public-father','public-root','family',['R1'])
 ];
+export const collateralRelationships:Relationship[]=[
+  r('tomas-1894','tomas-1927','family',['S4']),r('anna-gazdova','tomas-1927','family',['S4'])
+];
+export const relationships:Relationship[]=[...directRelationships,...collateralRelationships];
 const u=(a:string,b:string,status:Confidence,sources:string[],date?:string,note?:string):Union=>({a,b,status,sources,date,note});
 export const unions:Union[]=[
  u('johann-ucitel','johanna-walsch','documented',['H5']),u('jan-1818','terezie-meisl','probable',['H4'],'12. 6. 1860'),
@@ -159,7 +167,8 @@ export const research = [
  {title:'Ducháčkovi',items:['Sňatek Jakuba a Mariny před 1776 (13-7530, případně 13-6).','Najít křest Jakuba kolem 1804–1805 a vlastní křest Marie 1910.','Ověřit křest Leopoldiny Janků a rozšířit její větev.']},
  {title:'Salajovi',items:['Ověřit kandidáty Matyáše a Jána, rodiče Veroniky a spornou identitu Anny.','Najít oddací zápis z 15. 5. 1923 a doplnit odkazy na jednotlivé snímky.']},
  {title:'Kučerovi a Peterkovi',items:['Sňatky 1930, 1896 a 1868 přepsány. Dohledat přesné odkazy na snímky (K1–K3), křty Josefa a jeho rodičů a další generace Václava a Kateřiny.','Ověřit čtení příjmení Kateřiny Soblasa a Kateřiny Vít a lokalitu Kamenec.','Najít narození Josefy Peterkové a rozšířit větev Václava Peterky.']},
- {title:'Gazdovi / Jakdovi',items:['Najít křest Anny 6. 2. 1894 a sňatek s Tomášem 15. 5. 1923 v Hutech. Doložit zda jde o vdovu Fuzia a vztah příjmení Gazdová, Jakda a Vakano…; prozatím jsou vazby nejisté.']},
+ {title:'Gazdovi / Jakdovi',items:['Najít křest Anny 6. 2. 1894 (nejprve Kúty, potom Huty a okolí) a sňatek s Tomášem 15. 5. 1923 v Hutech. Doložit totožnost vdovy Fuzia, vztah příjmení Gyzda, Gazda, Jakda a Vakano…; prozatím jsou vazby nejisté.']},
  {title:'Štěrbovi',items:['Doložit jednotlivé rodičovské vazby, sňatek Fabiána a Antonie, pravopis jejího jména.','Křetín 392: starší sňatky 1708–1737 jsou evidovány u ST2 pouze jako vodítka, ne jako přímí předci.']},
  {title:'Salajovi – vedlejší linie',items:['Paul Szalay (*7. 1. 1827) možný starší syn Jána a Márie. Eva, Maria, Anna, Josephzus/Josephus, Francisca, Josephina a Agnes jsou možní sourozenci Tomáše podle S9. Datované údaje jsou v prameni S9; nepřidáváme je jako jisté příbuzné.','Sňatek Marie 1956: svědci Jaroslav Jílek (rolník) a František Salaj (veterinární lékař); přesná příbuznost druhého svědka není doložena.','Sňatek Adama a Sofie hledej ve sv. 408 Kvačany, str. 159–245, od května 1769 zpět až k 11. 10. 1760.']}
 ];
+

@@ -33,6 +33,8 @@ export const evidenceStroke=(status:Confidence)=>'var(--evidence-'+status+', '+c
 // Compact cards and diagrams may only show the person's own life-date labels.
 export function lifeDates(p:Pick<Person,'years'>):string {
   const value=p.years.trim();
+  const birthOnly=value.match(/^nar\.\s+(\d{4})$/);
+  if(birthOnly)return birthOnly[1]+'–?';
   return /^(?:(?:nar\.|křest|asi)\s+)?\d{4}(?:\s*\/\s*\d{4})?(?:\s*[–-]\s*(?:(?:před|asi)\s+)?\d{4})?$/.test(value)?value:'';
 }
 
@@ -42,3 +44,4 @@ export function nameWithLifeDates(p:Pick<Person,'name'|'years'>|undefined):strin
   const dates=lifeDates(p);
   return dates?p.name+' ('+dates+')':p.name;
 }
+

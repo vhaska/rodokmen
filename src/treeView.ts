@@ -24,9 +24,9 @@ export function rootIds(view: TreeViewState): string[] {
 }
 
 /** An individual view is a strict pedigree: not the spouse's or siblings' branches. */
-export function visibleGraph(view: TreeViewState) {
+export function visibleGraph(view: TreeViewState, includeCollateral = false) {
   return layout(rootIds(view), view.depth === ALL_GENERATIONS ? Infinity : view.depth,
-    true, { includeCollateral: !view.focusId && !groups.find(g => g.id === view.group)?.directOnly });
+    true, { includeCollateral });
 }
 
 export function viewHash(view: TreeViewState): string {
@@ -55,3 +55,4 @@ export function restoreView(hash: string, saved: unknown): TreeViewState {
   const view = {group: candidate.group, focusId: candidate.focusId, depth: candidate.depth};
   return viewHash(view) === viewHash(fallback) ? view : fallback;
 }
+

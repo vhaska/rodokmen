@@ -195,3 +195,9 @@
 :root[data-theme=dark] button:focus-visible,:root[data-theme=dark] a:focus-visible,:root[data-theme=dark] input:focus-visible,:root[data-theme=dark] select:focus-visible{outline-color:var(--accent)}
 
 .relative small.relative-life-dates{font-weight:650;color:var(--ink);font-variant-numeric:tabular-nums}
+
+
+.topbar .collateral-toggle{width:auto;min-width:32px;display:inline-flex;gap:5px;padding:0 7px;white-space:nowrap;font-size:12px}
+.collateral-toggle.pressed{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.person-node.collateral{border-style:dashed}
+@media(max-width:900px){.collateral-toggle span{display:none}.topbar .collateral-toggle{padding:0;width:32px}}

@@ -1,4 +1,4 @@
-import { people, relationships, unions } from './data.ts';
+import { people, relationships, unions, collateralIds } from './data.ts';
 import type { Person, Relationship, Union } from './model.ts';
 export const CARD_W=230, CARD_H=99;
 const GAP=70, ROW=175;
@@ -21,7 +21,7 @@ export const groups=[
  {id:'salaj',label:'Salajovi / Szalay',subtitle:'Huty',roots:['marie-1930']},
  {id:'gazda',label:'Gazdovi / Jakdovi',subtitle:'Annin původ',roots:['anna-gazdova']},
  {id:'kucera',label:'Kučerovi a Peterkovi',subtitle:'Sulkovec a Hlásnice',roots:['frantisek-1932']},
- {id:'tomas',label:'Tomáš Salaj (vedlejší větev)',subtitle:'Bratr Marie',roots:['tomas-1927']}
+ {id:'tomas',label:'Tomáš Salaj (vedlejší větev)',subtitle:'Bratr Marie',roots:['tomas-1927'],collateral:true}
 ];
 const allowed=(r:Relationship,show:boolean)=>show||!['uncertain','probable'].includes(r.status);
 // Contour-based pedigree layout. Each subtree stays in its own horizontal
@@ -58,15 +58,19 @@ export function layout(roots:string[],depthLimit:number,showHypotheses:boolean,o
   return [{person,x:0,y:0,depth},...combine(trees)];
  }
  let nodes=combine(roots.map(id=>visit(id,0,new Set())));
- // Known collateral brother of Marie is shown beside her, not as her parent.
- // Other unverified WikiTree candidates remain in research/source notes.
- const marie=nodes.find(n=>n.person.id==='marie-1930');
- if(options.includeCollateral!==false&&marie&&!nodes.some(n=>n.person.id==='tomas-1927')&&nodes.some(n=>n.person.id==='tomas-1894')){
-  const x=marie.x+CARD_W+GAP;
-  const next=nodes.filter(n=>n.depth===marie.depth&&n.x>marie.x).sort((a,b)=>a.x-b.x)[0];
-  const shift=next?Math.max(0,x+CARD_W+GAP-next.x):0;
-  nodes=nodes.map(n=>n.depth===marie.depth&&n.x>marie.x?{...n,x:n.x+shift}:n);
-  nodes.push({person:byId.get('tomas-1927')!,x,y:0,depth:marie.depth});
+ // Optional collateral people are kept in a separate dataset. Insert known
+ // siblings beside their direct relative only when an actual parent edge is visible.
+ if(options.includeCollateral===true){
+  for(const person of people.filter(p=>collateralIds.has(p.id)&&!nodes.some(n=>n.person.id===p.id))){
+   const parentIds=new Set(parentsOf(person.id).filter(r=>allowed(r,showHypotheses)).map(r=>r.parent));
+   const anchor=nodes.find(n=>!collateralIds.has(n.person.id)&&parentsOf(n.person.id).some(r=>parentIds.has(r.parent)&&allowed(r,showHypotheses)&&nodes.some(p=>p.person.id===r.parent&&p.depth===n.depth+1)));
+   if(!anchor)continue;
+   const x=anchor.x+CARD_W+GAP;
+   const next=nodes.filter(n=>n.depth===anchor.depth&&n.x>anchor.x).sort((a,b)=>a.x-b.x)[0];
+   const shift=next?Math.max(0,x+CARD_W+GAP-next.x):0;
+   nodes=nodes.map(n=>n.depth===anchor.depth&&n.x>anchor.x?{...n,x:n.x+shift}:n);
+   nodes.push({person,x,y:0,depth:anchor.depth});
+  }
  }
  const maxDepth=Math.max(0,...nodes.map(n=>n.depth));
  const minX=Math.min(0,...nodes.map(n=>n.x));
@@ -86,3 +90,4 @@ export function related(p:Person):{relation:string;person:Person;edge?:Relations
  for(const par of parentsOf(p.id))for(const r of childrenOf(par.parent)){const person=byId.get(r.child);if(person&&!seen.has(person.id)){result.push({relation:'Sourozenec / polosourozenec',person,edge:r,sharedParentEdge:par});seen.add(person.id)}}
  return result;
 }
+

@@ -69,3 +69,7 @@ Commit: 6964b68e
 ## 30. 12. 2026 | Prioritní plán stahování matrik
 - Zmapovali jsme signatury potřebné pro Sklené a Křetín, přidali postup pro spolehlivé stahování a kontrolu ZIP na Macu. Seznam je v research/download-plan.md.
 - V originálu FamilySearch zkontrolován zápis kandidátky Anny Vahanové z 31. 1. 1870, včetně rodičů a čp. 91. Totožnost s Annou ze sňatku 1892 dosud není potvrzená, proto graf neměníme.
+
+## 30. 12. 2026 | Další generace Gazda a Vahan
+- Porovnali jsme originální křty s oddací matrikou: Michal 1864 a ženich 1892 mají čp. 87; Anna 1870 a nevěsta 1892 čp. 91. Věk u obou odpovídá. Starší Anna 1868 má stejné rodiče i adresu.
+- Doplňujeme čtyři silně podložené pravděpodobné předky s originálními prameny G3–G5, nikoliv definitivně ověřené vazby. Úmrtí a sňatky rodičů čekají na průzkum.

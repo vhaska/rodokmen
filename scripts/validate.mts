@@ -219,3 +219,30 @@ assert.equal(nameWithLifeDates(people.find(p=>p.id==='josef-1847')), 'Josef Duch
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1905')), 'Adolf Haške (1905 / 1909–1937)');
 assert.equal(nameWithLifeDates(undefined), '');
 
+
+// Chronological chart must preserve all visible people and never confuse estimated
+// birth ranges or archival mentions with complete lifespans.
+const {parseLifeSpan,lifeTimeline,timelinePercentage,timelineDuration}=await import('../src/lifeTimeline.ts');
+const l=(years:string)=>parseLifeSpan({years});
+assert.deepEqual(l('1872–1941'),{kind:'span',start:1872,end:1941,birthLatest:undefined,label:'1872–1941'});
+assert.equal(l('asi 1804–1805').kind,'birth-range');
+assert.equal(l('asi 1804–1805').end,undefined);
+assert.equal(l('1905 / 1909–1937').birthLatest,1909);
+assert.equal(l('1776–před 1840').kind,'upper-bound');
+assert.equal(l('nar. 1894').end,undefined);
+assert.equal(l('doložena 1818').kind,'mention');
+assert.equal(l('křest 1818').kind,'baptism');
+assert.equal(l('19. století').start,undefined);
+assert.equal(parseLifeSpan({years:'1990–2020',placeholder:true}).kind,'unknown');
+assert.equal(timelinePercentage(1900,1700,400),50);
+assert.equal(timelineDuration(1900,1980,400),2*timelineDuration(1900,1940,400));
+const {visibleGraph:chronologicalGraph,groupView:chronologicalGroup}=await import('../src/treeView.ts');
+const chronGraph=chronologicalGraph({...chronologicalGroup(),depth:-1});
+const chron=lifeTimeline(chronGraph.nodes);
+assert.equal(chron.rows.length,chronGraph.nodes.length);
+assert.equal(new Set(chron.rows.map(r=>r.person.id)).size,chronGraph.nodes.length);
+assert.equal(chron.start%100,0);
+assert.equal(chron.end%100,0);
+assert(chron.rows.every(r=>!collateralIds.has(r.person.id)));
+assert.equal(lifeTimeline([]).hasDates,false);
+console.log('OK: chronological timeline uses one common scale, preserves pedigree filters and distinguishes uncertain or missing life dates.');

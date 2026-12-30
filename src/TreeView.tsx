@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ReactFlow, Background, BackgroundVariant, Controls, MiniMap, Handle, Position, useReactFlow, ReactFlowProvider, type Node, type Edge, type NodeProps } from '@xyflow/react';
-import { MapPin, Users, GitFork, Layers, ChevronDown, Download, PanelRightOpen, ArrowLeft, Info, X } from 'lucide-react';
+import { MapPin, Users, GitFork, Layers, ChevronDown, Download, PanelRightOpen, ArrowLeft, Info, X, Clock } from 'lucide-react';
 import { unions, collateralIds } from './data';
 import { branches, confidence, confidenceVisual, confidenceOrder, evidenceStroke, lifeDates, type Person } from './model';
 import { groups, layout, CARD_W, CARD_H } from './graph';
@@ -8,6 +8,7 @@ import { download, gedcom, graphSvg } from './export';
 import { ALL_GENERATIONS } from './treeView';
 import type { TreeViewController } from './useTreeView';
 import { notesForPerson } from './researchNotes';
+import { LifeTimeline } from './LifeTimeline';
 
 type GraphNode=Node<{person:Person;selected:boolean;onSelect:()=>void},'person'>;
 function PersonNode({data}:NodeProps<GraphNode>){
@@ -39,6 +40,8 @@ function Graph({data,selected,onSelect}:{data:ReturnType<typeof layout>;selected
 export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShowDetails}:{controller:TreeViewController;details:boolean;onPersonSelect:(id:string)=>void;onGroupSelect:(id:string)=>void;onShowDetails:()=>void}){
  const {state,graph,selectedId:selected,canGoBack,goBack,setDepth}=controller;
  const {group,focusId:focus,depth}=state;
+ const [timelineMode,setTimelineMode]=useState(()=>{try{return localStorage.getItem('rodokmen-graph-mode')==='timeline'}catch{return false}});
+ useEffect(()=>{try{localStorage.setItem('rodokmen-graph-mode',timelineMode?'timeline':'tree')}catch{/* The toggle remains usable. */}},[timelineMode]);
  const [exportOpen,setExportOpen]=useState(false);
  const [legendOpen,setLegendOpen]=useState(false);
  useEffect(()=>{
@@ -64,15 +67,16 @@ export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShow
    <optgroup label="Další rodové linie">{groups.slice(7).filter(g=>controller.includeCollateral||!g.collateral).map(branchOption)}</optgroup>
   </select></label>
   <label className="depth-select"><Layers size={15}/><select aria-label="Počet generací" value={depth} onChange={e=>setDepth(Number(e.target.value))}><option value={2}>3 generace</option><option value={3}>4 generace</option><option value={4}>5 generací</option><option value={6}>7 generací</option><option value={ALL_GENERATIONS}>Všechny gen.</option></select></label>
+  <button className={'toolbar-btn timeline-toggle '+(timelineMode?'pressed':'')} aria-label="Zobrazení rodokmenu podle časové osy" aria-pressed={timelineMode} title="Přepnout klasický strom / časovou osu" onClick={()=>setTimelineMode(!timelineMode)}><Clock size={15}/><span>Časová osa</span></button>
   <span className="toolbar-stats" title="Počet osob a generací ve viditelné větvi">{graph.nodes.filter(n=>!n.person.placeholder).length} osob · {graph.nodes.length?graph.maxDepth+1:0} gen.</span>
   <div className="toolbar-spacer"/>
   <div className="legend-wrap"><button className={'toolbar-btn tool-icon '+(legendOpen?'pressed':'')} title="Legenda a ovládání plátna" aria-label="Legenda a ovládání plátna" aria-expanded={legendOpen} onClick={()=>{setLegendOpen(!legendOpen);setExportOpen(false)}}><Info size={16}/></button>
   {legendOpen&&<div className="graph-legend evidence-legend" aria-label="Legenda jistoty osob a rodinných vazeb"><div className="legend-heading"><strong>Legenda</strong><button className="icon-btn small" aria-label="Zavřít legendu" onClick={()=>setLegendOpen(false)}><X size={14}/></button></div>{confidenceOrder.map(status=><span key={status} title={confidence[status]}><i className={'legend-line evidence-'+status}/><b className={'evidence-mark evidence-'+status}>{confidenceVisual[status].marker}</b>{status==='documented'?'Doloženo':status==='family'?'Rodinný údaj':status==='probable'?'Pravděpodobné':'Nejisté'}</span>)}<span><i className="legend-line spouse"/>Partneři</span><span><b className="open-question-mark">?</b>Otevřená otázka v detailu</span><p>Posouvejte plátno, kolečkem přibližujte. Kliknutím na jméno zobrazíte jeho přímé předky.</p></div>}
   </div>
-  <div className="export-wrap"><button className="toolbar-btn tool-icon" title="Export" aria-label="Export" aria-expanded={exportOpen} onClick={()=>{setExportOpen(!exportOpen);setLegendOpen(false)}}><Download size={16}/></button>{exportOpen&&<div className="export-menu"><button onClick={()=>{download('rodokmen.ged',gedcom(controller.includeCollateral),'text/plain;charset=utf-8');setExportOpen(false)}}>{controller.includeCollateral?'Celý rodokmen':'Přímí předci'} · GEDCOM</button><button onClick={()=>{download('rodokmen.svg',graphSvg(graph.nodes,graph.edges),'image/svg+xml');setExportOpen(false)}}>Viditelný graf · SVG</button></div>}</div>
+  <div className="export-wrap"><button className="toolbar-btn tool-icon" title="Export" aria-label="Export" aria-expanded={exportOpen} onClick={()=>{setExportOpen(!exportOpen);setLegendOpen(false)}}><Download size={16}/></button>{exportOpen&&<div className="export-menu"><button onClick={()=>{download('rodokmen.ged',gedcom(controller.includeCollateral),'text/plain;charset=utf-8');setExportOpen(false)}}>{controller.includeCollateral?'Celý rodokmen':'Přímí předci'} · GEDCOM</button><button onClick={()=>{download('rodokmen.svg',graphSvg(graph.nodes,graph.edges),'image/svg+xml');setExportOpen(false)}}>{timelineMode?'Klasický strom · SVG':'Viditelný graf · SVG'}</button></div>}</div>
   {!details&&<button className="toolbar-btn tool-icon" title="Zobrazit detail" aria-label="Zobrazit detail" onClick={onShowDetails}><PanelRightOpen size={17}/></button>}
  </div>
- <div className="graph-content"><ReactFlowProvider key={group+":"+focus}><Graph data={graph} selected={selected} onSelect={onPersonSelect}/></ReactFlowProvider></div>
+ <div className="graph-content">{timelineMode?<LifeTimeline nodes={graph.nodes} edges={graph.edges} selected={selected} onSelect={onPersonSelect}/>:<ReactFlowProvider key={group+":"+focus}><Graph data={graph} selected={selected} onSelect={onPersonSelect}/></ReactFlowProvider>}</div>
  </section>;
 }
 

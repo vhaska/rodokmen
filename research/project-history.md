@@ -86,3 +86,8 @@ Commit: 6964b68e
 ## 30. 12. 2026 | Hledání sňatku Haschke–Walsch
 - Vojtěch navrhl zaměřit se na sňatek učitele a Johanny Walsch před narozením jejich syna 1818. Znovu zkontrolován H5; orientačně prohlédnuty oddavky Sklené, index Křenov/Šnekov a svitavská kniha.
 - Sňatek zatím nenalezen, žádná změna přímých předků. Přesné signatury, rozsah kontroly a další pořadí stahování uloženy do [výzkumného protokolu](haschke-walsch-marriage.md). ARON nepoužit.
+
+## 30. 12. 2026 | Existující genealogie Haschke z Boršova
+- Dohledán výzkum Burkharda Götzla pro Haschke/Haschka z Boršova od roku 1677 (výchozí osoba 3547, 3 212 potomků k 1. 9. 2026). Autor uvádí předka Johanna narozeného 1767; vztah k našemu učiteli ve Skleném není prokázán.
+- Zaznamenány další regionální a zahraniční rodové stopy, konkrétní odkazy a signatury boršovských matrik, především index M-2 1538. Podrobnosti v [protokolu Haschke–Boršov](haschke-borsov.md); odkazy přidány do výzkumné poznámky u učitele Johanna.
+- Připraven německý dotaz pro genealoga; jeho odeslání nepotvrzeno. Originální matriky ani Götzlova neveřejná databáze v této etapě nebyly prohlédnuty; graf a potvrzené vztahy se nemění.

@@ -9,6 +9,10 @@ const map=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'map',excerp
 export const evidence:Record<string,Partial<Source>>={
  G1:record(),
  G2:record(),
+ G3:record(),
+ G4:record(),
+ G5:record(),
+ G6:record(),
  K1:{excerpts:[img('K1-par','Snoubenci, rodiče a původ obou rodin'),img('K1-data','Data narození a ohlášky')]},
  H3:record(img('H3-detail','Křest Adolfa 1872 - výřez zápisu s rodiči')),
  H4:record(img('H4-detail','Oddací záznam z roku 1860 - ženich, nevěsta a rodinné údaje')),

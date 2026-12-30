@@ -73,3 +73,8 @@ Commit: 6964b68e
 ## 30. 12. 2026 | Další generace Gazda a Vahan
 - Porovnali jsme originální křty s oddací matrikou: Michal 1864 a ženich 1892 mají čp. 87; Anna 1870 a nevěsta 1892 čp. 91. Věk u obou odpovídá. Starší Anna 1868 má stejné rodiče i adresu.
 - Doplňujeme čtyři silně podložené pravděpodobné předky s originálními prameny G3–G5, nikoliv definitivně ověřené vazby. Úmrtí a sňatky rodičů čekají na průzkum.
+
+## 30. 12. 2026 | Rozlišení dvou Ann Vahanových
+- V originální úmrtní matrice Huty, DGS 004945131, snímek 141/282, č. 10 roku 1869, [G6](https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-B2T?i=140), nalezena Anna Vahan, dům č. 91, úmrtí 19. 2. 1869, pohřeb 22. 2. 1869. Věk není bezpečně přečten, rodiče neuvedeni. Pravděpodobně jde o starší dceru narozenou 1868 (G5), nikoliv nevěstu 1892 (G2).
+- Údaje zapsány do detailu Anny a rodičů. Přímá návaznost na rodiče zůstává silně pravděpodobná, nikoli definitivní. Oddací snímky 89–95 (1860–1868) prohlédnuty orientačně, sňatky cílových párů ani jejich životní data nepotvrzeny.
+- Další postup: starší oddací záznamy, první sňatek Michala a úmrtí jeho první manželky, křty a úmrtí rodičů; při slepé uličce pokračovat jinou přímou větví.

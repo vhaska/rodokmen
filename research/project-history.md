@@ -78,3 +78,7 @@ Commit: 6964b68e
 - V originální úmrtní matrice Huty, DGS 004945131, snímek 141/282, č. 10 roku 1869, [G6](https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-B2T?i=140), nalezena Anna Vahan, dům č. 91, úmrtí 19. 2. 1869, pohřeb 22. 2. 1869. Věk není bezpečně přečten, rodiče neuvedeni. Pravděpodobně jde o starší dceru narozenou 1868 (G5), nikoliv nevěstu 1892 (G2).
 - Údaje zapsány do detailu Anny a rodičů. Přímá návaznost na rodiče zůstává silně pravděpodobná, nikoli definitivní. Oddací snímky 89–95 (1860–1868) prohlédnuty orientačně, sňatky cílových párů ani jejich životní data nepotvrzeny.
 - Další postup: starší oddací záznamy, první sňatek Michala a úmrtí jeho první manželky, křty a úmrtí rodičů; při slepé uličce pokračovat jinou přímou větví.
+
+## 30. 12. 2026 | Radišov jako neprokázaná stopa Haschke
+- Vojtěch poskytl vodítko z MyHeritage (Johann Haschke *1688, Radišov, žena Anna Hertl). Ve FamilySearch nalezen rejstřík Staré Město a dva originální křty: Anna 20. 7. 1723 (otec Johann, matka Anna), Maria 17. 8. 1725 (otec Johann, matka Maria). Zaznamenány H6–H8 a samostatný výzkumný protokol; žádná nepotvrzená osoba nevstoupila do grafu.
+- Huty: orientačně prohlédnuty jmenné indexy oddaných DGS 004945131, snímky 81–88. Cílové dvojice nenalezeny; index není náhradou pro úplnou kontrolu originálů. Žádné nové životní datum přímého předka. ARON nepoužit.

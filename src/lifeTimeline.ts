@@ -1,4 +1,4 @@
-import type { Person } from './model.ts';
+import type { Person, Relationship } from './model.ts';
 import type { Positioned } from './graph.ts';
 
 /** Only the existing years field is interpreted. An archival mention is NOT a birth,
@@ -88,3 +88,45 @@ export function lifeTimeline(nodes: Positioned[]) {
 }
 export const timelinePercentage=(year:number,start:number,years:number)=>(year-start)/years*100;
 export const timelineDuration=(yearA:number,yearB:number,years:number)=>(yearB-yearA)/years*100;
+
+/** One shared fork for each visible pair of biological co-parents. Coordinates
+ * are routing geometry, not an asserted wedding, birth or other event date. */
+export type FamilyJunction = {
+  id:string; parents:[string,string]; x:number; y:number;
+  children:{id:string;links:Relationship[]}[];
+};
+export function timelineFamilyJunctions(nodes:TimeNode[],edges:Relationship[]):FamilyJunction[]{
+  const byId=new Map(nodes.map(n=>[n.person.id,n]));
+  const byChild=new Map<string,Relationship[]>();
+  for(const r of edges){
+    if(!byId.has(r.parent)||!byId.has(r.child))continue;
+    const links=byChild.get(r.child)??[];
+    if(!links.some(l=>l.parent===r.parent))links.push(r);
+    byChild.set(r.child,links);
+  }
+  const pairs=new Map<string,FamilyJunction>();
+  for(const [child,links] of byChild){
+    if(links.length!==2)continue;
+    const parents=links.map(l=>l.parent).sort() as [string,string];
+    const id='family:'+JSON.stringify(parents);
+    const f=pairs.get(id)??{id,parents,x:0,y:0,children:[]};
+    f.children.push({id:child,links});
+    pairs.set(id,f);
+  }
+  const placed:FamilyJunction[]=[];
+  for(const f of pairs.values()){
+    const [a,b]=f.parents.map(id=>byId.get(id)!).sort((p,q)=>p.x-q.x);
+    const gap=b.x-(a.x+TIMELINE_CARD_W);
+    const px=gap>=20?(a.x+TIMELINE_CARD_W+b.x)/2:b.x+TIMELINE_CARD_W+18;
+    const childY=Math.min(...f.children.map(c=>byId.get(c.id)!.y));
+    const py=Math.max(8,Math.min(Math.max(a.y+a.height,b.y+b.height)+22,childY-22));
+    const clear=(x:number,y:number)=>nodes.every(n=>x<n.x-8||x>n.x+TIMELINE_CARD_W+8||y<n.y-8||y>n.y+n.height+8)&&placed.every(p=>Math.hypot(p.x-x,p.y-y)>18);
+    // Prefer a gap between the partners; search nearby open space if occupied.
+    const xs=[px,...nodes.flatMap(n=>[n.x-14,n.x+TIMELINE_CARD_W+14]),Math.max(...nodes.map(n=>n.x+TIMELINE_CARD_W))+32].filter(x=>x>=6);
+    const ys=[py,...Array.from({length:12},(_,i)=>[py-(i+1)*20,py+(i+1)*20]).flat()].filter(y=>y>=6);
+    const candidates=xs.flatMap(x=>ys.map(y=>({x,y,cost:Math.abs(x-px)+Math.abs(y-py)*1.5}))).sort((p,q)=>p.cost-q.cost);
+    const point=candidates.find(p=>clear(p.x,p.y))??{x:Math.max(...nodes.map(n=>n.x+TIMELINE_CARD_W))+32+placed.length*24,y:py};
+    placed.push({...f,x:point.x,y:point.y});
+  }
+  return placed;
+}

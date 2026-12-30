@@ -222,7 +222,7 @@ assert.equal(nameWithLifeDates(undefined), '');
 
 // Chronological chart must preserve all visible people and never confuse estimated
 // birth ranges or archival mentions with complete lifespans.
-const {parseLifeSpan,lifeTimeline,timelinePercentage,timelineDuration,YEAR_HEIGHT,TIMELINE_CARD_W}=await import('../src/lifeTimeline.ts');
+const {parseLifeSpan,lifeTimeline,timelineFamilyJunctions,timelinePercentage,timelineDuration,YEAR_HEIGHT,TIMELINE_CARD_W}=await import('../src/lifeTimeline.ts');
 const l=(years:string)=>parseLifeSpan({years});
 assert.deepEqual(l('1872–1941'),{kind:'span',start:1872,end:1941,birthLatest:undefined,label:'1872–1941'});
 assert.equal(l('asi 1804–1805').kind,'birth-range');
@@ -258,6 +258,20 @@ const longer=chron.nodes.find(n=>n.person.id==='marie-1930')!;
 assert(shorter.height<longer.height);
 assert.equal(shorter.height/longer.height,54/82);
 console.log('OK: chronological timeline uses one common scale, preserves pedigree filters and distinguishes uncertain or missing life dates.');
+const forks=timelineFamilyJunctions(chron.nodes,chronGraph.edges);
+const szalay=forks.find(f=>f.parents.includes('matyas-szalay')&&f.parents.includes('maria-viparina'));
+assert(szalay?.children.some(c=>c.id==='jan-szalay'),'Szalay parents must share one junction');
+assert.equal(new Set(forks.map(f=>f.id)).size,forks.length);
+for(const f of forks){
+ for(const n of chron.nodes)assert(f.x<n.x||f.x>n.x+TIMELINE_CARD_W||f.y<n.y||f.y>n.y+n.height,'Junction inside card '+n.person.id);
+ for(const c of f.children)assert.equal(c.links.length,2);
+}
+assert.equal(timelineFamilyJunctions(chron.nodes.filter(n=>n.person.id!=='maria-viparina'),chronGraph.edges).some(f=>f.children.some(c=>c.id==='jan-szalay')),false);
+const pairLinks=chronGraph.edges.filter(r=>r.child==='jan-szalay');
+const extraChild=chron.nodes.find(n=>n.person.id==='adolf-1934')!;
+const shared=timelineFamilyJunctions(chron.nodes,[...pairLinks,...pairLinks.map(r=>({...r,child:extraChild.person.id}))]);
+assert.equal(shared.length,1);assert.equal(shared[0].children.length,2);
+console.log('OK: chronological co-parents converge in one shared junction, including multiple children.');
 const {readFileSync}=await import('node:fs');
 const journal=readFileSync(new URL('../research/project-history.md',import.meta.url),'utf8');
 const journalEntries=journal.split(/^## /m).slice(1);

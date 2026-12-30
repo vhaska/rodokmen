@@ -55,3 +55,13 @@ Commit: 591a5fd7
 - Vytvořili jsme tento deník, aby byl vývoj webu a postup genealogického výzkumu dohledatelný na jednom místě.
 - Přepracovali jsme časové zobrazení: století vlevo, nejstarší známé roky nahoře, přibližný věk odpovídá výšce obdélníku. Původní karty a větvení zůstávají, mezery a nejistá data jsou označeny.
 - Žádné nové genealogické osoby ani údaje o narození či úmrtí jsme při této úpravě nepřidali. Další výzkum zůstává otevřený.
+Commit: 6964b68e
+
+## 30. 12. 2026 | Uživatelská a technická dokumentace
+- Vytvořili jsme dokumentaci projektu v češtině: návod k procházení rodokmenu a časové ose, popis architektury a datového modelu, genealogickou metodiku a postup provozu, testování a nasazení.
+- Dokumentace je uložená v docs/ a propojená s README, projektovým deníkem a pravidly pro další práci. Obsahuje i současná omezení, postup ověřování a ochranu soukromých pramenů.
+- Při této změně nepřibyly nové genealogické nálezy; jde o dokumentaci již existujícího stavu.
+
+## 30. 12. 2026 | Jeden společný bod pro rodiče na časové ose
+- Na základě Vojtěchova obrázku jsme obnovili společný uzel rodičovské dvojice v časovém režimu. Čáry se sbíhají a pokračují k dítěti, karty přitom zůstávají na vlastních životních datech.
+- Přidali jsme automatické kontroly společného uzlu u Szalayových, filtrování jednoho rodiče i více dětí. Nejde o nový genealogický nález.

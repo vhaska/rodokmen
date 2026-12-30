@@ -8,7 +8,7 @@ import { download, gedcom, graphSvg } from './export';
 import { ALL_GENERATIONS } from './treeView';
 import type { TreeViewController } from './useTreeView';
 import { notesForPerson } from './researchNotes';
-import { lifeTimeline, YEAR_HEIGHT, type TimeNode } from './lifeTimeline';
+import { lifeTimeline, timelineFamilyJunctions, YEAR_HEIGHT, type TimeNode } from './lifeTimeline';
 
 type GraphNode=Node<{person:Person;selected:boolean;onSelect:()=>void;time?:TimeNode},'person'>;
 function PersonNode({data}:NodeProps<GraphNode>){
@@ -21,7 +21,15 @@ function PersonNode({data}:NodeProps<GraphNode>){
  <Handle type="source" position={Position.Bottom} className="handle"/>{time&&<><Handle id="parent-left" type="source" position={Position.Left} className="handle"/><Handle id="parent-right" type="source" position={Position.Right} className="handle"/><Handle id="child-left" type="target" position={Position.Left} className="handle" style={{top:12}}/><Handle id="child-right" type="target" position={Position.Right} className="handle" style={{top:12}}/></>}<Handle id="spouse-left" type="target" position={Position.Left} className="handle"/><Handle id="spouse-right" type="source" position={Position.Right} className="handle"/>
  </div>;
 }
-const nodeTypes={person:PersonNode};
+type JunctionNode=Node<Record<string,never>,'junction'>;
+function FamilyJunctionNode(){
+ return <div className="family-junction" title="Společný bod rodičovské vazby (nikoli datum události)">
+ <Handle id="in-left" type="target" position={Position.Left} className="handle"/>
+ <Handle id="in-right" type="target" position={Position.Right} className="handle"/>
+ <Handle type="source" position={Position.Bottom} className="handle"/>
+ </div>
+}
+const nodeTypes={person:PersonNode,junction:FamilyJunctionNode};
 const fitOptions={padding:{top:'22px',bottom:'24px',left:'24px',right:'24px'},maxZoom:1.15} as const;
 function CenturyAxis({time}:{time:ReturnType<typeof lifeTimeline>}){
  const {y,zoom}=useViewport();
@@ -36,25 +44,41 @@ function Graph({data,selected,onSelect,timeline}:{data:ReturnType<typeof layout>
  const [showLinks,setShowLinks]=useState(true);
  const time=useMemo(()=>timeline?lifeTimeline(data.nodes):undefined,[data,timeline]);
  const positioned=time?.nodes||data.nodes;
- const nodes:GraphNode[]=useMemo(()=>positioned.map(n=>({id:n.person.id,type:'person',position:{x:n.x,y:n.y},data:{person:n.person,selected:n.person.id===selected,onSelect:()=>onSelect(n.person.id),time:timeline?n as TimeNode:undefined},draggable:false,selectable:true,style:{width:CARD_W,height:timeline?(n as TimeNode).height:CARD_H}})),[positioned,selected,onSelect,timeline]);
+ const junctions=useMemo(()=>time&&showLinks?timelineFamilyJunctions(time.nodes,data.edges):[],[time,showLinks,data.edges]);
+ const nodes:(GraphNode|JunctionNode)[]=useMemo(()=>[...positioned.map((n):GraphNode=>({id:n.person.id,type:'person',position:{x:n.x,y:n.y},data:{person:n.person,selected:n.person.id===selected,onSelect:()=>onSelect(n.person.id),time:timeline?n as TimeNode:undefined},draggable:false,selectable:true,style:{width:CARD_W,height:timeline?(n as TimeNode).height:CARD_H}})),...junctions.map((j):JunctionNode=>({id:j.id,type:"junction",position:{x:j.x-5,y:j.y-5},data:{},style:{width:10,height:10},draggable:false,selectable:false,focusable:false}))],[positioned,selected,onSelect,timeline,junctions]);
  const edges:Edge[]=useMemo(()=>{
  if(timeline&&!showLinks)return [];
  const pos=new Map(positioned.map(n=>[n.person.id,n]));
- const parentEdges:Edge[]=data.edges.map(r=>{
+ const joinedChildren=new Set(junctions.flatMap(j=>j.children.map(c=>c.id)));
+ const stroke=(status:Person['status'])=>({stroke:evidenceStroke(status),strokeWidth:2.2,strokeDasharray:confidenceVisual[status].dash});
+ const weakest=(statuses:Person['status'][])=>confidenceOrder[Math.max(...statuses.map(s=>confidenceOrder.indexOf(s)))];
+ const parentEdges:Edge[]=data.edges.filter(r=>!joinedChildren.has(r.child)).map(r=>{
   const a=pos.get(r.parent),b=pos.get(r.child);
   const side=a&&b&&b.x>=a.x?'right':'left';
   return {id:r.parent+'-'+r.child,source:r.parent,target:r.child,type:'smoothstep',...(timeline?{sourceHandle:'parent-'+side,targetHandle:'child-'+(side==='right'?'left':'right')}:{}),style:{stroke:evidenceStroke(r.status),strokeWidth:2.2,strokeDasharray:confidenceVisual[r.status].dash}};
  });
+ const familyEdges:Edge[]=junctions.flatMap(j=>[
+  ...j.parents.map((id):Edge=>{
+   const a=pos.get(id)!;
+   const side=j.x>=a.x+CARD_W/2?'right':'left';
+   const status=weakest(j.children.flatMap(c=>c.links.filter(r=>r.parent===id).map(r=>r.status)));
+   return {id:j.id+':parent:'+id,source:id,target:j.id,sourceHandle:'parent-'+side,targetHandle:side==='right'?'in-left':'in-right',type:'smoothstep',style:stroke(status)};
+  }),
+  ...j.children.map((c):Edge=>{
+   const child=pos.get(c.id)!;
+   return {id:j.id+':child:'+c.id,source:j.id,target:c.id,targetHandle:j.x<=child.x+CARD_W/2?'child-left':'child-right',type:'smoothstep',style:stroke(weakest(c.links.map(r=>r.status)))};
+  })
+ ]);
  const partnerEdges:Edge[]=unions.flatMap(u=>{const a=data.nodes.find(n=>n.person.id===u.a),b=data.nodes.find(n=>n.person.id===u.b);if(!a||!b||a.y!==b.y)return [];const [left,right]=a.x<b.x?[a,b]:[b,a];if(data.nodes.some(n=>n.y===a.y&&n.x>left.x&&n.x<right.x))return [];const actualLeft=pos.get(left.person.id)!,actualRight=pos.get(right.person.id)!;const [l,r]=actualLeft.x<=actualRight.x?[actualLeft,actualRight]:[actualRight,actualLeft];return [{id:'union-'+u.a+'-'+u.b,source:l.person.id,target:r.person.id,sourceHandle:'spouse-right',targetHandle:'spouse-left',type:'straight',style:{stroke:evidenceStroke(u.status),strokeWidth:2,strokeDasharray:'2 4'}}];});
- return [...parentEdges,...partnerEdges];
- },[data,positioned,timeline,showLinks]);
+ return [...parentEdges,...familyEdges,...partnerEdges];
+ },[data,positioned,timeline,showLinks,junctions]);
  useEffect(()=>{let frame=0;const fit=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>time?rf.fitBounds({x:0,y:0,width:time.width,height:time.height},{padding:{top:'32px',bottom:'28px',left:'82px',right:'24px'},duration:200}):rf.fitView({...fitOptions,duration:200}))};fit();const observer=new ResizeObserver(fit);if(surface.current)observer.observe(surface.current);return()=>{observer.disconnect();cancelAnimationFrame(frame)}},[data,rf,time]);
- return <div ref={surface} className={'graph-surface '+(timeline?'chronological-graph':'')}><ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodeClick={(_,n)=>onSelect(n.id)} fitView={!timeline} fitViewOptions={fitOptions} minZoom={timeline ? .025 : .12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
+ return <div ref={surface} className={'graph-surface '+(timeline?'chronological-graph':'')}><ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodeClick={(_,n)=>{if(n.type==="person")onSelect(n.id)}} fitView={!timeline} fitViewOptions={fitOptions} minZoom={timeline ? .025 : .12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
  <Background variant={BackgroundVariant.Dots} gap={21} size={1} color="var(--dots)"/>
  <Controls position="bottom-left" showInteractive={false}/>
- <MiniMap position="bottom-right" pannable zoomable nodeColor={n=>evidenceStroke((n.data as GraphNode['data']).person.status)} maskColor="var(--minimap-mask)" style={{width:130,height:90}}/>
+ <MiniMap position="bottom-right" pannable zoomable nodeColor={n=>n.type==="person"?evidenceStroke((n.data as GraphNode['data']).person.status):"transparent"} maskColor="var(--minimap-mask)" style={{width:130,height:90}}/>
  </ReactFlow>
- {time&&<><CenturyAxis time={time}/><div className="chronological-key"><label><input type="checkbox" checked={showLinks} onChange={e=>setShowLinks(e.target.checked)}/>Vazby</label><span>Výška = délka života · přerušované karty = neúplná data</span></div></>}
+ {time&&<><CenturyAxis time={time}/><div className="chronological-key"><label><input type="checkbox" checked={showLinks} onChange={e=>setShowLinks(e.target.checked)}/>Vazby</label><span>Výška = délka života · společný bod = rodiče · přerušované karty = neúplná data</span></div></>}
  </div>
 }
 export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShowDetails}:{controller:TreeViewController;details:boolean;onPersonSelect:(id:string)=>void;onGroupSelect:(id:string)=>void;onShowDetails:()=>void}){

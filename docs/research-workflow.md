@@ -1,0 +1,96 @@
+# Metodika genealogického výzkumu
+
+[Zpět na dokumentaci](README.md) · [Datový model](architecture.md)
+
+## 1. Cíl a priority
+
+Budovat doložený vývod přímých biologických předků. Aktuální výzkumné pořadí:
+
+1. Gazdovi/Vahanovi (Huty).
+2. Haške/Haschke (Vítějeves, Sklené a okolí).
+3. Štěrbovi.
+
+Vedlejší osoby se zaznamenávají pouze odděleně, pokud na ně při výzkumu narazíme; samostatný výzkum vedlejších linií není prioritou. Pokud dostupné zdroje vedou do slepé uličky, zaznamenej překážku a přejdi k dalšímu předkovi.
+
+Povolené zdroje: FamilySearch, MyHeritage a již stažené původní dokumenty. Nepoužívej ARON. Bez souhlasu neobjednávej nové předplatné ani placený přístup.
+
+## 2. Postup od otázky k doloženému nálezu
+
+| Krok | Co udělat | Co uložit |
+|---|---|---|
+| 1. Vymezit osobu | Jméno a varianty, místo, předpokládaná doba, rodiče, partner, povolání | Stávající ID, prameny a výzkumná otázka |
+| 2. Hledat nejbližší originál | Nejprve křest/narození, sňatek či úmrtí již známé osoby; podle nálezu pokračuj k rodičům | Použitá oblast, období, typ knihy |
+| 3. Ověřit snímek | Otevři originál, nikoli jen index nebo cizí rodokmen; přečti rubriky a přípisy | Odkaz, kniha, film, snímek, strana a číslo zápisu |
+| 4. Přepsat | Odděl doslovnou transkripci od modernizovaného jména, překladu a interpretace | Znění, přesné datum, nejistá písmena, lokalita |
+| 5. Ověřit identitu | Srovnej datum, místo, dům, věk, povolání a rodiče napříč dokumenty | V čem zdroje souhlasí/nesouhlasí, alternativní kandidáti |
+| 6. Vložit údaje | Přidej nebo uprav zdroj, osobu a právě doloženou vazbu; doplň životní data | ID zdroje u každého údaje |
+| 7. Vyřešit otázku | Aktualizuj výzkumnou poznámku; pokud důkaz nestačí, ponech nejistotu | Důvod, další konkrétní krok, negativní výsledky |
+| 8. Uchovat a publikovat | Ulož oprávněné výřezy, protokol, historii a aktualizuj GitHub | Záznam změny a testy; neveřejné skeny zvlášť |
+
+## 3. Co považovat za důkaz
+
+Originál matriky má zpravidla vyšší váhu než pozdější přepis, index, odhad či uživatelský strom. Ani originál s podobným jménem nestačí bez ověření totožnosti. Při rozporech eviduj obě varianty s jejich zdroji a označ, která je přesvědčivější a proč. Nepřepisuj historické znění listiny tak, aby rozpor zmizel.
+
+U sňatku lze z věku odvodit přibližný rok narození (a při známém dni sňatku interval). Výsledek označ jako odhad. Rok poslední doložené zmínky není rok úmrtí. U data `před 1840` není 1840 skutečné datum úmrtí. Pokud není znám křest, nemá se narození jednoznačně vydávat za zjištěný křest.
+
+Cizí rodokmen, rejstřík nebo automatický index mohou být vodítky; k potvrzení osoby používej původní dokument. Údaj o rodičích v křtu konkrétního dítěte dokládá právě uvedenou vazbu, nikoliv automaticky původ rodičů.
+
+## 4. Životní data, partneři a vedlejší linie
+
+- Doplň narození a úmrtí, pokud jsou doložené.
+- Zaznamenej rodiče a partnera/partnerku, pokud je tato osoba součástí vývodu nebo pokud jde o doloženou související skutečnost důležitou pro identifikaci.
+- Ponech rodnou formu příjmení a varianty jmen; neopravuj stabilní ID jen kvůli pravopisu.
+- Nevyplňuj fiktivní datum ani automatický věk.
+- Vedlejší příbuzné zapisuj odděleně pouze tehdy, když jsou skutečně identifikováni. Není-li vazba doložená, patří kandidát do výzkumných poznámek.
+- Soukromé skeny a identifikační údaje žijících lidí neveřejně archivuj, nikoliv do veřejných dat ani Git historie.
+
+## 5. Záznam výsledku a pramene
+
+Doporučený vzor interního výzkumného protokolu (pro nový nález, nikoliv fiktivní záznam):
+
+```text
+Datum výzkumu:
+Osoba / stabilní ID:
+Výzkumná otázka:
+Archiv / sbírka:
+Signatura / DGS / kniha:
+Snímek / strana / číslo zápisu:
+Odkaz na originál:
+Odkaz na index (pokud pomáhá):
+Doslovný přepis:
+Interpretace a normalizovaná jména:
+Narození / křest / úmrtí / sňatek:
+Rodiče a vztahy:
+Důvod identifikace / rozpory:
+Stav jistoty:
+Další krok / neúspěšně kontrolované období:
+Použitelný výřez / omezení zveřejnění:
+Změněná data a ID pramene:
+```
+
+Pro veřejné výřezy z historických pramenů použij přesný odkaz a popis. Zkontroluj oprávnění k reprodukci; pokud není jasné, ulož odkaz a přepis, nikoliv obrázek. Soukromé podklady nepatří do veřejného repozitáře.
+
+## 6. Technická úprava nálezu
+
+1. Přidat nebo aktualizovat zdroj v `src/data.ts`; případný typ odkazu/výřez v `src/evidence.ts`.
+2. Upravit osobu podle jejího stabilního ID, včetně pole years, events, summary a sources.
+3. Přidat právě doloženou rodičovskou nebo partnerskou vazbu s nezávislou jistotou.
+4. Je-li nový nález pouze vodítkem, přidat či upravit `src/researchNotes.ts`, nikoliv vydávat ho za potvrzenou osobu.
+5. Ověřit, že starší nejistoty a rozpory zůstaly dohledatelné.
+6. Zapsat do výzkumného protokolu a do projektového deníku.
+7. Spustit `npm test` a `npm run build`; poté publikovat a ověřit nasazení.
+
+## 7. Projektový deník
+
+Jediným průběžným deníkem je [research/project-history.md](../research/project-history.md). Webová sekce Historie načítá tento soubor při buildu.
+
+Formát:
+
+```markdown
+## DD. MM. RRRR | Název milníku
+- Co jsme společně udělali.
+- Co je doložené, co zůstává nejisté a co se změnilo na webu.
+Commit: <existující krátké nebo plné SHA>
+```
+
+Položky Commit jsou volitelné a musejí odkazovat na skutečnou dřívější změnu. Vlastní hash nového commitu neznáme před vytvořením, proto ho nevymýšlíme; lze ho doplnit při příští úpravě. Záznamy připojuj chronologicky a neodstraňuj historii. Datum práce odděluj od historického data života.

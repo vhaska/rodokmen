@@ -64,3 +64,7 @@ Vizualizace rozlišuje čtyři stupně evidence: zelená (✓ doloženo), modrá
 ## Historie projektu
 
 [Průběžný deník společného výzkumu a vývoje](research/project-history.md) je zároveň zdrojem sekce Historie na webu. Aktualizuje se při každém významném nálezu nebo změně projektu (viz [AGENTS.md](AGENTS.md)).
+
+## Dokumentace
+
+[Kompletní dokumentace v češtině](docs/README.md): uživatelský návod, architektura a datový model, genealogická metodika a provoz.

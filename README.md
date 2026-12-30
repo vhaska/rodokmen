@@ -60,3 +60,7 @@ Vizualizace rozlišuje čtyři stupně evidence: zelená (✓ doloženo), modrá
 
 `src/researchNotes.ts` uchovává strukturované otevřené otázky: co je nejisté nebo chybí, proč, jaký je další konkrétní krok, osoby, přesné vazby a ID dosavadních pramenů. Pole `people` uvádí pouze přímé subjekty otázky (osoby, jimž se má úkol zobrazit v detailu), nikoli všechny zmíněné příbuzné nebo koncové osoby vazeb. `parentLinks` a `partnerLinks` samostatně evidují nejisté vazby; samy o sobě nezpůsobí zobrazení úkolu v detailu. Společný sňatek může být úkolem obou partnerů, otázka původu jednoho ale patří jen jemu. V sekci Výzkum zůstávají všechny úkoly. Úkoly jsou pracovní návrhy, nikoli nově dohledané genealogické důkazy. Při změně stupně jistoty aktualizujte také poznámku, prameny a případně vazbu; neslučujte čtení jména s potvrzením rodičovství.
 
+
+## Historie projektu
+
+[Průběžný deník společného výzkumu a vývoje](research/project-history.md) je zároveň zdrojem sekce Historie na webu. Aktualizuje se při každém významném nálezu nebo změně projektu (viz [AGENTS.md](AGENTS.md)).

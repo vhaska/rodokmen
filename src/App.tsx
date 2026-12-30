@@ -1,9 +1,10 @@
 import {useEffect,useMemo,useState,useRef} from 'react';
-import {TreePine,Search,BookOpen,MapPin,GitBranch,Users,FileText,ExternalLink,ArrowUpRight,Sun,Moon,X,ChevronRight,Clock,CheckCircle2,AlertCircle,Link2,PanelRightClose,Layers,Menu,ZoomIn,Check} from 'lucide-react';
+import {TreePine,Search,BookOpen,MapPin,GitBranch,Users,FileText,ExternalLink,ArrowUpRight,Sun,Moon,X,ChevronRight,Clock,CheckCircle2,AlertCircle,Link2,PanelRightClose,Layers,Menu,ZoomIn,Check,History} from 'lucide-react';
 import {people,sources,research,collateralIds} from './data';
 import {branches,confidence,confidenceVisual,lifeDates,nameWithLifeDates,type Person,type Source} from './model';
 import {byId,matchPerson,related,partnersOf} from './graph';
 import { TreeView } from './TreeView';
+import projectHistory from '../research/project-history.md?raw';
 import { useTreeView } from './useTreeView';
 import { researchNotes, notesForPerson, notesForParentLink, notesForPartnerLink, type ResearchNote } from './researchNotes';
 
@@ -63,8 +64,16 @@ function Details({person,onSelect,onClose,includeCollateral}:{person:Person;onSe
  <div className="detail-section"><h3>Prameny a důkazy <span>{citations.length}</span></h3>{citations.map(s=><SourceCard key={s.id} source={s} compact/>)}</div>
  </div></aside>
 }
-type View='tree'|'people'|'sources'|'timeline'|'places'|'research';
-const nav:{id:View;name:string;icon:typeof TreePine}[]=[{id:'tree',name:'Rodokmen',icon:GitBranch},{id:'people',name:'Osoby',icon:Users},{id:'sources',name:'Prameny',icon:BookOpen},{id:'timeline',name:'Časová osa',icon:Clock},{id:'places',name:'Místa',icon:MapPin},{id:'research',name:'Výzkum',icon:Layers}];
+function ProjectHistory(){
+ const entries=projectHistory.split(/^## /m).slice(1).map(block=>{
+  const [heading,...lines]=block.trim().split('\n');
+  const [date,...title]=heading.split(' | ');
+  return {date,title:title.join(' | '),items:lines.filter(line=>line.startsWith('- ')).map(line=>line.slice(2)),commits:lines.filter(line=>line.startsWith('Commit: ')).map(line=>line.slice(8).trim()).filter(sha=>/^[a-f0-9]{7,40}$/.test(sha))};
+ });
+ return <div className="project-history"><p className="project-history-intro">Záznamy popisují naši práci na projektu, nikoli data historických událostí. První dny jsou retrospektivně zrekonstruované; další změny se zapisují průběžně. <a href="https://github.com/vhaska/rodokmen/blob/main/research/project-history.md" target="_blank" rel="noreferrer">Deník v GitHubu <ArrowUpRight size={13}/></a></p>{entries.map((entry,i)=><article key={i} className="project-history-entry"><div className="project-history-date">{entry.date}</div><div className="project-history-body"><h2>{entry.title}</h2><ul>{entry.items.map((item,j)=><li key={j}>{item}</li>)}</ul>{entry.commits.length>0&&<div className="project-history-commits">{entry.commits.map(sha=><a key={sha} href={'https://github.com/vhaska/rodokmen/commit/'+sha} target="_blank" rel="noreferrer" title="Související změna v GitHubu">{sha}<ArrowUpRight size={11}/></a>)}</div>}</div></article>)}</div>;
+}
+type View='tree'|'people'|'sources'|'timeline'|'places'|'research'|'history';
+const nav:{id:View;name:string;icon:typeof TreePine}[]=[{id:'tree',name:'Rodokmen',icon:GitBranch},{id:'people',name:'Osoby',icon:Users},{id:'sources',name:'Prameny',icon:BookOpen},{id:'timeline',name:'Časová osa',icon:Clock},{id:'places',name:'Místa',icon:MapPin},{id:'research',name:'Výzkum',icon:Layers},{id:'history',name:'Historie',icon:History}];
 
 function App(){
  const [view,setView]=useState<View>('tree');
@@ -98,7 +107,8 @@ function App(){
  {searchOpen&&query.trim()&&<div className="search-results"><div className="eyebrow">{results.length} výsledků</div>{results.length?results.slice(0,12).map(p=><button key={p.id} onClick={()=>openPerson(p.id)}><span className="result-dot" style={{background:branches[p.branch].color}}/><span><b>{p.name}</b><small>{[lifeDates(p),p.place].filter(Boolean).join(' · ')}</small></span><ChevronRight size={14}/></button>):<p>Nenalezena žádná osoba.</p>}</div>}</div>
  <button className={"icon-btn collateral-toggle "+(tree.includeCollateral?"pressed":"")} title="Zobrazit vedlejší rodové linie" aria-label="Zobrazit vedlejší rodové linie" aria-pressed={tree.includeCollateral} onClick={tree.toggleCollateral}><Users size={17}/><span>Vedlejší</span></button><button className="icon-btn theme-toggle" title={theme==='dark'?'Světlý režim':'Tmavý režim'} aria-label={theme==='dark'?'Zapnout světlý režim':'Zapnout tmavý režim'} onClick={()=>setTheme(theme==='light'?'dark':'light')}>{theme==='light'?<Moon size={18}/>:<Sun size={18}/>}</button></div></header>
  {view==='tree'?<main className="workspace"><TreeView controller={tree} details={details} onPersonSelect={openPerson} onGroupSelect={switchGroup} onShowDetails={()=>setDetails(true)}/>{details&&<Details person={selectedPerson} includeCollateral={tree.includeCollateral} onSelect={openPerson} onClose={()=>setDetails(false)}/>}</main>
- :<main className="content-page"><div className="page-heading"><div><h1>{nav.find(n=>n.id===view)?.name}</h1><p>{view==='people'?'Přehled historických osob v jednotlivých rodových větvích.':view==='sources'?'Matriční záznamy, rodinné doklady a historické mapy.':view==='timeline'?'Doložené a uváděné životní události.':view==='places'?'Obce spojené s historií našich rodů.':'Otázky, které čekají na ověření.'}</p></div></div>
+ :<main className="content-page"><div className="page-heading"><div><h1>{nav.find(n=>n.id===view)?.name}</h1><p>{view==='people'?'Přehled historických osob v jednotlivých rodových větvích.':view==='sources'?'Matriční záznamy, rodinné doklady a historické mapy.':view==='timeline'?'Doložené a uváděné životní události.':view==='places'?'Obce spojené s historií našich rodů.':view==='history'?'Jak jsme společně budovali rodokmen a doplňovali údaje.':'Otázky, které čekají na ověření.'}</p></div></div>
+ {view==='history'&&<ProjectHistory/>}
  {view==='people'&&<><div className="filter-row"><select value={personFilter} onChange={e=>setPersonFilter(e.target.value)} aria-label="Filtrovat rod"><option value="all">Všechny rody</option>{Object.entries(branches).filter(([id])=>id!=='root').map(([id,b])=><option key={id} value={id}>{b.name}</option>)}</select><span>{listedPeople.length} osob</span></div><div className="person-grid">{listedPeople.map(p=><button key={p.id} className="person-list" onClick={()=>openPerson(p.id)}><span className="relative-initial" style={{'--branch':branches[p.branch].color} as React.CSSProperties}>{p.name[0]}</span><span><strong>{p.name}{collateralIds.has(p.id)?" · vedlejší":""}</strong><small>{[lifeDates(p),p.place].filter(Boolean).join(' · ')}</small></span><span className={'evidence-mark evidence-'+p.status} title={confidence[p.status]}>{confidenceVisual[p.status].marker}</span><ChevronRight size={16}/></button>)}</div></>}
  {view==='sources'&&<><div className="filter-row"><select value={sourceFilter} onChange={e=>setSourceFilter(e.target.value)} aria-label="Typ pramene"><option value="all">Všechny prameny</option><option value="register">Matriky</option><option value="family">Rodinné doklady</option><option value="index">Rejstříky</option><option value="map">Historické mapy</option><option value="excerpts">S archivním snímkem</option></select><span>{sources.filter(s=>sourceFilter==='all'||s.type===sourceFilter||(sourceFilter==='excerpts'&&s.excerpts?.length)).length} pramenů</span></div><div className="source-grid">{sources.filter(s=>sourceFilter==='all'||s.type===sourceFilter||(sourceFilter==='excerpts'&&s.excerpts?.length)).map(s=><SourceCard key={s.id} source={s}/>)}</div></>}
  {view==='timeline'&&<div className="global-timeline">{eventList.map((e,i)=><button key={i} className="global-event" onClick={()=>openPerson(e.person.id)}><span className="global-date">{e.date}</span><span className="global-marker" style={{background:branches[e.person.branch].color}}/><span className="event-person"><b>{nameWithLifeDates(e.person)}</b><small>{e.label} · {e.place||e.person.place||''}</small></span><ArrowUpRight size={16}/></button>)}</div>}

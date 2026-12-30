@@ -222,7 +222,7 @@ assert.equal(nameWithLifeDates(undefined), '');
 
 // Chronological chart must preserve all visible people and never confuse estimated
 // birth ranges or archival mentions with complete lifespans.
-const {parseLifeSpan,lifeTimeline,timelinePercentage,timelineDuration}=await import('../src/lifeTimeline.ts');
+const {parseLifeSpan,lifeTimeline,timelinePercentage,timelineDuration,YEAR_HEIGHT,TIMELINE_CARD_W}=await import('../src/lifeTimeline.ts');
 const l=(years:string)=>parseLifeSpan({years});
 assert.deepEqual(l('1872–1941'),{kind:'span',start:1872,end:1941,birthLatest:undefined,label:'1872–1941'});
 assert.equal(l('asi 1804–1805').kind,'birth-range');
@@ -239,10 +239,29 @@ assert.equal(timelineDuration(1900,1980,400),2*timelineDuration(1900,1940,400));
 const {visibleGraph:chronologicalGraph,groupView:chronologicalGroup}=await import('../src/treeView.ts');
 const chronGraph=chronologicalGraph({...chronologicalGroup(),depth:-1});
 const chron=lifeTimeline(chronGraph.nodes);
-assert.equal(chron.rows.length,chronGraph.nodes.length);
-assert.equal(new Set(chron.rows.map(r=>r.person.id)).size,chronGraph.nodes.length);
+assert.equal(chron.nodes.length,chronGraph.nodes.length);
+assert.equal(new Set(chron.nodes.map(r=>r.person.id)).size,chronGraph.nodes.length);
 assert.equal(chron.start%100,0);
-assert.equal(chron.end%100,0);
-assert(chron.rows.every(r=>!collateralIds.has(r.person.id)));
+assert(chron.end>=Math.max(...chron.nodes.flatMap(n=>[n.life.start,n.life.end].filter((y):y is number=>y!==undefined))));
+assert(chron.nodes.every(r=>!collateralIds.has(r.person.id)));
 assert.equal(lifeTimeline([]).hasDates,false);
+for(const n of chron.nodes){
+ if(n.life.kind==='span'&&n.life.end!>n.life.start!){
+  assert.equal(n.y,(n.life.start!-chron.start)*YEAR_HEIGHT);
+  assert.equal(n.height,(n.life.end!-n.life.start!)*YEAR_HEIGHT);
+ }
+ if(!n.yearPositioned)assert(n.y>chron.axisBottom);
+}
+for(const a of chron.nodes)for(const b of chron.nodes)if(a!==b)assert(a.x+TIMELINE_CARD_W<=b.x||b.x+TIMELINE_CARD_W<=a.x||a.y+a.height<=b.y||b.y+b.height<=a.y,'Chronological card overlap: '+a.person.id+' '+b.person.id);
+const shorter=chron.nodes.find(n=>n.person.id==='adolf-1934')!;
+const longer=chron.nodes.find(n=>n.person.id==='marie-1930')!;
+assert(shorter.height<longer.height);
+assert.equal(shorter.height/longer.height,54/82);
 console.log('OK: chronological timeline uses one common scale, preserves pedigree filters and distinguishes uncertain or missing life dates.');
+const {readFileSync}=await import('node:fs');
+const journal=readFileSync(new URL('../research/project-history.md',import.meta.url),'utf8');
+const journalEntries=journal.split(/^## /m).slice(1);
+assert(journalEntries.length>=8,'Project history entries missing');
+assert(journalEntries.every(e=>e.split('\n')[0].includes(' | ')&&/^\- /m.test(e)),'Malformed history entry');
+assert(journal.includes('591a5fd7'),'Initial temporal view not linked in journal');
+console.log('OK: project history has structured chronological entries.');

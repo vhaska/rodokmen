@@ -1,0 +1,57 @@
+# Historie projektu Rodokmen Haškových a spřízněných rodů
+
+Průběžný deník společného výzkumu a vývoje od prosince 2026. Data označují naši práci na projektu, nikoli datum historických událostí. Záznamy před vznikem repozitáře jsou retrospektivní souhrn, nikoli přesný výkaz práce. Zde zaznamenáváme podstatné nálezy, opravy, otevřené otázky a změny webu; osobní údaje žijících lidí a soukromé skeny nezveřejňujeme.
+
+## 25. 12. 2026 | Začátek rodinného archivu
+- Vojtěch zahájil sestavování rodokmenu z úmrtních listů a dalších rodinných dokladů. Cílem je doložit přímou biologickou linii po obou rodičích.
+
+## 26.–27. 12. 2026 | První historické větve
+- Společně jsme začali přepisovat rodinné údaje, křty a sňatky Haške/Haschke, Ducháčkových a Salajových; vznikaly výzkumné soupisy, PDF a diagramy draw.io.
+- Mezi základními prameny jsou matrika křtů Johanna Antona Haschkeho ve Skleném roku 1818 a sňatek Josefa Ducháčka a Leopoldiny Janků roku 1907. Jejich doložené údaje se později přenesly do webu.
+- Vymezili jsme nejisté návaznosti: například totožnost učitele Johanna Haschkeho a starších kandidátů v linii Salaj/Szalay.
+
+## 28. 12. 2026 | Rozšíření mateřské a otcovské větve
+- Výzkum se rozšířil na Kučerovy, Peterkovy a Štěrbovy, zejména Sulkovec, Hlásnici a oblast Poříčí.
+- Čitelný oddací zápis ze Svojanova (1930) a další stažené matriky se staly podkladem pro doplnění rodičů a dat. U Štěrbových byly starší záznamy ponechány jako vodítka, ne jako automaticky připojení předci.
+
+## 29. 12. 2026 | Vznik interaktivního rodokmenu
+- Založen GitHub repozitář a TypeScript/React aplikace, propojeny obě strany rodiny. Web dostal vlastní doménu rodokmen.vojtahaska.cz.
+- Přidali jsme přímé rodové větve Gazda, Kučera a Štěrba, výběr předků kliknutím na osobu a přepínání podle prarodičů.
+- Odstranili jsme matoucí archivní roky z karet a zobrazili jen skutečné životní údaje. Přidali zdrojové odkazy, historické výřezy, jistotu vztahů, výzkumné poznámky a tmavý režim.
+Commit: d06f8089
+Commit: 5bfd4b63
+Commit: 88eb58e5
+Commit: 616779ca
+Commit: 9360b7cf
+Commit: ffeff88c
+Commit: 085c2adc
+Commit: d628e456
+
+## 29. 12. 2026 | Doložení Peterkových a pátrání po učiteli Haschkem
+- Doplnili jsme rodiče Josefy Peterkové a data snoubenců ze sňatku Františka Kučery a Josefy Peterkové 29. 4. 1930.
+- Pro Johanna Haschkeho, učitele ve Skleném, jsme zdokumentovali archivní vodítka; dosud jsme nepotvrdili jeho rodiče ani narození.
+Commit: 4a0eddf2
+Commit: 6449647f
+Commit: b829acb3
+
+## 30. 12. 2026 | Zpřesnění rozsahu výzkumu
+- Vojtěch stanovil priority: Gazdovi, Haške/Haschke, Štěrbovi. Přímí biologičtí předci mají přednost; vedlejší linie oddělené a výchozí stav jejich zobrazení vypnutý.
+- Kontrola již dostupných rodinných dokladů umožnila zpřesnit data a zachytit rozdílné přepisy příjmení. Pokyny pro další práci: FamilySearch, MyHeritage a stažené dokumenty, bez ARONu a bez nových placených předplatných.
+Commit: 200233f7
+
+## 30. 12. 2026 | Průlom v linii Gazda / Vahan
+- Vojtěch navrhl, že Michal Jakda je Michal Gazda; ověřili jsme křest Anny Gazdové v Hutech: narození 6. 2. 1894, křest 7. 2. 1894. Rodiče Michael Gazda a Anna Vahan.
+- Následně jsme doložili jejich sňatek 9. 5. 1892, věk 27 a 22 let. Narození přibližně 1865 a 1870 jsou odhady z věku, nikoli ověřené křty. Předchozí generace zůstávají kandidáty; úmrtí nejsou doložena.
+- V grafu jsme opravili jména a doložili rodinné vazby dvěma originálními zápisy G1 a G2. Podrobnosti jsou v samostatném protokolu Gazda 1892–1894.
+Commit: 047ef325
+Commit: 6ac2747d
+
+## 30. 12. 2026 | První časová vizualizace
+- Přidali jsme volitelný pohled s proporcionální délkou života na vodorovné časové ose; neznámé údaje byly odlišené. Nasazení prošlo.
+- Vojtěch upřesnil, že místo řádkové tabulky chce zachovat typický vzhled rodokmenu, s předky nahoře a současností dole.
+Commit: 591a5fd7
+
+## 30. 12. 2026 | Svislá časová osa a průběžný projektový deník
+- Vytvořili jsme tento deník, aby byl vývoj webu a postup genealogického výzkumu dohledatelný na jednom místě.
+- Přepracovali jsme časové zobrazení: století vlevo, nejstarší známé roky nahoře, přibližný věk odpovídá výšce obdélníku. Původní karty a větvení zůstávají, mezery a nejistá data jsou označeny.
+- Žádné nové genealogické osoby ani údaje o narození či úmrtí jsme při této úpravě nepřidali. Další výzkum zůstává otevřený.

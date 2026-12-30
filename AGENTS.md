@@ -1,0 +1,8 @@
+# Pravidla práce na rodokmenu
+
+- Zachovávej přednost přímých biologických předků; vedlejší linie jsou oddělené a ve výchozím stavu skryté.
+- Nálezy ukládej spolu s originálním pramenem (odkaz, signatura, snímek, přepis, stav ověření). U neověřených návazností neprezentuj hypotézu jako doloženou skutečnost.
+- Používej FamilySearch, MyHeritage a již stažené podklady. Nepoužívej ARON a nekupuj nové předplatné bez souhlasu. Soukromé skeny a údaje žijících osob nepublikuj.
+- Při každé významné úpravě projektu nebo genealogickém nálezu doplň **research/project-history.md**: datum práce, stručný popis společného postupu, co se změnilo či bylo doloženo, nejasnosti a existující odkazy/commity, pokud jsou známé. Zachovej starší záznamy a rozlišuj datum práce od data historického zápisu. Týž deník se zobrazuje na webu v sekci Historie.
+- Svislá časová osa je volitelná a zachovává klasické karty a větvení; úplné životní intervaly mají jednotné měřítko, neúplné nelze vydávat za délku života.
+- Před publikací spusť npm test a npm run build.

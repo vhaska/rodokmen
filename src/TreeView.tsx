@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ReactFlow, Background, BackgroundVariant, Controls, MiniMap, Handle, Position, useReactFlow, ReactFlowProvider, type Node, type Edge, type NodeProps } from '@xyflow/react';
+import { ReactFlow, Background, BackgroundVariant, Controls, MiniMap, Handle, Position, useReactFlow, useViewport, ReactFlowProvider, type Node, type Edge, type NodeProps } from '@xyflow/react';
 import { MapPin, Users, GitFork, Layers, ChevronDown, Download, PanelRightOpen, ArrowLeft, Info, X, Clock } from 'lucide-react';
 import { unions, collateralIds } from './data';
 import { branches, confidence, confidenceVisual, confidenceOrder, evidenceStroke, lifeDates, type Person } from './model';
@@ -8,34 +8,54 @@ import { download, gedcom, graphSvg } from './export';
 import { ALL_GENERATIONS } from './treeView';
 import type { TreeViewController } from './useTreeView';
 import { notesForPerson } from './researchNotes';
-import { LifeTimeline } from './LifeTimeline';
+import { lifeTimeline, YEAR_HEIGHT, type TimeNode } from './lifeTimeline';
 
-type GraphNode=Node<{person:Person;selected:boolean;onSelect:()=>void},'person'>;
+type GraphNode=Node<{person:Person;selected:boolean;onSelect:()=>void;time?:TimeNode},'person'>;
 function PersonNode({data}:NodeProps<GraphNode>){
- const p=data.person;const dates=lifeDates(p);const hasOpenQuestion=['documented','family'].includes(p.status)&&notesForPerson(p.id).some(note=>note.kind==='verify');return <div role="button" tabIndex={0} aria-label={'Zobrazit předky: '+p.name+(dates?' '+dates:'')} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();data.onSelect()}}} className={'person-node evidence-'+p.status+' '+(data.selected?'selected':'')+(p.placeholder?' placeholder':'')+(collateralIds.has(p.id)?' collateral':'')} style={{'--branch':branches[p.branch].color} as React.CSSProperties}>
+ const p=data.person;const time=data.time;const measurable=time?.life.kind==='span'&&time.life.end!>time.life.start!;const dates=lifeDates(p);const hasOpenQuestion=['documented','family'].includes(p.status)&&notesForPerson(p.id).some(note=>note.kind==='verify');return <div role="button" tabIndex={0} aria-label={'Zobrazit předky: '+p.name+(dates?' '+dates:'')} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();data.onSelect()}}} className={'person-node evidence-'+p.status+' '+(data.selected?'selected':'')+(p.placeholder?' placeholder':'')+(collateralIds.has(p.id)?' collateral':'')+(time?' chronological-card '+(!measurable?' incomplete-life':'')+(time.height<83?' compact-life':''):'')} title={time?time.life.label+' · '+time.note:undefined} style={{'--branch':branches[p.branch].color} as React.CSSProperties}>
  <Handle type="target" position={Position.Top} className="handle"/>
- <div className="node-top"><span className="node-avatar">{p.name[0]}</span><div className="node-text"><strong>{p.name}{collateralIds.has(p.id)?' · vedlejší':''}</strong>{dates&&<span>{dates}</span>}</div></div>
+ <div className="node-top"><span className="node-avatar">{p.name[0]}</span><div className="node-text"><strong>{p.name}{collateralIds.has(p.id)?' · vedlejší':''}</strong>{(dates||time)&&<span>{dates||time?.life.label}</span>}</div></div>
+ {time&&<div className="life-card-note">{time.note}</div>}
+ {measurable&&time?.life.birthLatest!==undefined&&<i className="life-birth-uncertainty" style={{height:(time.life.birthLatest-time.life.start!)*YEAR_HEIGHT}}/>}
  <div className="node-footer"><span>{p.placeholder?<><Users size={11}/>Soukromá osoba</>:<><MapPin size={11}/>{p.place||'Místo neznámé'}</>}</span><span className="node-evidence">{hasOpenQuestion&&<span className="open-question-mark" title="Některý údaj nebo vazba potřebuje ověření (viz detail)">?</span>}<span className={'evidence-mark evidence-'+p.status} title={confidence[p.status]} aria-label={confidence[p.status]}>{confidenceVisual[p.status].marker}</span></span></div>
- <Handle type="source" position={Position.Bottom} className="handle"/><Handle id="spouse-left" type="target" position={Position.Left} className="handle"/><Handle id="spouse-right" type="source" position={Position.Right} className="handle"/>
+ <Handle type="source" position={Position.Bottom} className="handle"/>{time&&<><Handle id="parent-left" type="source" position={Position.Left} className="handle"/><Handle id="parent-right" type="source" position={Position.Right} className="handle"/><Handle id="child-left" type="target" position={Position.Left} className="handle" style={{top:12}}/><Handle id="child-right" type="target" position={Position.Right} className="handle" style={{top:12}}/></>}<Handle id="spouse-left" type="target" position={Position.Left} className="handle"/><Handle id="spouse-right" type="source" position={Position.Right} className="handle"/>
  </div>;
 }
 const nodeTypes={person:PersonNode};
 const fitOptions={padding:{top:'22px',bottom:'24px',left:'24px',right:'24px'},maxZoom:1.15} as const;
-function Graph({data,selected,onSelect}:{data:ReturnType<typeof layout>;selected:string;onSelect:(id:string)=>void}){
+function CenturyAxis({time}:{time:ReturnType<typeof lifeTimeline>}){
+ const {y,zoom}=useViewport();
+ return <div className="century-overlay" aria-label="Svislá časová osa">
+  {time.ticks.map(year=><div key={year} className={'century-line '+(year%100===0?'major':'minor')} style={{top:y+(year-time.start)*YEAR_HEIGHT*zoom}}>{(year%100===0||zoom>.6&&year%50===0)&&<span>{year}</span>}</div>)}
+  {time.unknownCount>0&&<div className="century-line undated-line" style={{top:y+time.axisBottom*zoom+12*zoom}}><span>Bez data</span></div>}
+ </div>
+}
+function Graph({data,selected,onSelect,timeline}:{data:ReturnType<typeof layout>;selected:string;onSelect:(id:string)=>void;timeline:boolean}){
  const rf=useReactFlow();
  const surface=useRef<HTMLDivElement>(null);
- const nodes:GraphNode[]=useMemo(()=>data.nodes.map(n=>({id:n.person.id,type:'person',position:{x:n.x,y:n.y},data:{person:n.person,selected:n.person.id===selected,onSelect:()=>onSelect(n.person.id)},draggable:false,selectable:true,style:{width:CARD_W,height:CARD_H}})),[data,selected,onSelect]);
+ const [showLinks,setShowLinks]=useState(true);
+ const time=useMemo(()=>timeline?lifeTimeline(data.nodes):undefined,[data,timeline]);
+ const positioned=time?.nodes||data.nodes;
+ const nodes:GraphNode[]=useMemo(()=>positioned.map(n=>({id:n.person.id,type:'person',position:{x:n.x,y:n.y},data:{person:n.person,selected:n.person.id===selected,onSelect:()=>onSelect(n.person.id),time:timeline?n as TimeNode:undefined},draggable:false,selectable:true,style:{width:CARD_W,height:timeline?(n as TimeNode).height:CARD_H}})),[positioned,selected,onSelect,timeline]);
  const edges:Edge[]=useMemo(()=>{
- const parentEdges:Edge[]=data.edges.map(r=>({id:r.parent+'-'+r.child,source:r.parent,target:r.child,type:'smoothstep',style:{stroke:evidenceStroke(r.status),strokeWidth:2.2,strokeDasharray:confidenceVisual[r.status].dash}}));
- const partnerEdges:Edge[]=unions.flatMap(u=>{const a=data.nodes.find(n=>n.person.id===u.a),b=data.nodes.find(n=>n.person.id===u.b);if(!a||!b||a.y!==b.y)return [];const [left,right]=a.x<b.x?[a,b]:[b,a];if(data.nodes.some(n=>n.y===a.y&&n.x>left.x&&n.x<right.x))return [];return [{id:'union-'+u.a+'-'+u.b,source:left.person.id,target:right.person.id,sourceHandle:'spouse-right',targetHandle:'spouse-left',type:'straight',style:{stroke:evidenceStroke(u.status),strokeWidth:2,strokeDasharray:'2 4'}}];});
+ if(timeline&&!showLinks)return [];
+ const pos=new Map(positioned.map(n=>[n.person.id,n]));
+ const parentEdges:Edge[]=data.edges.map(r=>{
+  const a=pos.get(r.parent),b=pos.get(r.child);
+  const side=a&&b&&b.x>=a.x?'right':'left';
+  return {id:r.parent+'-'+r.child,source:r.parent,target:r.child,type:'smoothstep',...(timeline?{sourceHandle:'parent-'+side,targetHandle:'child-'+(side==='right'?'left':'right')}:{}),style:{stroke:evidenceStroke(r.status),strokeWidth:2.2,strokeDasharray:confidenceVisual[r.status].dash}};
+ });
+ const partnerEdges:Edge[]=unions.flatMap(u=>{const a=data.nodes.find(n=>n.person.id===u.a),b=data.nodes.find(n=>n.person.id===u.b);if(!a||!b||a.y!==b.y)return [];const [left,right]=a.x<b.x?[a,b]:[b,a];if(data.nodes.some(n=>n.y===a.y&&n.x>left.x&&n.x<right.x))return [];const actualLeft=pos.get(left.person.id)!,actualRight=pos.get(right.person.id)!;const [l,r]=actualLeft.x<=actualRight.x?[actualLeft,actualRight]:[actualRight,actualLeft];return [{id:'union-'+u.a+'-'+u.b,source:l.person.id,target:r.person.id,sourceHandle:'spouse-right',targetHandle:'spouse-left',type:'straight',style:{stroke:evidenceStroke(u.status),strokeWidth:2,strokeDasharray:'2 4'}}];});
  return [...parentEdges,...partnerEdges];
- },[data]);
- useEffect(()=>{let frame=0;const fit=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>rf.fitView({...fitOptions,duration:200}))};fit();const observer=new ResizeObserver(fit);if(surface.current)observer.observe(surface.current);return()=>{observer.disconnect();cancelAnimationFrame(frame)}},[data,rf]);
- return <div ref={surface} className="graph-surface"><ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodeClick={(_,n)=>onSelect(n.id)} fitView fitViewOptions={fitOptions} minZoom={.12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
+ },[data,positioned,timeline,showLinks]);
+ useEffect(()=>{let frame=0;const fit=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>time?rf.fitBounds({x:0,y:0,width:time.width,height:time.height},{padding:{top:'32px',bottom:'28px',left:'82px',right:'24px'},duration:200}):rf.fitView({...fitOptions,duration:200}))};fit();const observer=new ResizeObserver(fit);if(surface.current)observer.observe(surface.current);return()=>{observer.disconnect();cancelAnimationFrame(frame)}},[data,rf,time]);
+ return <div ref={surface} className={'graph-surface '+(timeline?'chronological-graph':'')}><ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodeClick={(_,n)=>onSelect(n.id)} fitView={!timeline} fitViewOptions={fitOptions} minZoom={timeline ? .025 : .12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
  <Background variant={BackgroundVariant.Dots} gap={21} size={1} color="var(--dots)"/>
  <Controls position="bottom-left" showInteractive={false}/>
  <MiniMap position="bottom-right" pannable zoomable nodeColor={n=>evidenceStroke((n.data as GraphNode['data']).person.status)} maskColor="var(--minimap-mask)" style={{width:130,height:90}}/>
- </ReactFlow></div>
+ </ReactFlow>
+ {time&&<><CenturyAxis time={time}/><div className="chronological-key"><label><input type="checkbox" checked={showLinks} onChange={e=>setShowLinks(e.target.checked)}/>Vazby</label><span>Výška = délka života · přerušované karty = neúplná data</span></div></>}
+ </div>
 }
 export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShowDetails}:{controller:TreeViewController;details:boolean;onPersonSelect:(id:string)=>void;onGroupSelect:(id:string)=>void;onShowDetails:()=>void}){
  const {state,graph,selectedId:selected,canGoBack,goBack,setDepth}=controller;
@@ -76,7 +96,7 @@ export function TreeView({controller,details,onPersonSelect,onGroupSelect,onShow
   <div className="export-wrap"><button className="toolbar-btn tool-icon" title="Export" aria-label="Export" aria-expanded={exportOpen} onClick={()=>{setExportOpen(!exportOpen);setLegendOpen(false)}}><Download size={16}/></button>{exportOpen&&<div className="export-menu"><button onClick={()=>{download('rodokmen.ged',gedcom(controller.includeCollateral),'text/plain;charset=utf-8');setExportOpen(false)}}>{controller.includeCollateral?'Celý rodokmen':'Přímí předci'} · GEDCOM</button><button onClick={()=>{download('rodokmen.svg',graphSvg(graph.nodes,graph.edges),'image/svg+xml');setExportOpen(false)}}>{timelineMode?'Klasický strom · SVG':'Viditelný graf · SVG'}</button></div>}</div>
   {!details&&<button className="toolbar-btn tool-icon" title="Zobrazit detail" aria-label="Zobrazit detail" onClick={onShowDetails}><PanelRightOpen size={17}/></button>}
  </div>
- <div className="graph-content">{timelineMode?<LifeTimeline nodes={graph.nodes} edges={graph.edges} selected={selected} onSelect={onPersonSelect}/>:<ReactFlowProvider key={group+":"+focus}><Graph data={graph} selected={selected} onSelect={onPersonSelect}/></ReactFlowProvider>}</div>
+ <div className="graph-content"><ReactFlowProvider key={group+":"+focus+":"+timelineMode}><Graph data={graph} selected={selected} onSelect={onPersonSelect} timeline={timelineMode}/></ReactFlowProvider></div>
  </section>;
 }
 

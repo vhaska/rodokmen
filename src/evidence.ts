@@ -7,6 +7,9 @@ const record=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'record',
 const film=(id:string,...excerpts:SourceExcerpt[]):Partial<Source>=>({url:'https://www.familysearch.org/search/film/'+id,linkKind:'film',excerpts});
 const map=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'map',excerpts});
 export const evidence:Record<string,Partial<Source>>={
+ W1:record(),
+ W2:record(),
+ W3:record(),
  G1:record(),
  G2:record(),
  G3:record(),
@@ -44,4 +47,5 @@ export const evidence:Record<string,Partial<Source>>={
  M5:map(img('M5-map','Císařský povinný otisk III')),
  M6:map(img('M6-map','Sklené, územní kontext indikační skici'),img('M6-detail','Detail mapy v okolí čp. 16 a parcely 42')),
 };
+
 

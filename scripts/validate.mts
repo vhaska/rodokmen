@@ -28,7 +28,7 @@ function visit(id:string,path:Set<string>){
   for(const r of relationships.filter(r=>r.child===id))visit(r.parent,new Set([...path,id]));
 }
 for(const p of people)visit(p.id,new Set());
-for(const s of sources)if(s.url){const url=new URL(s.url);assert.equal(url.protocol,'https:');assert(['www.familysearch.org','ags.cuzk.cz','www.mza.cz','www.wikitree.com','www.minv.sk'].includes(url.hostname),'Unapproved external source host');}
+for(const s of sources)if(s.url){const url=new URL(s.url);assert.equal(url.protocol,'https:');assert(['www.familysearch.org','ags.cuzk.cz','www.mza.cz','www.wikitree.com','www.minv.sk','www.matriken.de'].includes(url.hostname),'Unapproved external source host');}
 assert(people.find(p=>p.id==='adolf-1905')?.years.includes('1909'),'Conflicting year must remain visible');
 console.log('OK: '+people.length+' persons, '+relationships.length+' parent relationships, '+unions.length+' unions, '+sources.length+' sources; no broken references or ancestry cycles.');
 
@@ -198,7 +198,10 @@ for(const u of unions.filter(u=>isUncertain(u.status)))
 // A task's context and relation metadata must not turn it into somebody else's personal task.
 assert.deepEqual(notesForPerson('johann-ucitel').map(n=>n.id),['teacher-origin']);
 assert.deepEqual(notesForPerson('johanna-walsch').map(n=>n.id),[]);
-assert.deepEqual(notesForPerson('mathias-walsch').map(n=>n.id),[]);
+assert.deepEqual(notesForPerson('mathias-walsch').map(n=>n.id),['walsch-mathias-identity']);
+assert.equal(people.find(p=>p.id==='josef-walsch-1725')?.years,'1725–1775');
+assert.equal(unions.find(u=>u.a==='josef-walsch-1725'&&u.b==='johanna-fuchs')?.date,'11. 1. 1750');
+for(const id of ['andreas-walsch-1718','valentin-schlogel-1718','mathes-walsch-1718','christina-schlogel','barthl-fuchs','josef-walsch-1725','johanna-fuchs'])assert(ancestry.has(id),'Missing connected Walsch ancestor: '+id);
 assert(!notesForPerson('adolf-1872').some(n=>n.id==='johann-identity'));
 assert(notesForParentLink({parent:'jan-1818',child:'adolf-1872'}).some(n=>n.id==='johann-identity'));
 assert(!notesForPerson('matej-duchacek').some(n=>n.id==='anna-duchacek-birth'));
@@ -279,3 +282,4 @@ assert(journalEntries.length>=8,'Project history entries missing');
 assert(journalEntries.every(e=>e.split('\n')[0].includes(' | ')&&/^\- /m.test(e)),'Malformed history entry');
 assert(journal.includes('591a5fd7'),'Initial temporal view not linked in journal');
 console.log('OK: project history has structured chronological entries.');
+

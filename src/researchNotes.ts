@@ -16,6 +16,23 @@ export type ResearchNote = {
   partnerLinks?: [string,string][];
 };
 export const researchNotes: ResearchNote[] = [
+  {id:'walsch-mathias-identity',branch:'haska',kind:'verify',title:'Návaznost Mathiase Walsche na Johannu Haschke',
+    reason:'W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, věk 26 namísto 28; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako sedlák č. 6. Sňatek rodičů W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny, nikoli jeho věk či rodiče. Návaznost je silně pravděpodobná, ne absolutní; svatba a vlastní křest mladší Johanny ani přesný odkaz na úmrtí Mathiase dosud nejsou doloženy.',
+    next:'Najít vlastní křest Johanny Walsch a sňatek s učitelem Haschkem, porovnat rodiče, čp. a věk. Doložit úmrtí Mathiase v originálu. Porovnat všechny stejnojmenné rodiny.',
+    people:['mathias-walsch'],sources:['H5','W1','W2','W3','W4','W6','W10'],parentLinks:[['josef-walsch-1725','mathias-walsch'],['johanna-fuchs','mathias-walsch']]},
+  {id:'walsch-andreas-origin',branch:'haska',kind:'extend',title:'Rozlišit dva Andrease Walsche',
+    reason:'W7 jmenuje otce ženicha Mathese Andrease, ale W8 uvádí dva stejnojmenné zemřelé (1715, věk 40; 1728, věk 59). W9: Andreas, syn zemřelého Mathese, se oženil 1697 s Ludmillou; jiný kandidát, vdovec Andreas, 1714 s Barbarou. W10: Ludmilla je roku 1717 vdovou. Starší generace Mathese z roku 1697 není bezpečně propojena s přímou linií.',
+    next:'Najít křest Mathese, porovnat obě rodiny a gruntovní knihy Skleného. Nepřipojovat staršího Mathese ani žádnou z manželek k Andreasovi bez důkazu.',
+    people:['andreas-walsch-1718'],sources:['W7','W8','W9','W10']},
+  {id:'schlogel-older',branch:'haska',kind:'extend',title:'Ověřit životní data rodiny Schlögel',
+    reason:'W7 jmenuje Valentina jako otce Christiny. W8 uvádí kandidáty: Valentin zemřel 1720 ve věku 69 let, Christina Walsch zemřela 1749 ve věku 63 let. W10 uvádí Valentina a Salomenu jako rodiče Martina 1690, W8 úmrtí Salomeny 1707. Totožnost s Christininými rodiči není jistá, proto jsou životní data i Salomena ponechány mimo graf.',
+    next:'Ověřit úmrtí a křest Christiny a sňatek Valentina v originálech; hledat před rokem 1688, pokud věk z úmrtí 1749 souhlasí.',
+    people:['valentin-schlogel-1718','christina-schlogel'],sources:['W7','W8','W10']},
+  {id:'fuchs-origin',branch:'haska',kind:'extend',title:'Původ Johanny Fuchs z Hradce nad Svitavou',
+    reason:'Přepis sňatku W4 uvádí Johannu Fuchs z Greifendorfu a otce Barthla. Vlastní křest ani sňatek rodičů dosud nenalezen. Kmotra Christina Fuchs v jiné rodině není důkaz příbuznosti.',
+    next:'Prohledat originální křestní matriku Hradec nad Svitavou M23-2321 přibližně 1715–1735 a oddací M23-2327, hledat Barthl/Barthel/Bartholomäus Fuchs. Ověřit i varianty pravopisu.',
+    people:['johanna-fuchs','barthl-fuchs'],sources:['W4','W10']},
+
   {id:'adolf-birth',branch:'haska',kind:'verify',title:'Rozpor v datu narození Adolfa Haške',
     reason:'Rodný list syna uvádí 11. 5. 1905 (H1); náhrobek uvádí 11. 5. 1909 (H2). Podle dosavadního hledání jsme zápis v roce 1905 nenašli; to samo nedokazuje rok 1909. Kniha narozených M-17 7550 končí rokem 1908.',
     next:'Prohledat dostupné snímky FamilySearch nebo již stažené matriky pro Vítějeves (roky 1905 a 1909); ověřit rodiče, číslo domu a úmrtí 20. 12. 1937. Zápis z roku 1909 není ověřen. Pokud vhodný snímek není dostupný, úkol odložit.',
@@ -156,4 +173,5 @@ export const notesForParentLink = (r:Pick<Relationship,'parent'|'child'>) =>
   researchNotes.filter(n=>n.parentLinks?.some(([parent,child])=>parent===r.parent&&child===r.child));
 export const notesForPartnerLink = (u:Pick<Union,'a'|'b'>) =>
   researchNotes.filter(n=>n.partnerLinks?.some(([a,b])=>(a===u.a&&b===u.b)||(a===u.b&&b===u.a)));
+
 

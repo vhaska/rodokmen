@@ -91,3 +91,8 @@ Commit: 6964b68e
 - Dohledán výzkum Burkharda Götzla pro Haschke/Haschka z Boršova od roku 1677 (výchozí osoba 3547, 3 212 potomků k 1. 9. 2026). Autor uvádí předka Johanna narozeného 1767; vztah k našemu učiteli ve Skleném není prokázán.
 - Zaznamenány další regionální a zahraniční rodové stopy, konkrétní odkazy a signatury boršovských matrik, především index M-2 1538. Podrobnosti v [protokolu Haschke–Boršov](haschke-borsov.md); odkazy přidány do výzkumné poznámky u učitele Johanna.
 - Připraven německý dotaz pro genealoga; jeho odeslání nepotvrzeno. Originální matriky ani Götzlova neveřejná databáze v této etapě nebyly prohlédnuty; graf a potvrzené vztahy se nemění.
+
+
+## 30. 12. 2026 | Tři generace Walschových a nová větev Fuchs
+- Vojtěch poskytl přepisy křtů, oddavek a úmrtí Skleného z let 1688–1784 a výslovně schválil jejich použití. Sňatek Josefa Walsche a Johanny Fuchs 11. 1. 1750 jmenuje otce Mathese Walsche a Barthla Fuchse; křest Josefa 19. 3. 1725 a úmrtí 30. 1. 1775 (sedlák č. 6, 50 let) souhlasí. Sňatek Mathese a Christiny Schlögel 23. 11. 1718 uvádí otce Andrease a Valentina.
+- Sedm nových předků zapsáno do grafu, sňatky a křty doplněny; prameny W1–W10 rozlišují originální snímky FamilySearch a pozdější přepisy. Napojení Mathiase 1761 na H5 je označeno „pravděpodobné“. Starší Mathes (otec Andrease 1697), Salomena, ani kandidátní úmrtí Andrease, Valentina a Christiny nejsou vydáváni za potvrzené údaje. Podrobné identifikátory a řádky jsou v [protokolu Walsch–Fuchs–Schlögel](walsch-fuchs-schlogel.md).

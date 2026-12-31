@@ -601,3 +601,282 @@ Object.assign(translations, {
   ]
 });
 translations['Ovládání grafu']=['Diagrammsteuerung','Graph controls'];
+
+Object.assign(translations,{
+  "Možné úmrtí prvního jmenovce": [
+    "Möglicher Tod des ersten Namensvetters",
+    "Possible death of the first namesake"
+  ],
+  "40 let; totožnost neověřena.": [
+    "40 Jahre; Identität ungeprüft.",
+    "40 years old; identity unverified."
+  ],
+  "Možné úmrtí druhého jmenovce": [
+    "Möglicher Tod des zweiten Namensvetters",
+    "Possible death of the second namesake"
+  ],
+  "59 let; totožnost neověřena.": [
+    "59 Jahre; Identität ungeprüft.",
+    "59 years old; identity unverified."
+  ],
+  "Možné úmrtí jmenovce": [
+    "Möglicher Tod eines Namensvetters",
+    "Possible death of a namesake"
+  ],
+  "69 let; totožnost neověřena.": [
+    "69 Jahre; Identität ungeprüft.",
+    "69 years old; identity unverified."
+  ],
+  "Možné úmrtí jmenovkyně": [
+    "Möglicher Tod einer Namensvetterin",
+    "Possible death of a female namesake"
+  ],
+  "63 let; totožnost neověřena.": [
+    "63 Jahre; Identität ungeprüft.",
+    "63 years old; identity unverified."
+  ],
+  "Doložena jako vdova": [
+    "Als Witwe belegt",
+    "Documented as a widow"
+  ],
+  "Nevěsta Barbara, 24 let; ženich Mathes, 26 let. Barbara zatím není přiřazena jako matka Johanny.": [
+    "Braut Barbara, 24 Jahre; Bräutigam Mathes, 26 Jahre. Barbara ist bisher nicht als Mutter von Johanna zugeordnet.",
+    "Bride Barbara aged 24; groom Mathes aged 26. Barbara has not yet been identified as Johanna's mother."
+  ],
+  "Doložené působiště": [
+    "Belegter Wirkungsort",
+    "Documented place of activity"
+  ],
+  "Čp. 16 uvedeno retrospektivně v H3.": [
+    "Hausnummer 16 wird rückblickend in H3 genannt.",
+    "House no. 16 is mentioned retrospectively in H3."
+  ],
+  "Narození (rodný list syna)": [
+    "Geburt (Geburtsurkunde des Sohnes)",
+    "Birth (son's birth certificate)"
+  ],
+  "Preferovaná varianta H1; rok je v rozporu s náhrobkem.": [
+    "Bevorzugte Variante H1; das Jahr widerspricht dem Grabstein.",
+    "Preferred H1 variant; the year conflicts with the gravestone."
+  ],
+  "Narození (alternativa z náhrobku)": [
+    "Geburt (Alternative vom Grabstein)",
+    "Birth (alternative from gravestone)"
+  ],
+  "Alternativní datum, nikoli druhé narození.": [
+    "Alternatives Datum, keine zweite Geburt.",
+    "Alternative date, not a second birth."
+  ],
+  "Změna příjmení": [
+    "Änderung des Familiennamens",
+    "Change of surname"
+  ],
+  "Haške → Haška; dřívější rodinný přepis.": [
+    "Haške → Haška; frühere Familienabschrift.",
+    "Haške → Haška; earlier family transcription."
+  ],
+  "Možné místo úmrtí": [
+    "Möglicher Sterbeort",
+    "Possible place of death"
+  ],
+  "Místo pouze rodinná vzpomínka.": [
+    "Ort nur aus Familienerinnerung.",
+    "Place based only on family recollection."
+  ],
+  "Pohřeb podle rodinné vzpomínky": [
+    "Beisetzung laut Familienerinnerung",
+    "Burial according to family recollection"
+  ],
+  "Možný rejstříkový záznam": [
+    "Möglicher Registereintrag",
+    "Possible register entry"
+  ],
+  "Adolf Haška v představenstvu družstva; identitu ověřit.": [
+    "Adolf Haška im Vorstand der Genossenschaft; Identität prüfen.",
+    "Adolf Haška on the cooperative board; identity to verify."
+  ],
+  "Členka představenstva družstva; rejstřík Jednoty uvádí shodné datum narození, identita neověřena.": [
+    "Mitglied des Genossenschaftsvorstands; das Jednota-Register nennt dasselbe Geburtsdatum, Identität ungeprüft.",
+    "Cooperative board member; the Jednota register gives the same birth date, identity unverified."
+  ],
+  "Při sňatku syna už byl zemřelý.": [
+    "Bei der Heirat des Sohnes bereits verstorben.",
+    "Already deceased when his son married."
+  ],
+  "Odhad narození": [
+    "Geschätzte Geburt",
+    "Estimated birth"
+  ],
+  "Věk při sňatku asi 25 let.": [
+    "Alter bei der Heirat etwa 25 Jahre.",
+    "Age at marriage about 25."
+  ],
+  "Bydliště rodiny při sňatku": [
+    "Wohnort der Familie bei der Heirat",
+    "Family residence at marriage"
+  ],
+  "Věk při sňatku asi 35 let.": [
+    "Alter bei der Heirat etwa 35 Jahre.",
+    "Age at marriage about 35."
+  ],
+  "Čp. 14 podle archivního soupisu z 27. 12. 2026.": [
+    "Hausnummer 14 laut Archivübersicht vom 27.12.2026.",
+    "House no. 14 according to archival inventory dated 27 December 2026."
+  ],
+  "Podle věku při sňatku.": [
+    "Nach dem Alter bei der Heirat.",
+    "Based on age at marriage."
+  ],
+  "Možný křest kandidáta": [
+    "Mögliche Taufe des Kandidaten",
+    "Possible baptism of the candidate"
+  ],
+  "Dlhá Lúka je nejisté čtení; totožnost i příjmení nejisté.": [
+    "Dlhá Lúka ist eine unsichere Lesung; Identität und Nachname sind unsicher.",
+    "Dlhá Lúka is an uncertain reading; identity and surname are uncertain."
+  ],
+  "Totožnost s ženichem 1824 není jistá.": [
+    "Identität mit dem Bräutigam von 1824 ist ungewiss.",
+    "Identity with the groom of 1824 is uncertain."
+  ],
+  "Věk 26 let při sňatku. Křest S2 je pouze velmi pravděpodobně jeho.": [
+    "Bei der Heirat 26 Jahre alt. Taufe S2 gehört sehr wahrscheinlich zu ihm, ist jedoch nicht gesichert.",
+    "Age 26 at marriage. Baptism S2 is very probably his, but not confirmed."
+  ],
+  "Bydliště při sňatku": [
+    "Wohnort bei der Heirat",
+    "Residence at marriage"
+  ],
+  "Rodinný doklad uvádí povolání": [
+    "Familienurkunde nennt den Beruf",
+    "Family document states occupation"
+  ],
+  "V domácnosti.": [
+    "Hausfrau.",
+    "Homemaker."
+  ],
+  "Číslo domu pravděpodobně 7, neověřeno.": [
+    "Hausnummer wahrscheinlich 7, ungeprüft.",
+    "House number probably 7, unverified."
+  ],
+  "Trvalé bydliště": [
+    "Ständiger Wohnsitz",
+    "Permanent residence"
+  ],
+  "Bydliště": [
+    "Wohnort",
+    "Residence"
+  ],
+  "Totožnost se zemřelým otcem Josefa silně pravděpodobná.": [
+    "Identität mit Josefs verstorbenem Vater sehr wahrscheinlich.",
+    "Identity with Josef's deceased father highly probable."
+  ],
+  "Pravděpodobné úmrtí": [
+    "Wahrscheinlicher Tod",
+    "Probable death"
+  ],
+  "Shoda domu i jména; rodiče neuvedeni.": [
+    "Haus und Name stimmen überein; Eltern nicht genannt.",
+    "House and name match; parents not named."
+  ],
+  "Pravděpodobný pohřeb": [
+    "Wahrscheinliche Beisetzung",
+    "Probable burial"
+  ],
+  "Totožnost zemřelé velmi pravděpodobná.": [
+    "Identität der Verstorbenen sehr wahrscheinlich.",
+    "Identity of the deceased highly probable."
+  ],
+  "Přípis dokládá Tomášův sňatek s vdovou Annou, pravděpodobně Fuzia; její ztotožnění s Annou Gazdovou zatím neověřeno.": [
+    "Der Randvermerk belegt Tomášs Heirat mit der Witwe Anna, vermutlich Fuzia; ihre Identität mit Anna Gazdová ist noch ungeprüft.",
+    "The annotation documents Tomáš's marriage to the widow Anna, probably Fuzia; her identity with Anna Gazdová remains unverified."
+  ],
+  "Životní údaje": [
+    "Lebensdaten",
+    "Vital records"
+  ],
+  "Další životní události": [
+    "Weitere Lebensereignisse",
+    "Other life events"
+  ],
+  "Sňatek / partnerství": [
+    "Heirat / Partnerschaft",
+    "Marriage / partnership"
+  ],
+  "Nezjištěno": [
+    "Nicht ermittelt",
+    "Not established"
+  ],
+  "Datum nezjištěno": [
+    "Datum unbekannt",
+    "Date unknown"
+  ],
+  "Místo nezjištěno": [
+    "Ort unbekannt",
+    "Place unknown"
+  ],
+  "místo nezjištěno": [
+    "Ort unbekannt",
+    "place unknown"
+  ],
+  "Varianty jména": [
+    "Namensvarianten",
+    "Name variants"
+  ],
+  "s údajem o narození": [
+    "mit Geburtsangabe",
+    "with birth information"
+  ],
+  "s údajem o úmrtí": [
+    "mit Sterbeangabe",
+    "with death information"
+  ],
+  "s datovaným sňatkem": [
+    "mit datierter Heirat",
+    "with dated marriage"
+  ],
+  "Pouze osoby s neúplnými životními údaji": [
+    "Nur Personen mit unvollständigen Lebensdaten",
+    "Only people with incomplete vital records"
+  ],
+  "Osoba / rodová větev": [
+    "Person / Familienzweig",
+    "Person / family branch"
+  ],
+  "Žádná osoba neodpovídá filtru.": [
+    "Keine Person entspricht dem Filter.",
+    "No person matches the filter."
+  ],
+  "Životní údaje, jejich prameny a mezery ve výzkumu. Kliknutím na osobu otevřete úplný detail.": [
+    "Lebensdaten, ihre Quellen und Forschungslücken. Klicken Sie auf eine Person, um alle Details zu öffnen.",
+    "Vital records, sources and research gaps. Click a person to open the full details."
+  ],
+  "Bez nejistých vazeb": [
+    "Ohne unsichere Verbindungen",
+    "Without uncertain relationships"
+  ],
+  "Tabelle1, řádek / č. zápisu 303 / 302.": [
+    "Tabelle1, Zeile / Eintragsnummer 303 / 302.",
+    "Tabelle1, row / entry no. 303 / 302."
+  ],
+  "Tabelle1, řádek / č. zápisu 320 / 319.": [
+    "Tabelle1, Zeile / Eintragsnummer 320 / 319.",
+    "Tabelle1, row / entry no. 320 / 319."
+  ],
+  "Tabelle1, řádek / č. zápisu 321 / 320.": [
+    "Tabelle1, Zeile / Eintragsnummer 321 / 320.",
+    "Tabelle1, row / entry no. 321 / 320."
+  ],
+  "Tabelle1, řádek / č. zápisu 606 / 605.": [
+    "Tabelle1, Zeile / Eintragsnummer 606 / 605.",
+    "Tabelle1, row / entry no. 606 / 605."
+  ],
+  "Tabelle1, řádek / č. zápisu 630 / 629.": [
+    "Tabelle1, Zeile / Eintragsnummer 630 / 629.",
+    "Tabelle1, row / entry no. 630 / 629."
+  ],
+  "Tabelle1, řádek / č. zápisu 661 / 660.": [
+    "Tabelle1, Zeile / Eintragsnummer 661 / 660.",
+    "Tabelle1, row / entry no. 661 / 660."
+  ]
+});

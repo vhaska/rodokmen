@@ -72,7 +72,7 @@ Pro veřejné výřezy z historických pramenů použij přesný odkaz a popis. 
 
 ## 6. Technická úprava nálezu
 
-1. Přidat nebo aktualizovat zdroj v `src/data.ts`; případný typ odkazu/výřez v `src/evidence.ts`.
+1. Přidat nebo aktualizovat zdroj v `src/archive/sources.ts`; případný typ odkazu/výřez v `src/evidence.ts`. Osoby a události v `src/archive/people.ts`, sňatky a rodinné vazby v `src/archive/relationships.ts`. Každé tvrzení má ID zdroje a stav jistoty.
 2. Upravit osobu podle jejího stabilního ID, včetně pole years, events, summary a sources.
 3. Přidat právě doloženou rodičovskou nebo partnerskou vazbu s nezávislou jistotou.
 4. Je-li nový nález pouze vodítkem, přidat či upravit `src/researchNotes.ts`, nikoliv vydávat ho za potvrzenou osobu.
@@ -94,3 +94,10 @@ Commit: <existující krátké nebo plné SHA>
 ```
 
 Položky Commit jsou volitelné a musejí odkazovat na skutečnou dřívější změnu. Vlastní hash nového commitu neznáme před vytvořením, proto ho nevymýšlíme; lze ho doplnit při příští úpravě. Záznamy připojuj chronologicky a neodstraňuj historii. Datum práce odděluj od historického data života.
+
+## Kontrola úplnosti po výzkumu
+
+1. Vstupní podklady ukládej lokálně do `private/originals/` (ignorováno Gitem), veřejné historické výřezy pouze do `public/evidence/`. Seznam a provenience musí být v katalogu pramenů.
+2. Přepisy a přesné citace jsou v `src/archive/sources.ts` a protokolech `research/`. Výzkumné hypotézy nesmějí být automaticky sloučeny s osobou.
+3. Narození, křty, úmrtí, pohřby, bydliště a další události zapiš samostatně, s vlastním datem, místem, stavem a zdrojem. Přibližné datum nikdy nezaměňuj za přesné. Sňatek zapiš jednou na dvojici v registru vazeb.
+4. Spusť `npm run archive`, ověř `research/coverage.md` a CSV, pak `npm test && npm run build`. V přehledu odhal chybějící údaje a do výzkumných úkolů zaznamenej, proč chybí nebo co ověřit.

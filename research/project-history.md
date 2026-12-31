@@ -101,3 +101,10 @@ Commit: 6964b68e
 ## 31. 12. 2026 | Česká, německá a anglická verze webu
 - Přidán jednoklikový přepínač tří vlajek s trvale uloženým výběrem jazyka. Přeloženo rozhraní, souhrny 70 osob, údaje, vztahy a názvy pramenů a výzkumných úkolů.
 - Zdrojové zápisy, archivní přepisy, signatury a výzkumný deník zůstávají v originále. Nezměněny osoby, rodinné vazby, životní data a exportní formáty.
+
+## 31. 12. 2026 | Jednotný datový archiv a opravený GEDCOM
+- Provedena revize veřejných registrů, starších PDF a textových přepisů diagramů. Doplněny čp. v životních událostech, odhadované roky narození, mezní data úmrtí, známá místa sňatků, doložené varianty jména a dřívější rejstříková a rodinná vodítka.
+- Přidáno šest vedlejších historických Walschových z W10 a oddělená starší Anna Vahanová 1868 (G5/G6), jejíž pravděpodobné úmrtí je označeno samostatně.
+- Prameny, osoby a rodinné vazby rozděleny do samostatných registrů. Web i standardní GEDCOM čtou stejná data. V sekci Osoby je tabulka pokrytí životních údajů; generován GEDCOM, CSV a audit mezer.
+- Sporné údaje ani žijící příbuzní nejsou vydáváni za doložené skutečnosti. Anonymní uzly jsou exportovány, aby se obě strany propojily. Testy kontrolují strukturu, vazby, zdroje a synchronizaci exportů; skutečné chování konkrétní genealogické aplikace vyžaduje kontrolní import.
+- Podrobnosti viz [revize podkladů](data-audit-2026-12-31.md) a [generovaný přehled](coverage.md).

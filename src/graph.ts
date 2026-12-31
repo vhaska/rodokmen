@@ -80,7 +80,7 @@ export function layout(roots:string[],depthLimit:number,showHypotheses:boolean,o
  return {nodes:all,edges,maxDepth};
 }
 export function normalize(q:string){return q.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
-export function matchPerson(p:Person,q:string){return normalize([p.name,p.years,p.place,p.occupation,p.summary,...(p.aliases||[])].join(' ')).includes(normalize(q))}
+export function matchPerson(p:Person,q:string){return normalize([p.name,p.years,p.place,p.occupation,p.summary,p.birthName,...(p.aliases||[]),...(p.events||[]).flatMap(e=>[e.label,e.date,e.place,e.note,e.sources.join(' ')]),...partnersOf(p.id).flatMap(u=>[u.date,u.place,u.note])].join(' ')).includes(normalize(q))}
 export function related(p:Person):{relation:string;person:Person;edge?:Relationship;union?:Union;sharedParentEdge?:Relationship}[]{
  const result:{relation:string;person:Person;edge?:Relationship;union?:Union;sharedParentEdge?:Relationship}[]=[];
  const seen=new Set<string>([p.id]);

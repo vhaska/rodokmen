@@ -6,7 +6,8 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "node --experimental-strip-types scripts/validate.mts"
+    "test": "node --experimental-strip-types scripts/validate.mts && node --experimental-strip-types scripts/validate-gedcom.mts && node --experimental-strip-types scripts/archive.mts --check",
+    "archive": "node --experimental-strip-types scripts/archive.mts --write"
   },
   "keywords": [],
   "author": "",

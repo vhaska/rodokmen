@@ -1,0 +1,77 @@
+import type { Relationship, Union, Confidence } from '../model.ts';
+const r=(parent:string,child:string,status:Confidence,sources:string[],note?:string):Relationship=>({parent,child,status,sources,note});
+export const directRelationships:Relationship[]=[
+  r('andreas-walsch-1718','mathes-walsch-1718','documented',['W7'],'Otec jmenován v přepisu sňatku; konkrétní identita staršího Andrease zůstává otevřená.'),
+  r('valentin-schlogel-1718','christina-schlogel','documented',['W7'],'Otec jmenován v přepisu sňatku.'),
+  r('mathes-walsch-1718','josef-walsch-1725','documented',['W5','W7','W4']),
+  r('christina-schlogel','josef-walsch-1725','documented',['W5','W7']),
+  r('barthl-fuchs','johanna-fuchs','documented',['W4']),
+  r('josef-walsch-1725','mathias-walsch','probable',['W1','W2','W3','W4','W6'],'Křest W1 přímo dokládá rodiče Mathiase 1761; identita s otcem Johanny 1818 je podložená shodou jména, domu a dalšího křtu, nikoli jejím vlastním křtem.'),
+  r('johanna-fuchs','mathias-walsch','probable',['W1','W4','W10'],'Křest W1 jmenuje matku Johannu, sňatek W4 uvádí její rodné příjmení. Jde o silně pravděpodobnou identitu s rodiči Mathiase známého z H5.'),
+  r('mathias-walsch','johanna-walsch','documented',['H5']),
+  r('johann-ucitel','jan-1818','documented',['H5']),r('johanna-walsch','jan-1818','documented',['H5']),
+  r('jan-1818','adolf-1872','probable',['H3','H5'],'Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.'),
+  r('terezie-meisl','adolf-1872','documented',['H3']),r('adolf-1872','adolf-1905','family',['H1']),r('frantiska-svobodova','adolf-1905','family',['H1']),
+  r('adolf-1905','adolf-1934','family',['H1']),r('marie-1910','adolf-1934','family',['H1']),
+  r('jakub-1700','daniel-1776','documented',['D7']),r('marina','daniel-1776','documented',['D7'],'Nejisté je čtení jména, nikoli existence matky.'),
+  r('matej-duchacek','anna-duchackova','documented',['D6']),
+  r('daniel-1776','jakub-1805','documented',['D5']),r('anna-duchackova','jakub-1805','documented',['D5']),r('frantisek-kovar','katerina-kovarova','documented',['D5']),
+  r('jakub-1805','josef-1847','documented',['D4']),r('katerina-kovarova','josef-1847','documented',['D4']),
+  r('josef-1847','josef-1876','documented',['D2']),r('veronika-kovarova','josef-1876','documented',['D2']),
+  r('josef-1876','marie-1910','family',['H1','D1'],'Rodinný soupis; vlastní křest Marie chybí.'),r('leopoldina-janku','marie-1910','family',['H1','D1']),
+  r('adam-kandidat','matyas-szalay','uncertain',['S8']),r('sofie-kandidat','matyas-szalay','uncertain',['S8']),
+  r('matyas-szalay','jan-szalay','uncertain',['S6','S7']),r('maria-viparina','jan-szalay','uncertain',['S6','S7']),
+  r('jan-szalay','petr-salaj','probable',['S2']),r('maria-piszony','petr-salaj','probable',['S2']),
+  r('petr-salaj','tomas-1894','documented',['S3']),r('veronika-kuranova','tomas-1894','documented',['S3']),
+  r('joannes-gazda','michal-jakda','probable',['G2','G3']),r('susanna-hlavajcsik','michal-jakda','probable',['G2','G3']),
+  r('josephus-vahan','anna-vakano','probable',['G2','G4','G5','G6']),r('johanna-shott','anna-vakano','probable',['G2','G4','G5','G6']),
+  r('michal-jakda','anna-gazdova','documented',['G1','S4']),r('anna-vakano','anna-gazdova','documented',['G1','S4']),
+  r('tomas-1894','marie-1930','family',['S4']),r('anna-gazdova','marie-1930','family',['S4']),
+  r('josef-kucera','frantisek-1906','documented',['K1']),r('marie-peterkova','josefa-peterkova','documented',['K1']),r('vaclav-peterka','josefa-peterkova','documented',['K1']),
+  r('frantisek-1906','frantisek-1932','family',['S4']),r('josefa-peterkova','frantisek-1932','family',['S4']),
+  r('josefa-krcilova','frantisek-1906','documented',['K1','K2']),
+  r('ignac-krcil','josefa-krcilova','documented',['K2']),r('josefa-dvorakova','josefa-krcilova','documented',['K2']),
+  r('vaclav-kucera-1842','josef-kucera','probable',['K2','K3'],'Shoda rodičů ve sňatcích 1868 a 1896; křest Josefa ještě hledáme.'),
+  r('frantiska-kinclova','josef-kucera','probable',['K2','K3']),
+  r('vaclav-kucera-st','vaclav-kucera-1842','documented',['K3']),r('katerina-kucerova','vaclav-kucera-1842','documented',['K3'],'Rodné příjmení matky nejisté.'),
+  r('jiri-kincl','frantiska-kinclova','documented',['K3']),r('katerina-vit','frantiska-kinclova','documented',['K3'],'Čtení rodného příjmení nejisté.'),
+  r('vilem-sterba','vera-1940','family',['ST1']),r('vincenc-sterba','vilem-sterba','family',['ST1']),
+  r('fabian-sterba','vincenc-sterba','family',['ST1']),r('antonie-skrobova','vincenc-sterba','family',['ST1']),
+  r('frantisek-1932','public-mother','family',['R1']),r('marie-1930','public-mother','family',['R1']),
+  r('adolf-1934','public-father','family',['R1']),r('vera-1940','public-father','family',['R1']),
+  r('public-mother','public-root','family',['R1']),r('public-father','public-root','family',['R1'])
+];
+export const collateralRelationships:Relationship[]=[
+  r('josephus-vahan','anna-vahan-1868','documented',['G5']),r('johanna-shott','anna-vahan-1868','documented',['G5']),
+  r('mathes-walsch-1718','veronika-walsch-1721','documented',['W10']),r('christina-schlogel','veronika-walsch-1721','documented',['W10']),
+  r('mathes-walsch-1718','martin-walsch-1722','documented',['W10']),r('christina-schlogel','martin-walsch-1722','documented',['W10']),
+  r('mathes-walsch-1718','andreas-walsch-1722','documented',['W10']),r('christina-schlogel','andreas-walsch-1722','documented',['W10']),
+  r('josef-walsch-1725','anna-walsch-1750','documented',['W10']),r('johanna-fuchs','anna-walsch-1750','documented',['W10']),
+  r('josef-walsch-1725','katharina-walsch-1752','documented',['W10']),r('johanna-fuchs','katharina-walsch-1752','documented',['W10']),
+  r('josef-walsch-1725','martin-walsch-1754','documented',['W10']),r('johanna-fuchs','martin-walsch-1754','documented',['W10']),
+
+  r('tomas-1894','tomas-1927','family',['S4']),r('anna-gazdova','tomas-1927','family',['S4'])
+];
+export const relationships:Relationship[]=[...directRelationships,...collateralRelationships];
+const u=(a:string,b:string,status:Confidence,sources:string[],date?:string,note?:string,place?:string):Union=>({a,b,status,sources,date,note,place});
+export const unions:Union[]=[
+ u('mathes-walsch-1718','christina-schlogel','documented',['W7'],'23. 11. 1718','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),
+ u('josef-walsch-1725','johanna-fuchs','documented',['W4'],'11. 1. 1750','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),
+ u('johann-ucitel','johanna-walsch','documented',['H5']),u('jan-1818','terezie-meisl','probable',['H4'],'12. 6. 1860',undefined,'Křenov'),
+ u('adolf-1872','frantiska-svobodova','family',['H1','H2']),u('adolf-1905','marie-1910','family',['H1']),u('adolf-1934','vera-1940','family',['H2']),
+ u('jakub-1700','marina','documented',['D7']),u('daniel-1776','anna-duchackova','documented',['D6'],'22. 7. 1799',undefined,'Vítějeves'),
+ u('jakub-1805','katerina-kovarova','documented',['D5'],'4. 2. 1840',undefined,'Vítějeves'),u('josef-1847','veronika-kovarova','documented',['D3'],'11. 2. 1873',undefined,'Vítějeves'),
+ u('josef-1876','leopoldina-janku','documented',['D1'],'17. 9. 1907',undefined,'Vítějeves'),
+ u('matyas-szalay','maria-viparina','documented',['S7'],'30. 1. 1797',undefined,'Huty'),u('jan-szalay','maria-piszony','documented',['S5'],'8. 2. 1824',undefined,'Huty'),
+ u('petr-salaj','veronika-kuranova','documented',['S1'],'30. 1. 1871',undefined,'Huty'),
+ u('tomas-1894','anna-gazdova','uncertain',['S3','S4'],'15. 5. 1923?','Přípis dokládá Tomášův sňatek s vdovou Annou, pravděpodobně Fuzia; její ztotožnění s Annou Gazdovou zatím neověřeno.','Huty'),
+ u('michal-jakda','anna-vakano','documented',['G2'],'9. 5. 1892',undefined,'Huty'),u('vaclav-peterka','marie-peterkova','documented',['K1']),u('frantisek-1906','josefa-peterkova','documented',['K1'],'29. 4. 1930',undefined,'Svojanov, farní kostel'),
+ u('frantisek-1932','marie-1930','family',['S4'],'29. 12. 1956',undefined,'Lutín'),
+ u('josef-kucera','josefa-krcilova','documented',['K2'],'6. 10. 1896',undefined,'Sulkovec'),
+ u('vaclav-kucera-1842','frantiska-kinclova','documented',['K3'],'4. 10. 1868',undefined,'Rybné'),
+ u('vaclav-kucera-st','katerina-kucerova','documented',['K3']),
+ u('jiri-kincl','katerina-vit','documented',['K3']),
+ u('ignac-krcil','josefa-dvorakova','documented',['K2']),
+ u('fabian-sterba','antonie-skrobova','family',['ST1']),
+ u('public-mother','public-father','family',['R1'])
+];

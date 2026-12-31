@@ -284,3 +284,10 @@ export const personTranslations: Record<string,Translation> = {
   ]
 };
 export function localSummary(lang:Language,value:string):string {return lang==='cs'?value:personTranslations[value]?.[lang==='de'?0:1]??value;}
+
+Object.assign(personTranslations,{
+ "Matka Adolfa 1872. Pravděpodobně nevěsta 1860. Otcovo jméno vyžaduje ověření: v indexu H4 Johann Meisel, v H3 možná Josef.":["Mutter von Adolf (1872). Wahrscheinlich die Braut von 1860. Der Name ihres Vaters muss geprüft werden: im Index H4 Johann Meisel, in H3 möglicherweise Josef.","Mother of Adolf (1872). Probably the bride of 1860. Her father's name needs verification: Johann Meisel in index H4, possibly Josef in H3."],
+ "Matka Josefy. Oddací zápis dcery přímo uvádí rodné příjmení Peterková a původ z Hlásnice čp. 14. Alternativní starší index K4 uváděl jinou Marii; nelze ztotožnit.":["Mutter von Josefa. Der Heiratseintrag der Tochter nennt ausdrücklich den Geburtsnamen Peterková und die Herkunft aus Hlásnice Nr. 14. Der ältere Index K4 nennt eine andere Marie; die Identität ist nicht geklärt.","Mother of Josefa. Her daughter's marriage entry explicitly gives the maiden name Peterková and origin in Hlásnice no. 14. The older index K4 listed another Marie; the identity cannot be established."],
+ "Starší stejnojmenná sestra Anny Vahanové 1870, rodiče Josephus Vahan a Johanna Sholth podle G5. Pravděpodobně zemřela 19. 2. 1869; G6 neuvádí rodiče, totožnost podporuje shoda jména a domu.":["Ältere gleichnamige Schwester von Anna Vahanová (1870), Eltern Josephus Vahan und Johanna Sholth laut G5. Wahrscheinlich gestorben am 19.2.1869; G6 nennt keine Eltern, doch Name und Haus stimmen überein.","Older sister of the same name of Anna Vahanová (1870), parents Josephus Vahan and Johanna Sholth according to G5. Probably died on 19 February 1869; G6 does not name parents, but the name and house match."],
+ "Dítě uvedené v přepisu křtů Skleného; originální snímek zatím neověřen.":["Kind in der Taufabschrift von Sklené; Originalaufnahme noch nicht überprüft.","Child listed in the Sklené baptism transcription; original image not yet verified."]
+});

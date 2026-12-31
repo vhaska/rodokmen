@@ -186,3 +186,22 @@ Historie čte `research/project-history.md` při sestavení. Formát je popsán 
 ## Generování a konzistence
 
 Po každé změně dat spusťte `npm run archive`: vytvoří `public/rodokmen.ged`, čtyři CSV v `exports/` a `research/coverage.md`. `npm test` ověřuje shodu těchto souborů s kanonickými daty a samostatně parsuje GEDCOM. Výstupy ručně neupravujte.
+
+## Normalizovaná databáze a dávky nálezů
+
+Kanonický registr zůstává jediným zdrojem pravdy: historické osoby, prameny a vazby z `src/archive/` doplňují revidované dávky `src/archive/findings.ts`. `src/data.ts` aplikuje dávky společně na všechny konzumenty (web, GEDCOM, CSV, SQLite). Dávka má vlastní ID, datum revize, ID osob a doložené identifikační znaky; její opakované použití nevytváří druhé záznamy. Nové identity se stále zakládají v hlavním registru po ověření návaznosti. Jedna partnerská relace je jedna dvojice; vícenásobný sňatek stejných dvou lidí vyžaduje přesnější model a ruční revizi.
+
+`npm run db` vytváří čtecí databázi `exports/rodokmen.sqlite3` (SQLite, vestavěný modul Node 24, bez samostatného databázového serveru). `npm run archive` aktualizuje také tutéž databázi, `exports/life-coverage.csv` a `research/life-priority.md`. Během buildu se současný veřejný historický vývod uloží také do `dist/rodokmen.sqlite3`; soukromé originály, anonymní současné uzly a osobní data žijících zůstávají mimo tento soubor.
+
+| Tabulka | Účel |
+|---|---|
+| person, alias | Stabilní ID osoby, rodné jméno a varianty, větev, životní popisek |
+| event, event_source | Jednotlivé narození, křest, úmrtí, pohřeb a další události; původní datum, přesnost, místo, jistota a citace |
+| partnership, partnership_source | Jediná relace mezi dvěma ID; datum, místo, jistota, prameny |
+| parent_child, parent_child_source | Vztah rodič–dítě a jeho samostatné prameny |
+| source, person_source | Katalog pramenů a vazby na osoby |
+| life_coverage | Pokrytí dat po osobách, odlišení odhadu, hranice, kandidáta a přesného dne |
+| finding_batch, finding_identity | Audit identifikace a data revize |
+| vital_events, partners | SQL pohledy na životní údaje a partnery (z pohledu obou osob) |
+
+Cizí klíče, unikátní dvojice a kontrola integrity chrání relace. SQLite je odvozený výstup, ne další ručně editovaná databáze. Nejisté fakty zůstávají s označenou jistotou, výzkumné prameny Meisel bez ověřené návaznosti zůstávají ve výzkumném katalogu. Přesná data se neodvozují z názvu osoby, z obecné lokality ani z data křtu. Oprava skutečného rozporu vyžaduje lidskou genealogickou revizi a zachování pramene.

@@ -4,10 +4,12 @@
   "description": "Interaktivní genealogický archiv Haškových a spřízněných rodů",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && npm run db -- dist/rodokmen.sqlite3",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "node --experimental-strip-types scripts/validate.mts && node --experimental-strip-types scripts/validate-gedcom.mts && node --experimental-strip-types scripts/archive.mts --check",
-    "archive": "node --experimental-strip-types scripts/archive.mts --write"
+    "test": "node --experimental-strip-types scripts/validate.mts && node --experimental-strip-types scripts/validate-gedcom.mts && node --experimental-strip-types scripts/archive.mts --check && node --experimental-strip-types scripts/validate-intake.mts",
+    "archive": "node --experimental-strip-types scripts/archive.mts --write && npm run db",
+    "db": "node --experimental-strip-types scripts/database.mts",
+    "intake": "node --experimental-strip-types scripts/intake.mts"
   },
   "keywords": [],
   "author": "",

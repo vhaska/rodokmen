@@ -149,3 +149,8 @@ Commit: 6964b68e
 ## 31. 12. 2026 | Další hledání úmrtí Walschových
 - V dodaném přepisu M23-2330, řádek 472, č. zápisu 471, zjištěno úmrtí Anny Walschové, 30. 1. 1753, věk tři roky, otec Josef. Shoda s křtem 18. 3. 1750 a rodinou Josef/Johanna je silná; přidán samostatný sekundární pramen W14 a pravděpodobné datum, nikoli potvrzený originál. Přesný snímek a soukromý výřez dosud chybí.
 - V lokálním Chromu prohlédnuty vybrané části matrik M23-2330 a M29-2392, včetně neúplného rejstříku; Anna, Josef, Barbara a Johanna zatím nespojeni s novým originálním úmrtním zápisem. Rozlišeny další možné záměny v přepisu. Rozsah a otevřené kroky v [protokolu výzkumu úmrtí](death-research.md).
+
+## 31. 12. 2026 | Jednotná evidence životních údajů a databáze
+- Vojtěch stanovil prioritu: u známých předků nejdřív doplnit životní intervaly, partnery a data sňatků, až poté další historické zajímavosti. Vytvořen generovaný seznam mezer po jednotlivých osobách a dvojicích (`life-priority.md`, `life-coverage.csv`), oddělující přesné dny od přibližných, hraničních, pravděpodobných a sporných.
+- Zavedena odvozená normalizovaná SQLite databáze s životními událostmi, partnerstvími, rodiči a zdrojovými vazbami; generuje se společně s GEDCOM/CSV z jednoho registru. Kontrola cizích klíčů a integrity; žijící anonymní uzly nejsou součástí SQLite.
+- Přidán kontrolovaný import revidovaných nálezů pomocí stabilních ID, dokladů identity, jedinečných dávek a ochrany proti duplicitě/rozporu. Sňatek se připíše jedné dvojici a zobrazí u obou. Bez nové genealogické rešerše nebylo změněno žádné historické datum ani připojen hypotetický předek. Pravidla a postup zapsány do AGENTS.md a dokumentace.

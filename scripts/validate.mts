@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {existsSync,readdirSync} from 'node:fs';
 import { people, sources, relationships, unions, directPeople, directRelationships, collateralPeople, collateralIds } from '../src/data.ts';
 import { lifeDates, nameWithLifeDates } from '../src/model.ts';
+import { people as legacyPeople } from '../src/archive/people.ts';
+import { relationships as legacyRelationships, unions as legacyUnions } from '../src/archive/relationships.ts';
 const personIds = new Set(people.map(p=>p.id));
 const sourceIds = new Set(sources.map(s=>s.id));
 assert.equal(personIds.size, people.length, 'Duplicate person id');
@@ -64,29 +66,29 @@ assert.equal(full.nodes.length,people.length,'A person is missing from complete 
 console.log('OK: '+full.nodes.length+' graph nodes, all persons visible, both lines connected, no card overlaps.');
 
 // Parent mentions in children's records must not look like birth/death dates.
-for (const p of people) {
+for (const p of legacyPeople) {
   if (/^(doložen|datum neznámé|\d+\. století)/i.test(p.years)) assert.equal(lifeDates(p),'','Archival mention shown on card: '+p.id);
 }
 for (const id of ['terezie-meisl','vaclav-peterka']) {
-  const p=people.find(p=>p.id===id)!;
+  const p=legacyPeople.find(p=>p.id===id)!;
   assert.equal(lifeDates(p),'');
   assert(p.years.includes('doložen'),'Detailed archival mention must remain: '+id);
 }
-assert.equal(lifeDates(people.find(p=>p.id==='jan-1818')!),'křest 1818');
-const teacher=people.find(p=>p.id==='johann-ucitel')!;
+assert.equal(lifeDates(legacyPeople.find(p=>p.id==='jan-1818')!),'křest 1818');
+const teacher=legacyPeople.find(p=>p.id==='johann-ucitel')!;
 assert.equal(lifeDates(teacher),'zemřel 1819');
 assert(teacher.events?.some(e=>e.label==='Úmrtí'&&e.date==='23. 10. 1819'&&e.sources.includes('H9')));
 assert(teacher.events?.some(e=>e.label==='Pohřeb'&&e.date==='25. 10. 1819'));
 assert(teacher.events?.some(e=>e.kind==='birth'&&e.date==='asi 1777'&&e.status==='probable'),'Birth estimate must remain an estimate');
 assert.equal(sources.find(s=>s.id==='H9')?.url,'https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-993?i=41');
-assert(people.find(p=>p.id==='johanna-walsch')?.events?.some(e=>e.date==='21. 5. 1792'&&e.sources.includes('W11')));
+assert(legacyPeople.find(p=>p.id==='johanna-walsch')?.events?.some(e=>e.date==='21. 5. 1792'&&e.sources.includes('W11')));
 assert(relationships.some(r=>r.parent==='barbara-walsch-1789'&&r.child==='johanna-walsch'&&r.status==='probable'));
 assert(people.find(p=>p.id==='mathias-walsch')?.events?.some(e=>e.date==='8. 4. 1836'&&e.status==='probable'),'W12 identification must remain probable after checking the original');
-assert(people.find(p=>p.id==='christina-schlogel')?.sources.includes('W13'));
-assert.equal(lifeDates(people.find(p=>p.id==='anna-gazdova')!),'1894–?');
-assert.equal(lifeDates(people.find(p=>p.id==='adolf-1905')!),'1905 / 1909–1937');
-assert.equal(lifeDates(people.find(p=>p.id==='jan-szalay')!),'asi 1799–1800');
-assert.equal(lifeDates(people.find(p=>p.id==='vaclav-kucera-1842')!),'1842 – před 1896');
+assert(legacyPeople.find(p=>p.id==='christina-schlogel')?.sources.includes('W13'));
+assert.equal(lifeDates(legacyPeople.find(p=>p.id==='anna-gazdova')!),'1894–?');
+assert.equal(lifeDates(legacyPeople.find(p=>p.id==='adolf-1905')!),'1905 / 1909–1937');
+assert.equal(lifeDates(legacyPeople.find(p=>p.id==='jan-szalay')!),'asi 1799–1800');
+assert.equal(lifeDates(legacyPeople.find(p=>p.id==='vaclav-kucera-1842')!),'1842 – před 1896');
 console.log('OK: compact life-date labels exclude archival evidence dates; detailed notes preserved.');
 
 const {webSources,webResearchNotes}=await import('../src/webEvidence.ts');
@@ -224,7 +226,7 @@ for(const u of unions.filter(u=>isUncertain(u.status)))
 assert.deepEqual(notesForPerson('johann-ucitel').map(n=>n.id),['teacher-origin']);
 assert.deepEqual(notesForPerson('johanna-walsch').map(n=>n.id),['walsch-mathias-identity']);
 assert.deepEqual(notesForPerson('mathias-walsch').map(n=>n.id),['walsch-mathias-identity']);
-assert.equal(people.find(p=>p.id==='josef-walsch-1725')?.years,'1725–1775');
+assert.equal(legacyPeople.find(p=>p.id==='josef-walsch-1725')?.years,'1725–1775');
 assert.equal(unions.find(u=>u.a==='josef-walsch-1725'&&u.b==='johanna-fuchs')?.date,'11. 1. 1750');
 for(const id of ['andreas-walsch-1718','valentin-schlogel-1718','mathes-walsch-1718','christina-schlogel','barthl-fuchs','josef-walsch-1725','johanna-fuchs'])assert(ancestry.has(id),'Missing connected Walsch ancestor: '+id);
 assert(!notesForPerson('adolf-1872').some(n=>n.id==='johann-identity'));
@@ -241,10 +243,10 @@ assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].marker)).size,4,
 console.log('OK: '+researchNotes.length+' specific source-linked research tasks; all explicitly uncertain persons and relationships are covered.');
 
 // Names show only life dates from the existing record, never the date of an archival mention.
-assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1872')), 'Adolf Haške (1872–1941)');
-assert.equal(nameWithLifeDates(people.find(p=>p.id==='johann-ucitel')), 'Johann Haschke (zemřel 1819)');
-assert.equal(nameWithLifeDates(people.find(p=>p.id==='josef-1847')), 'Josef Ducháček (1847–?)');
-assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1905')), 'Adolf Haške (1905 / 1909–1937)');
+assert.equal(nameWithLifeDates(legacyPeople.find(p=>p.id==='adolf-1872')), 'Adolf Haške (1872–1941)');
+assert.equal(nameWithLifeDates(legacyPeople.find(p=>p.id==='johann-ucitel')), 'Johann Haschke (zemřel 1819)');
+assert.equal(nameWithLifeDates(legacyPeople.find(p=>p.id==='josef-1847')), 'Josef Ducháček (1847–?)');
+assert.equal(nameWithLifeDates(legacyPeople.find(p=>p.id==='adolf-1905')), 'Adolf Haške (1905 / 1909–1937)');
 assert.equal(nameWithLifeDates(undefined), '');
 
 
@@ -262,7 +264,7 @@ assert.equal(l('doložena 1818').kind,'mention');
 assert.equal(l('křest 1818').kind,'baptism');
 assert.equal(l('zemřel 1819').kind,'death');
 assert.equal(l('křest 1792?').approximate,true);
-assert.equal(lifeDates(people.find(p=>p.id==='johanna-walsch')!),'křest 1792?');
+assert.equal(lifeDates(legacyPeople.find(p=>p.id==='johanna-walsch')!),'křest 1792?');
 assert.equal(l('19. století').start,undefined);
 assert.equal(parseLifeSpan({years:'1990–2020',placeholder:true}).kind,'unknown');
 assert.equal(timelinePercentage(1900,1700,400),50);
@@ -318,13 +320,13 @@ console.log('OK: project history has structured chronological entries.');
 const {translate,localYears,localPlace,localTimelineNote}=await import('../src/i18n.ts');
 const {localSummary}=await import('../src/personTranslations.ts');
 for(const lang of ['de','en'] as const){
- for(const p of people){
+ for(const p of legacyPeople){
   assert.notEqual(localSummary(lang,p.summary),p.summary,'Missing summary translation: '+p.id+' '+lang);
   assert.equal(localSummary('cs',p.summary),p.summary);
   if(p.occupation)assert.notEqual(translate(lang,p.occupation),p.occupation);
   for(const e of p.events||[]){assert.notEqual(translate(lang,e.label),e.label);if(e.note)assert.notEqual(translate(lang,e.note),e.note);}
  }
- for(const r of [...relationships,...unions])if(r.note)assert.notEqual(translate(lang,r.note),r.note);
+ for(const r of [...legacyRelationships,...legacyUnions])if(r.note)assert.notEqual(translate(lang,r.note),r.note);
  for(const s of sources)assert(translate(lang,s.title).length>0);
  assert.equal(translate(lang,'Nepřeložený nový text'),'Nepřeložený nový text');
  assert.equal(localSummary(lang,'Nový nepřeložený text'),'Nový nepřeložený text');

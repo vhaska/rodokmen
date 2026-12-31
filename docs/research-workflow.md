@@ -109,3 +109,54 @@ Jednotná archivní citace vychází z doporučení [SOA Hradec Králové, Repro
 > Archiv, fond/sbírka, farnost a obec, druh matriky, sign. / kniha č., datum a jméno zápisu, strana/folio, snímek a poloha zápisu. Digitalizát: poskytovatel [cit. RRRR-MM-DD]. Přímý odkaz na snímek: URL.
 
 V katalogu `Prameny` i v detailu osoby je standardizovaná citace, tlačítko *Kopírovat citaci* včetně URL a označení, zda odkaz vede přímo na konkrétní snímek. Filtry *S přesným odkazem na snímek* a *Chybí přesný odkaz na snímek* oddělují dohledatelné snímky od starších neúplných záznamů, rejstříků a sekundárních vodítek. Chybějící datum nahlédnutí, signaturu ani archiv nesmíme domýšlet. Rozšířené archivní údaje pro ověřené prameny jsou uloženy v `src/citations.ts`; jde o citace ve webu, nikoli nově potvrzené genealogické vazby. Soukromé obrázky zůstávají mimo veřejný Git; žádosti a souhlasy eviduje [protokol oprávnění](../research/publication-permissions.md).
+
+## Kontrolovaný import nálezů
+
+Životní údaje mají přednost: narození/křest, úmrtí/pohřeb, partneři, sňatky. Generovaný [přehled životních údajů](../research/life-priority.md) rozlišuje přesný den, rok, odhad, hranici, pravděpodobný a nejistý nález. Obsahuje i partnery bez data sňatku. Neznámé manželství neznamená automaticky, že existovalo. Použij jej spolu s `coverage.md` a výzkumnými poznámkami.
+
+### Jedna dávka = jedna zrevidovaná skupina nových faktů
+
+1. Nejdříve ověř originál, soukromě archivuj výřez, zapiš přesnou citaci a přepis. Identitu porovnej se stávajícím ID v osobách, nikoli pouze podle jména. Uveď nejméně dva konkrétní rozlišovací znaky (např. dům a partner, rodiče a věk) a ID dosavadního pramene dané osoby.
+2. Pokud je partner nebo předek nová osoba, nejprve založ doloženou identitu a vazbu ve stávajícím základním registru; nejistého jmenovce eviduj odděleně. Z více manželství nikdy nedělej jedno jen proto, že má ženich stejné jméno.
+3. Připrav JSON v `private/findings/` (mimo Git). Níže je pouze syntetický vzor, **nikoli skutečný nález**. V dávce musí být všech pět seznamů; prázdné jsou povolené. Nový pramen má ID začínající `F-`, stabilní ID existujícího pramene se nesmí znovu používat. Vyplň `publicSafe: true` jen po kontrole, že vše v dávce je bezpečné k veřejnému zveřejnění.
+
+```json
+{
+  "id": "priklad-testovaci-davka",
+  "reviewedAt": "2026-12-31",
+  "publicSafe": true,
+  "identities": [
+    {
+      "personId": "existujici-stabilni-id",
+      "anchorSource": "EXISTUJICI-ID-PRAMENE",
+      "match": ["konkrétní shoda domu", "konkrétní shoda partnera"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "F-priklad",
+      "title": "Název zápisu",
+      "archive": "Archiv a fond",
+      "reference": "Farnost, signatura, strana, snímek, poloha, datum nahlédnutí",
+      "description": "Vlastní přepis a interpretace; důvody nejistoty",
+      "type": "register",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:PRIKLAD",
+      "linkKind": "record",
+      "privateEvidence": {"archive": "soukromy-archiv.zip", "files": ["priklad.jpg"]}
+    }
+  ],
+  "events": [{
+    "personId": "existujici-stabilni-id",
+    "event": {"kind": "death", "label": "Úmrtí", "date": "1. 2. 1800", "place": "Obec a dům", "status": "probable", "sources": ["F-priklad"], "note": "Popis identifikace"}
+  }],
+  "unions": [],
+  "relationships": []
+}
+```
+
+Dávka sňatku obsahuje oba stabilní identifikátory a jejich identifikace v `identities`, relaci `{"a":"id-prvniho","b":"id-druheho","date":"1. 2. 1800","place":"Obec","status":"documented","sources":["F-priklad"]}`. Sňatek se ukládá jednou k dvojici, bez duplikace na osobách; objeví se u obou. Rodičovská vazba vyžaduje obdobně `parent` a `child`.
+
+4. Spusť `npm run intake -- private/findings/davka.json --check`. Kontrola nic nemění. Zastaví neznámé ID, chybějící pramen, chybějící identifikační znaky, neplatná data, konflikty, cyklus rodičů a druhou dávku se stejným ID a jiným obsahem. Neověřuje paleografii ani skutečnou existenci soukromého výřezu; to je povinnost badatele.
+5. Po revizi spusť `npm run intake -- private/findings/davka.json --apply`. Přidá záznam do `src/archive/findings.ts`, sloučí shodné události a prameny podle ID (nikdy podle jména), doplní sňatek oběma osobám a regeneruje SQLite, CSV, GEDCOM a přehledy. Opakování identické dávky nic neduplikuje.
+6. Rozporná data, nekompatibilní odhady či různé sňatky stejné dvojice automaticky nepřepisuj. Přidej samostatnou kandidátní událost jako `uncertain`, případně ručně zreviduj základní záznam a zachovej původní variantu. U nových nejistých vazeb doplň konkrétní otevřenou otázku v `src/researchNotes.ts`. Jméno, povolání a konfese vyžadují zdroj; konfesi lze evidovat jako samostatnou událost `other` v určitém čase. Překlady nových textů jsou samostatná redakční práce; bez nich se zobrazí český originál.
+7. Doplň deník projektu, zkontroluj diff, `npm test && npm run build` a publikuj. Při automatické rešerši používej stejný postup. **Samotný import nijak neprokazuje, že byl člověk správně rozpoznán v matrice.**

@@ -44,3 +44,28 @@ Výzkum 31. 12. 2026. Originální snímky a index byly kontrolovány na FamilyS
 - Křest 1838, sňatek 1860 a sňatek rodičů 1820 se navzájem podporují. Vazba na matku Adolfa 1872 je silně pravděpodobná kvůli shodě domu a údajů o matce, ale rozpor Josef versus Johann se nadále eviduje. Martinovo příjmení a úmrtí před 14. 11. 1820 jsou potvrzeny.
 - V této etapě jsou doklady zaznamenány v protokolu; graf a archivní datový model nebyly změněny, aby před publikací bylo možné provést předepsanou kontrolu.
 - Další kroky: originál sňatku Gabriel–Elisabeth; křest Johanna Meisela kolem 1790 v Březině č. 54, křest Theresie Weißové kolem 1799 ve Slatině, sňatek a úmrtí Martina Weiß. Kandidátní sourozenci Terezie z dřívějšího indexu (Johann 1826, Ignaz 1828, Johann 1830, Joseph 1833) zatím neověřeni.
+
+## Pokračování výzkumu — křty 1791 a 1767, úmrtí 1812
+
+### Johann Meisl, 22. 6. 1791 — Březina 54
+- Rejstřík křtů M7-1621, snímek 117/219, pravá strana, třetí zápis: „Meisl Johann Gabriel IV 130 B 22.6.“ [Rejstřík](https://www.familysearch.org/ark:/61903/3:1:33S7-951B-XTG?i=116).
+- Originál M7-1612, snímek 66/343, str. 130, vlevo, třetí zápis; narození/křest 22. června, čp. 54. [Originál](https://www.familysearch.org/ark:/61903/3:1:33S7-951B-DHS?i=65).
+- Pracovní přepis: „Johann Maißl“, otec „Gabriel Maißl Bauer“, matka „Elisabeth Maißlin geborne Weißin“. Březina (Briesen). Souhlasí otec i dům se sňatkem 1820; v něm věk zaokrouhlen na 30 místo 29 let. Elisabeth je prokazatelně Johannovou matkou. Sňatek z rejstříku 1788 je tím silně podpořen, originál zatím chybí.
+- Další děti podle indexu (nikoli všechny ověřené v originále): Anton 20. 11. 1789, otec Gabriel, Březina 54, M7-1620 sn. 56, III str. 102 ([rejstřík](https://www.familysearch.org/ark:/61903/3:1:33SQ-G51B-X1X?i=55)); Johanna 11. 7. 1793 a Anna Maria 20. 6. 1796, otec Gabriel, Březina, M7-1621 sn. 117. Nevkládat jako potvrzené sourozence bez kontroly matek.
+
+### Gabriel Meisel, narození 27. 3. a křest 28. 3. 1767 — Březina
+- Rejstřík M7-1620, snímek 55/113, pravá strana: „1767 Meisel Gabriel Antonius B 124a 27.3.“ [Rejstřík](https://www.familysearch.org/ark:/61903/3:1:33SQ-G51B-FW9?i=54).
+- Originál M7-1610, snímek 181/365, fol. 124a, levá strana, druhý řádek, březen 1767. [Originál](https://www.familysearch.org/ark:/61903/3:1:33SQ-G51B-83C?i=180).
+- Pracovní přepis: „27. 28. Gabriel; Antonius Meisel Rusticus et Marina, ex Briesen.“ Otec Antonius, sedlák, matka Marina (rodné příjmení nezapsáno). Totožnost s ženichem 1788 a otcem Johanna je silně pravděpodobná, ne absolutní: odpovídají vzácnější křestní jméno, obec, povolání a věk, ale křest nemá číslo domu. Možní další potomci Antonia v rejstříku 1769 Lorenz, 1773 dvojčata Andreas a Petrus (čp. 54); teprve originály doloží totožnost rodiny.
+
+### Martin Weiß — Slatina 38, úmrtí 1812
+- Rejstřík zemřelých Roubanina 758, sn. 21/76, levá strana, druhý sloupec, rok 1812, Weiß Martin, Slatina 38. [Rejstřík](https://www.mza.cz/actapublica/matrika/detail/3594?image=216000010-000253-003368-000000-000758-000000-00-B01733-00210.jp2).
+- Originál Roubanina 755, sn. 59/91, pravá strana, třetí zápis roku 1812. [Originál](https://www.mza.cz/actapublica/matrika/detail/3592?image=216000010-000253-003368-000000-000755-000000-00-B08621-00590.jp2).
+- Pracovní přepis: „den 13ten July“, „38“, „Martin Weiß Familiant“, „46 Jahre“; pohřeb 15. 7. 1812. Nar. odhadem 1766. Příčina patrně Wassersucht, přesné čtení ověřit. Totožnost s otcem nevěsty 1820 silně pravděpodobná (shoda jména, profese, obce a úmrtí před 1820; dům nevěsty 39, Martin zemřel v 38).
+
+### Anna Weiß 1796 — propojení obou rodin
+- Roubanina 748, snímek 85/157, pravá strana, první zápis roku 1796. [Originál](https://www.mza.cz/actapublica/matrika/detail/3588?image=216000010-000253-003368-000000-000748-000000-00-B08620-00850.jp2).
+- Datum 14. ledna 1796 (pracovní čtení); čp. 38, Anna Weiß, otec Martin Weiß, matka Margaretha Weiß, rodné příjmení v zápisu je, ale nebylo spolehlivě přečteno. Kmotr Gabriel Meißl, z Březiny. Porodní bába Margaretha Weiß z čp. 39. Nelze ještě předpokládat, že Margaretha byla i matkou Theresie z roku 1820. Kmotrovství je silným dalším vodítkem k propojení Meiselových a Weißových, nikoli samo o sobě důkazem příbuzenství.
+- V Roubanina 748 sn. 86/157 je Anna Weiß čp. 39 (23. 6. 1797), ale s otcem Mathiasem Weißem, nikoli Martinem; rodiny nesměšovat.
+- Sňatek Martina s Margarethou a křest Terezie Weißové kolem 1799 dosud nenalezeny. Kontrolován oddací rejstřík 758 sn. 46, křestní rejstřík 758 sn. 73 a starší indexy 747 sn. 36, 38, 40; absence snadno čitelné shody není definitivní důkaz absence zápisu. Dále potřebujeme ověřit originální sňatek Gabriela s Elisabeth, Martinův sňatek (případně v jiné farnosti), Tereziin křest a případně úmrtní zápisy Březiny 54.
+- Nadále platí upozornění na rozpor Johann/Josef v H3. Tato etapa rozvíjí větev 1791–1838; původní návaznost na vývod zůstává silně pravděpodobná. Graf nezměněn, výzkumný protokol doplněn.

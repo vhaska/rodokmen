@@ -3,11 +3,11 @@
 Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně spusťte `npm run archive`. Anonymní spojovací uzly nejsou v přehledu. Počet zahrnuje odhady a pravděpodobné údaje, nikoli samostatné nejisté kandidáty; tabulka zachovává všechny varianty.
 
 - Historické osoby: **75** (z toho vedlejší 8).
-- Údaj o narození: 34; včetně známého místa narození 16.
+- Údaj o narození: 35; včetně známého místa narození 18.
 - Údaj o úmrtí: 16; včetně známého místa úmrtí 9.
 - Křest: 20 osob.
 - Datované sňatky v relacích: 17 (včetně 1 sporného; místo: 17). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
-- Prameny: 65. Rodičovské vazby: 85 včetně anonymní části.
+- Prameny: 68. Rodičovské vazby: 85 včetně anonymní části.
 
 | Osoba (ID) | Narození | Křest | Úmrtí | Sňatek / partnerství | Prameny osoby |
 |---|---|---|---|---|---|
@@ -24,9 +24,9 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 | Johanna Walsch (johanna-walsch) | — | 21. 5. 1792 · Sklené č. 6 · Pravděpodobné · W11 | — | — | H3, H5, W2, W11 |
 | Johann Anton Haschke (jan-1818) | — | 25. 12. 1818 · Sklené · Doloženo v prameni · H5 | 20. 11. 1889 · Vítějeves č. 44 · Pravděpodobné · H10, H11 | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4, H5, H10, H11 |
 | Terezie Meisl (terezie-meisl) | — | — | — | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4 |
-| Adolf Haške (adolf-1872) | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3 | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3 | 18. 5. 1941 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H3 |
-| Františka Svobodová (frantiska-svobodova) | 5. 11. 1878 · místo neznámé · Rodinný doklad / údaj · H2 | — | 26. 3. 1946 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2 |
-| Adolf Haške (adolf-1905) | 11. 5. 1905 · Vítějeves · K ověření · H1<br>11. 5. 1909 · místo neznámé · K ověření · H2 | — | 20. 12. 1937 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2 |
+| Adolf Haške (adolf-1872) | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3, H12 | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3, H12 | 18. 5. 1941 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H3, H12, H13, H14 |
+| Františka Svobodová (frantiska-svobodova) | 5. 11. 1878 · Rosíčka (soudní okres Kunštát, Morava) · Pravděpodobné · H2, H12 | — | 26. 3. 1946 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H12, H13 |
+| Adolf Haške (adolf-1905) | 11. 5. 1909 · Vítějeves · Pravděpodobné · H12, H2<br>11. 5. 1905 · Vítějeves · K ověření · H1 | — | 20. 12. 1937 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H12 |
 | Adolf Haške / Haška (adolf-1934) | 31. 1. 1934 · Vítějeves č. 2 · Rodinný doklad / údaj · H1, H2 | — | 29. 6. 1988 · místo neznámé · Rodinný doklad / údaj · H2<br>29. 6. 1988 · Svitavy (nemocnice) · K ověření · H2, R2 | — | H1, H2, R2, R3 |
 | Věra Štěrbová / Hašková (vera-1940) | 10. 9. 1940 · místo neznámé · Rodinný doklad / údaj · H2 | — | 23. 7. 1993 · místo neznámé · Rodinný doklad / údaj · H2<br>23. 7. 1993 · Svitavy (nemocnice) · K ověření · H2, R2 | — | H2, ST1, R2, R3, R4 |
 | Jakub Ducháček (jakub-1700) | — | — | — | — | D7 |

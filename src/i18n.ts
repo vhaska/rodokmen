@@ -4,7 +4,18 @@ export type Translation = readonly [german:string,english:string];
 
 // Czech source labels are keys: changed/unknown source wording falls back to the original.
 const rows = `
-Osobní poznámky z pramenů|Persönliche Anmerkungen aus Quellen|Personal notes from sources
+Ostatní poznámky|Weitere Anmerkungen|Other notes
+Úkol pro mě|Meine Aufgabe|My task
+Moje úkoly / pamětníci|Meine Aufgaben / Zeitzeugen|My tasks / oral history
+Bydliště při sčítání|Wohnort bei der Volkszählung|Residence at census
+Narození (preferovaná varianta)|Geburt (bevorzugte Variante)|Birth (preferred variant)
+Narození (alternativa z rodného listu syna)|Geburt (Alternative laut Geburtsurkunde des Sohnes)|Birth (alternative from son's birth certificate)
+Datum souhlasí s náhrobkem; rodiště z opravené rubriky sčítání 1921, vlastní křest dosud nenalezen.|Das Datum stimmt mit dem Grabstein überein; Geburtsort aus der korrigierten Rubrik der Volkszählung 1921, eigener Taufeintrag bisher nicht gefunden.|Date agrees with the gravestone; birthplace from the corrected field of the 1921 census, original baptism not yet found.
+Sčítací arch z roku 1921 podporuje náhrobek; originální matrika narození dosud chybí.|Die Volkszählung von 1921 stützt den Grabstein; der originale Geburtseintrag fehlt noch.|The 1921 census supports the gravestone; the original birth entry is still missing.
+Rozporný údaj, nikoli druhé narození.|Widersprüchliche Angabe, keine zweite Geburt.|Conflicting information, not a second birth.
+Sčítací arch Haškových 1921 – byt č. 1|Volkszählungsbogen der Haškas 1921 – Wohnung Nr. 1|Haška census return 1921 – household no. 1
+Sčítací arch Haškových 1921 – pokračování|Volkszählungsbogen der Haškas 1921 – Fortsetzung|Haška census return 1921 – continuation
+Sčítací operát domu Haškových 1921|Volkszählungsübersicht des Haška-Hauses 1921|Haška house census summary 1921
 Doloženo k datu|Belegt zum Zeitpunkt|Attested on
 Vyznání|Konfession|Religious affiliation
 Povolání a společenský stav|Beruf und sozialer Stand|Occupation and social status

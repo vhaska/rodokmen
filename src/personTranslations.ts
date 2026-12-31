@@ -64,6 +64,14 @@ export const personTranslations: Record<string,Translation> = {
     "Mutter des jüngeren Adolf. Die Heirat ist noch nicht durch einen eigenen Matrikeleintrag belegt.",
     "Mother of the younger Adolf. The marriage is not yet documented by a separate register entry."
   ],
+  "Sčítací arch 1921 uvádí narození 11. 5. 1909 ve Vítějevsi, stejně jako náhrobek. Rodný list syna uvádí 11. 5. 1905; tato možnost zůstává evidována, vlastní matrika narození dosud nenalezena.": [
+    "Die Volkszählung von 1921 nennt die Geburt am 11.5.1909 in Vítějeves, ebenso der Grabstein. Die Geburtsurkunde des Sohnes nennt 11.5.1905; diese Alternative bleibt dokumentiert, der originale Geburtseintrag wurde noch nicht gefunden.",
+    "The 1921 census gives 11 May 1909 in Vítějeves, matching the gravestone. The son's birth certificate gives 11 May 1905; this alternative is retained, and the original birth entry has not been found."
+  ],
+  "Matka mladšího Adolfa. Sčítací arch z roku 1921 uvádí rodiště Rosíčka, soudní okres Kunštát, Morava. Sňatek je zatím nedoložen samostatnou matrikou.": [
+    "Mutter des jüngeren Adolf. Die Volkszählung von 1921 nennt den Geburtsort Rosíčka, Gerichtsbezirk Kunštát, Mähren. Der originale Heiratseintrag fehlt noch.",
+    "Mother of the younger Adolf. The 1921 census gives Rosíčka, judicial district Kunštát, Moravia, as her birthplace. The original marriage entry has not yet been found."
+  ],
   "Rodný list syna uvádí 11. 5. 1905, náhrobek 11. 5. 1909. Rozpor nelze rozhodnout bez matriky narození.": [
     "Die Geburtsurkunde des Sohnes nennt den 11.5.1905, der Grabstein den 11.5.1909. Ohne Geburtsmatrikel ist der Widerspruch nicht auflösbar.",
     "The son's birth certificate gives 11 May 1905, the gravestone 11 May 1909. The discrepancy cannot be resolved without the birth register."

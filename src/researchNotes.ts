@@ -5,6 +5,7 @@ export type ResearchNote = {
   id: string;
   branch: Branch;
   kind: 'verify' | 'extend';
+  assignee?: 'owner';
   title: string;
   reason: string;
   next: string;
@@ -34,9 +35,9 @@ export const researchNotes: ResearchNote[] = [
     people:['johanna-fuchs','barthl-fuchs'],sources:['W4','W10']},
 
   {id:'adolf-birth',branch:'haska',kind:'verify',title:'Rozpor v datu narození Adolfa Haške',
-    reason:'Rodný list syna uvádí 11. 5. 1905 (H1); náhrobek uvádí 11. 5. 1909 (H2). Podle dosavadního hledání jsme zápis v roce 1905 nenašli; to samo nedokazuje rok 1909. Kniha narozených M-17 7550 končí rokem 1908.',
-    next:'Prohledat dostupné snímky FamilySearch nebo již stažené matriky pro Vítějeves (roky 1905 a 1909); ověřit rodiče, číslo domu a úmrtí 20. 12. 1937. Zápis z roku 1909 není ověřen. Pokud vhodný snímek není dostupný, úkol odložit.',
-    people:['adolf-1905'],sources:['H1','H2']},
+    reason:'H12, sčítání 1921, uvádí narození 11. 5. 1909 ve Vítějevsi, syn majitele bytu Adolfa; shoduje se s náhrobkem H2. Rodný list syna H1 uvádí 11. 5. 1905. Preferujeme 1909, rozpor zachováváme; H12 uvádí římskokatolické vyznání roku 1921. Kniha narozených M-17 7550 končí rokem 1908.',
+    next:'Najít následující matriku narozených katolické farnosti Bělá nad Svitavou pro Vítějeves, ověřit 11. 5. 1909 a rodiče. Pokud zápis chybí, prověřit evangelické matriky a případný přestup vyznání. Dohledat originál úmrtí 20. 12. 1937. Nezaměňovat pozdější sčítací zápis za vlastním narozením vzniklou matriku.',
+    people:['adolf-1905'],sources:['H1','H2','H12']},
   {id:'johann-identity',branch:'haska',kind:'verify',title:'Totožnost Johanna Antona Haschke a Jana Haške',
     reason:'Křest ve Skleném 25. 12. 1818 (H5), vdovec ve věku 41 let při sňatku 1860 (H4) a Jan, pololáník, v křtu Adolfa 1872 (H3) si odpovídají. Nově H10 a H11 dokládají úmrtí Jana Haschkeho 20. 11. 1889 ve věku 71 let, rolníka ze stejného čp. 44 jako v H3. Totožnost je velmi silně podpořena; přímý doklad rodičů v úmrtním zápisu chybí.',
     next:'V oddacích matrikách Křenova a okolí najít první sňatek Jana a úmrtí první manželky před 12. 6. 1860; znovu přečíst sňatek 1860, porovnat rodiče, původ, věk a domovní čísla s H3 a H5.',
@@ -50,9 +51,21 @@ export const researchNotes: ResearchNote[] = [
     next:'V současné etapě prohledat snímky FamilySearch nebo již stažené oddací a úmrtní matriky Skleného, zejména sňatek Johanna a Johanny před 1818, případné další děti a křest učitele kolem 1777. Úmrtí je zachyceno v H9, znovu zkontrolovat případné domovní číslo. Před 1784 hledat ve farnosti Hradec nad Svitavou. Pokud příslušný digitalizát není v povolených zdrojích, úkol odložit. Šnekov není prokázaný. Vedlejší výzkumné vodítko: Staré Město, M13-1739E oddací index 1633–1787 (Johann + Anna Hertl, případně Maria); ověřit *1688 v M13-1724/1725. Protokol research/haschke-radisov.md. Přednostně požádat Götzla o přehled rodiny č. 3547 a prověřit Boršov/Útěchov v indexu M-2 1538 (N 1746–1876, O/Z 1784–1876), M-2 1523 (1746–1788) a oddací M-2 1530 (1785–1818). Podrobnosti viz protokol Haschke–Boršov; přímé napojení není potvrzeno.',
     people:['johann-ucitel'],sources:['H3','H5','H9','M6','H6','H7','H8'],links:[{label:'Götzl – rod Haschke z Boršova',url:'https://goetzl.lima-city.de/namen.html'},{label:'Popis databáze Boršov / Útěchov',url:'https://goetzl.lima-city.de/truebau.html'},{label:'Johann Haschke (*1767) – badatelské fórum',url:'https://www.xn--schnhengstforum-btb.de/viewtopic.php?p=1152'},{label:'Inventář matrik Boršov a Útěchov (FamilySearch)',url:'https://www.familysearch.org/patron/v2/TH-904-51502-171-53/dist.pdf?ctx=ArtCtxPublic#page=62'},{label:'Výzkumný protokol Haschke – Boršov',url:'https://github.com/vhaska/rodokmen/blob/main/research/haschke-borsov.md'}]},
   {id:'adolf-marriage',branch:'haska',kind:'extend',title:'Sňatek Adolfa a Františky Svobodové',
-    reason:'Rodičovství vyplývá z rodinného dokladu H1; samostatný oddací zápis této dvojice není doložen.',
-    next:'Hledat sňatek před narozením mladšího Adolfa (nejpozději 1909) ve Vítějevsi a v místě původu Františky. Zapsat rodiče nevěsty a ženicha a původní odkaz.',
-    people:['adolf-1872','frantiska-svobodova'],sources:['H1','H2'],partnerLinks:[['adolf-1872','frantiska-svobodova']]},
+    reason:'Rodičovství vyplývá z H1; H12 potvrzuje manželství k roku 1921, Františčino rodiště Rosíčka na Kunštátsku a patrně příchod do Vítějevse 1907. H13 uvádí nevlastní dceru majitele bytu, příjmení Svobodová, ze stejné Rosíčky. Biologické vztahy dětí a dřívější manželství neověřeny.',
+    next:'Hledat oddací matriku kolem roku 1907 ve Vítějevsi a v příslušné farnosti Rosíčky (nejpozději 1909 jako pracovní předpoklad). Ověřit předchozí rodinný stav obou a rodiče nevěsty; další členy domácnosti ponechat jako vodítka.',
+    people:['adolf-1872','frantiska-svobodova'],sources:['H1','H2','H12','H13'],partnerLinks:[['adolf-1872','frantiska-svobodova']]},
+  {id:'svobodova-birth-rosicka',branch:'haska',kind:'extend',title:'Křest Františky Svobodové v Rosíčce',
+    reason:'H12 uvádí datum 5. 11. 1878 a opravené rodiště Rosíčka, soudní okres Kunštát, Morava. H13 dává další stopu k rodině Svobodových; příbuznost neověřena.',
+    next:'Z určitých archivních inventářů zjistit tehdejší příslušnou farnost Rosíčky, najít vlastní křest 5. 11. 1878 a zdokumentovat rodiče, čp. a vyznání. Poté sňatek a úmrtí.',
+    people:['frantiska-svobodova'],sources:['H1','H2','H12','H13']},
+  {id:'haska-household-1921',branch:'haska',kind:'verify',title:'Rozlišit rodinu z domu č. 31',
+    reason:'Sčítání 1921 eviduje 10 lidí v bytě Adolfa Hašky a další tři ve druhém bytě téhož domu. Vztahy uvedené v archu jsou k majiteli bytu; úplný přepis a všechny výřezy jsou v soukromém archivu.',
+    next:'Při hledání přímých předků využít sčítání 1910 a starší, porovnat jména, bydliště, rodinný stav a domovské právo. Nepřipojovat vedlejší osoby bez ověření; cílené hledání sourozenců až na pozdější pokyn.',
+    people:['adolf-1872'],sources:['H12','H13','H14']},
+  {id:'owner-witness-adolf-1934',branch:'haska',kind:'extend',assignee:'owner',title:'Najít pamětníky: Adolf Haška (1934–1988)',reason:'Rodinná historie skrývá osobní vzpomínky, které matrika nezachytí.',next:'Zkusit dohledat člověka, který předka osobně znal. Zeptat se na povolání, družstvo, dům č. 31, vyznání, okolnosti a místo úmrtí. Se souhlasem zaznamenat datum rozhovoru, vzpomínku a fotografie; oddělit vlastní paměť od doslechu. Kontakty a soukromé záznamy nezveřejňovat.',people:['adolf-1934'],sources:["H1", "H2", "R2", "R3"]},
+  {id:'owner-witness-vera-1940',branch:'sterba',kind:'extend',assignee:'owner',title:'Najít pamětníky: Věra Hašková (1940–1993)',reason:'Rodinná historie skrývá osobní vzpomínky, které matrika nezachytí.',next:'Zkusit dohledat člověka, který předka osobně znal. Zeptat se na původ ve Štěrbově rodině, domácnost a povolání, družstvo, vyznání, bydliště a místo úmrtí. Se souhlasem zaznamenat datum rozhovoru, vzpomínku a fotografie; oddělit vlastní paměť od doslechu. Kontakty a soukromé záznamy nezveřejňovat.',people:['vera-1940'],sources:["H2", "ST1", "R2", "R3", "R4"]},
+  {id:'owner-witness-marie-1930',branch:'salaj',kind:'extend',assignee:'owner',title:'Najít pamětníky: Marie Kučerová (1930–2012)',reason:'Rodinná historie skrývá osobní vzpomínky, které matrika nezachytí.',next:'Zkusit dohledat člověka, který předka osobně znal. Zeptat se na práci zdravotní sestry, místa bydliště, rodinné vzpomínky, vyznání a spojení s rodinou Salajových. Se souhlasem zaznamenat datum rozhovoru, vzpomínku a fotografie; oddělit vlastní paměť od doslechu. Kontakty a soukromé záznamy nezveřejňovat.',people:['marie-1930'],sources:["S4"]},
+  {id:'owner-witness-frantisek-1932',branch:'kucera',kind:'extend',assignee:'owner',title:'Najít pamětníky: František Kučera (1932–2004)',reason:'Rodinná historie skrývá osobní vzpomínky, které matrika nezachytí.',next:'Zkusit dohledat člověka, který předka osobně znal. Zeptat se na práci úředníka, bydliště, vyznání, rodinu a život v Rozhraní. Se souhlasem zaznamenat datum rozhovoru, vzpomínku a fotografie; oddělit vlastní paměť od doslechu. Kontakty a soukromé záznamy nezveřejňovat.',people:['frantisek-1932'],sources:["S4"]},
   {id:'duchackova-birth',branch:'duchacek',kind:'verify',title:'Rodiče Marie Ducháčkové (*1910)',
     reason:'Rodiče Josef a Leopoldina vycházejí z rodinného soupisu; oddací zápis D1 dokládá jejich sňatek roku 1907, nikoli přímo Mariino narození.',
     next:'Najít křest Marie 20. 1. 1910 ve Vítějevsi, ověřit oba rodiče, domovní číslo a datum. Výsledek porovnat s rodným listem jejího syna (H1).',

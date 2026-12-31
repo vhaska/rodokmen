@@ -419,25 +419,54 @@
 2 PAGE Fotografie náhrobku
 1 SOUR @SH3@
 2 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
+1 SOUR @SH12@
+2 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
+1 SOUR @SH13@
+2 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 116/515, řádky 9–10
+1 SOUR @SH14@
+2 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 114/515
 1 BIRT
 2 DATE 10 DEC 1872
 2 PLAC Vítějeves
 2 NOTE Doloženo v prameni
 2 SOUR @SH3@
 3 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
+2 SOUR @SH12@
+3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
 1 CHR
 2 DATE 10 DEC 1872
 2 PLAC Vítějeves
 2 NOTE Doloženo v prameni
 2 SOUR @SH3@
 3 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
+2 SOUR @SH12@
+3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
+1 RESI
+2 DATE 16 FEB 1921
+2 PLAC Vítějeves č. 31
+2 NOTE Doloženo v prameni
+2 SOUR @SH12@
+3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
+2 SOUR @SH14@
+3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 114/515
 1 DEAT
 2 DATE 18 MAY 1941
 2 NOTE Rodinný doklad / údaj
 2 SOUR @SH2@
 3 PAGE Fotografie náhrobku
-1 NOTE Výzkum: Sňatek Adolfa a Františky Svobodové; Rodičovství vyplývá z rodinného dokladu H1; samostatný oddací zápis této dvojice není doložen.; Další krok: Hledat sňatek před narozením mladšího Adolfa (nejpozději 1909) ve
-2 CONC  Vítějevsi a v místě původu Františky. Zapsat rodiče nevěsty a ženicha a původní odkaz.; prameny H1, H2
+1 NOTE Vyznání; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Římskokatolické vyznání při sčítání, nikoli odhad podle příbuzných.; Prameny: H12
+1 NOTE Povolání a společenský stav; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Rolnictví, postavení majitel; majitel bytu.; Prameny: H12
+1 NOTE Bydliště a majetek; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Majitel domu čp. 31, dva obývané byty, v jeho bytě 10 osob a ve druhém 3, celkem 13 přítomných.; Prameny: H12, H14
+1 NOTE Rodinný stav; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Ženatý; domácnost s manželkou, syny, dcerami a nevlastní dcerou. Arch uvádí vztahy k majiteli bytu, nikoli biologické mateřství všech dětí. 
+2 CONC Úplný přepis členů je v soukromém archivu.; Prameny: H12, H13, H14
+1 NOTE Jméno a jazyk; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Zapsán jako Adolf Haška; národnost (mateřský jazyk) česká, domovská příslušnost Vítějeves.; Prameny: H12
+1 NOTE Vzdělání a gramotnost; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Uměl číst a psát.; Prameny: H12
+1 NOTE Výzkum: Sňatek Adolfa a Františky Svobodové; Rodičovství vyplývá z H1; H12 potvrzuje manželství k roku 1921, Františčino rodiště Rosíčka na Kunštátsku a patrně příchod do Vítějevse 1907. H13 uvádí nevlastní dceru ma
+2 CONC jitele bytu, příjmení Svobodová, ze stejné Rosíčky. Biologické vztahy dětí a dřívější manželství neověřeny.; Další krok: Hledat oddací matriku kolem roku 1907 ve Vítějevsi a v příslušné farnosti Rosíčky (nejpozd
+2 CONC ěji 1909 jako pracovní předpoklad). Ověřit předchozí rodinný stav obou a rodiče nevěsty; další členy domácnosti ponechat jako vodítka.; prameny H1, H2, H12, H13
+1 NOTE Výzkum: Rozlišit rodinu z domu č. 31; Sčítání 1921 eviduje 10 lidí v bytě Adolfa Hašky a další tři ve druhém bytě téhož domu. Vztahy uvedené v archu jsou k majiteli bytu; úplný přepis a všechny výřezy jsou v soukromé
+2 CONC m archivu.; Další krok: Při hledání přímých předků využít sčítání 1910 a starší, porovnat jména, bydliště, rodinný stav a domovské právo. Nepřipojovat vedlejší osoby bez ověření; cílené hledání sourozenců a
+2 CONC ž na pozdější pokyn.; prameny H12, H13, H14
 1 FAMC @F15165C74@
 2 STAT challenged
 2 NOTE Johann Anton Haschke: Pravděpodobné (Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.); Terezie Meisl: Doloženo v prameni
@@ -445,55 +474,98 @@
 0 @IAD9B514E@ INDI
 1 NAME Františka /Svobodová/
 1 SEX F
-1 NOTE Františka Svobodová; 1878–1946; Rodinný doklad / údaj; Matka mladšího Adolfa. Sňatek je zatím nedoložen samostatnou matrikou.
+1 NOTE Františka Svobodová; 1878–1946; Rodinný doklad / údaj; Matka mladšího Adolfa. Sčítací arch z roku 1921 uvádí rodiště Rosíčka, soudní okres Kunštát, Morava. Sňatek je zatím nedoložen samostatnou matrikou.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
 1 SOUR @SH1@
 2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
 1 SOUR @SH2@
 2 PAGE Fotografie náhrobku
+1 SOUR @SH12@
+2 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
+1 SOUR @SH13@
+2 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 116/515, řádky 9–10
 1 BIRT
 2 DATE 5 NOV 1878
-2 NOTE Rodinný doklad / údaj
+2 PLAC Rosíčka (soudní okres Kunštát, Morava)
+2 NOTE Pravděpodobné; Datum souhlasí s náhrobkem; rodiště z opravené rubriky sčítání 1921, vlastní křest dosud nenalezen.
 2 SOUR @SH2@
 3 PAGE Fotografie náhrobku
+2 SOUR @SH12@
+3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
+1 RESI
+2 DATE 16 FEB 1921
+2 PLAC Vítějeves č. 31
+2 NOTE Doloženo v prameni
+2 SOUR @SH12@
+3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
 1 DEAT
 2 DATE 26 MAR 1946
 2 NOTE Rodinný doklad / údaj
 2 SOUR @SH2@
 3 PAGE Fotografie náhrobku
-1 NOTE Výzkum: Sňatek Adolfa a Františky Svobodové; Rodičovství vyplývá z rodinného dokladu H1; samostatný oddací zápis této dvojice není doložen.; Další krok: Hledat sňatek před narozením mladšího Adolfa (nejpozději 1909) ve
-2 CONC  Vítějevsi a v místě původu Františky. Zapsat rodiče nevěsty a ženicha a původní odkaz.; prameny H1, H2
+1 NOTE Vyznání; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Římskokatolické vyznání dle sčítání.; Prameny: H12
+1 NOTE Povolání a společenský stav; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Rolnictví a domácí služby; vede domácnost.; Prameny: H12
+1 NOTE Stěhování; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Pravděpodobné; Rodiště Rosíčka, soudní okres Kunštát, Morava (opravený zápis); v obci Vítějeves uveden patrně rok 1907. Rok ověřit, nejde o datum sňatku.; Pram
+2 CONC eny: H12
+1 NOTE Jméno a jazyk; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Zapsána jako Františka Hašková, národnost (mateřský jazyk) česká; domovská příslušnost Vítějeves.; Prameny: H12
+1 NOTE Vzdělání a gramotnost; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Uměla číst a psát.; Prameny: H12
+1 NOTE Rodinný stav; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Vdaná, manželka majitele bytu Adolfa Hašky. Nevlastní dcera majitele bytu má stejné rodné příjmení a rodiště jako Františka; možné mateřst
+2 CONC ví vyžaduje samostatný důkaz.; Prameny: H12, H13
+1 NOTE Výzkum: Sňatek Adolfa a Františky Svobodové; Rodičovství vyplývá z H1; H12 potvrzuje manželství k roku 1921, Františčino rodiště Rosíčka na Kunštátsku a patrně příchod do Vítějevse 1907. H13 uvádí nevlastní dceru ma
+2 CONC jitele bytu, příjmení Svobodová, ze stejné Rosíčky. Biologické vztahy dětí a dřívější manželství neověřeny.; Další krok: Hledat oddací matriku kolem roku 1907 ve Vítějevsi a v příslušné farnosti Rosíčky (nejpozd
+2 CONC ěji 1909 jako pracovní předpoklad). Ověřit předchozí rodinný stav obou a rodiče nevěsty; další členy domácnosti ponechat jako vodítka.; prameny H1, H2, H12, H13
+1 NOTE Výzkum: Křest Františky Svobodové v Rosíčce; H12 uvádí datum 5. 11. 1878 a opravené rodiště Rosíčka, soudní okres Kunštát, Morava. H13 dává další stopu k rodině Svobodových; příbuznost neověřena.; Další krok: Z ur
+2 CONC čitých archivních inventářů zjistit tehdejší příslušnou farnost Rosíčky, najít vlastní křest 5. 11. 1878 a zdokumentovat rodiče, čp. a vyznání. Poté sňatek a úmrtí.; prameny H1, H2, H12, H13
 1 FAMS @F8A03D003@
 0 @IE70FD073@ INDI
 1 NAME Adolf /Haške/
 1 SEX M
-1 NOTE Adolf Haške; 1905 / 1909–1937; K ověření; Rodný list syna uvádí 11. 5. 1905, náhrobek 11. 5. 1909. Rozpor nelze rozhodnout bez matriky narození.
+1 NOTE Adolf Haške; 1905 / 1909–1937; Pravděpodobné; Sčítací arch 1921 uvádí narození 11. 5. 1909 ve Vítějevsi, stejně jako náhrobek. Rodný list syna uvádí 11. 5. 1905; tato možnost zůstává evidována, vlastní matrika narozen
+2 CONC í dosud nenalezena.
 1 OCCU rolník
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
 1 SOUR @SH1@
 2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
 1 SOUR @SH2@
 2 PAGE Fotografie náhrobku
+1 SOUR @SH12@
+2 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
 1 BIRT
-2 DATE 11 MAY 1905
-2 PLAC Vítějeves
-2 NOTE K ověření; Preferovaná varianta H1; rok je v rozporu s náhrobkem.
-2 SOUR @SH1@
-3 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
-1 EVEN
-2 TYPE Narození (alternativa z náhrobku)
 2 DATE 11 MAY 1909
-2 NOTE K ověření; Alternativní datum, nikoli druhé narození.
+2 PLAC Vítějeves
+2 NOTE Pravděpodobné; Sčítací arch z roku 1921 podporuje náhrobek; originální matrika narození dosud chybí.
+2 SOUR @SH12@
+3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
 2 SOUR @SH2@
 3 PAGE Fotografie náhrobku
+1 EVEN
+2 TYPE Narození (alternativa z rodného listu syna)
+2 DATE 11 MAY 1905
+2 PLAC Vítějeves
+2 NOTE K ověření; Rozporný údaj, nikoli druhé narození.
+2 SOUR @SH1@
+3 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 RESI
+2 DATE 16 FEB 1921
+2 PLAC Vítějeves č. 31
+2 NOTE Doloženo v prameni
+2 SOUR @SH12@
+3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
 1 DEAT
 2 DATE 20 DEC 1937
 2 NOTE Rodinný doklad / údaj
 2 SOUR @SH2@
 3 PAGE Fotografie náhrobku
-1 NOTE Výzkum: Rozpor v datu narození Adolfa Haške; Rodný list syna uvádí 11. 5. 1905 (H1); náhrobek uvádí 11. 5. 1909 (H2). Podle dosavadního hledání jsme zápis v roce 1905 nenašli; to samo nedokazuje rok 1909. Kniha narozených M-17
-2 CONC  7550 končí rokem 1908.; Další krok: Prohledat dostupné snímky FamilySearch nebo již stažené matriky pro Vítějeves (roky 1905 a 1909); ověřit rodiče, číslo domu a úmrtí 20. 12. 1937. Zápis z roku 1909 není ověřen. Pokud
-2 CONC  vhodný snímek není dostupný, úkol odložit.; prameny H1, H2
+1 NOTE Vyznání; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; V roce 1921 výslovně římskokatolík. Rodinná vzpomínka na evangelické vyznání může souviset s pozdějším obdobím; křest ani případná konverz
+2 CONC e neověřeny.; Prameny: H12
+1 NOTE Jméno a jazyk; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Zapsán Adolf Haška, česká národnost (mateřský jazyk), domovská příslušnost Vítějeves.; Prameny: H12
+1 NOTE Vzdělání a gramotnost; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Uměl číst a psát.; Prameny: H12
+1 NOTE Rodinný stav; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Zapsán jako svobodný syn majitele bytu Adolfa; datum narození 11. 5. 1909 (preferovaná varianta proti 1905). V archu není uvedeno povolání.; Pramen
+2 CONC y: H12
+1 NOTE Výzkum: Rozpor v datu narození Adolfa Haške; H12, sčítání 1921, uvádí narození 11. 5. 1909 ve Vítějevsi, syn majitele bytu Adolfa; shoduje se s náhrobkem H2. Rodný list syna H1 uvádí 11. 5. 1905. Preferujeme 1909, rozpor zach
+2 CONC ováváme; H12 uvádí římskokatolické vyznání roku 1921. Kniha narozených M-17 7550 končí rokem 1908.; Další krok: Najít následující matriku narozených katolické farnosti Bělá nad Svitavou pro Vítějeves, ověřit 11. 5. 
+2 CONC 1909 a rodiče. Pokud zápis chybí, prověřit evangelické matriky a případný přestup vyznání. Dohledat originál úmrtí 20. 12. 1937. Nezaměňovat pozdější sčítací zápis za vlastním narozením vzniklou matriku.; prameny H1
+2 CONC , H2, H12
 1 FAMC @F8A03D003@
 2 NOTE Adolf Haške: Rodinný doklad / údaj; Františka Svobodová: Rodinný doklad / údaj
 1 FAMS @F4E5690FB@
@@ -551,6 +623,8 @@
 2 NOTE K ověření; 1962–1973; Adolf Haška v představenstvu družstva; identitu ověřit.
 2 SOUR @SR3@
 3 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
+1 NOTE Výzkum: Najít pamětníky: Adolf Haška (1934–1988); Rodinná historie skrývá osobní vzpomínky, které matrika nezachytí.; Další krok: Zkusit dohledat člověka, který předka osobně znal. Zeptat se na povolání, družstvo, dů
+2 CONC m č. 31, vyznání, okolnosti a místo úmrtí. Se souhlasem zaznamenat datum rozhovoru, vzpomínku a fotografie; oddělit vlastní paměť od doslechu. Kontakty a soukromé záznamy nezveřejňovat.; prameny H1, H2, R2, R3
 1 FAMC @F4E5690FB@
 2 NOTE Adolf Haške: Rodinný doklad / údaj; Marie Ducháčková: Rodinný doklad / údaj
 1 FAMS @FC4170D7E@
@@ -603,6 +677,9 @@
 3 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
 2 SOUR @SR4@
 3 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
+1 NOTE Výzkum: Najít pamětníky: Věra Hašková (1940–1993); Rodinná historie skrývá osobní vzpomínky, které matrika nezachytí.; Další krok: Zkusit dohledat člověka, který předka osobně znal. Zeptat se na původ ve Štěrbově r
+2 CONC odině, domácnost a povolání, družstvo, vyznání, bydliště a místo úmrtí. Se souhlasem zaznamenat datum rozhovoru, vzpomínku a fotografie; oddělit vlastní paměť od doslechu. Kontakty a soukromé záznamy nezveřejňovat.; pram
+2 CONC eny H2, ST1, R2, R3, R4
 1 NOTE Výzkum: Rodičovská vazba Věry na Viléma Štěrbu; V dějinné linii vycházíme z rodinného soupisu ST1 a náhrobku H2; přesný matriční doklad o rodičích Věry není evidovaný.; Další krok: Ověřit narození Věry 10. 9. 1940
 2 CONC  v příslušné matrice pro Bohuňov, případně ve zpřístupněných rodinných dokladech. Zjistit oba rodiče a dohledat jejich sňatek; rodinné vodítko k oddavkám Štěrby s Annou Dvořákovou 5. 11. 1932 zatím nepřiřazovat, doku
 2 CONC d není doložena totožnost ženicha a mateřství Věry. Respektovat zákonné podmínky přístupu.; prameny ST1, H2
@@ -1345,6 +1422,9 @@
 2 NOTE Rodinný doklad / údaj
 2 SOUR @SS4@
 3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE Výzkum: Najít pamětníky: Marie Kučerová (1930–2012); Rodinná historie skrývá osobní vzpomínky, které matrika nezachytí.; Další krok: Zkusit dohledat člověka, který předka osobně znal. Zeptat se na práci zdravotní sest
+2 CONC ry, místa bydliště, rodinné vzpomínky, vyznání a spojení s rodinou Salajových. Se souhlasem zaznamenat datum rozhovoru, vzpomínku a fotografie; oddělit vlastní paměť od doslechu. Kontakty a soukromé záznamy nezveřejňovat.; 
+2 CONC prameny S4
 1 FAMC @F269F939F@
 2 NOTE Tomáš Salaj: Rodinný doklad / údaj; Anna Gazdová: Rodinný doklad / údaj
 1 FAMS @F1A58F762@
@@ -1482,6 +1562,8 @@
 2 NOTE Rodinný doklad / údaj
 2 SOUR @SS4@
 3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE Výzkum: Najít pamětníky: František Kučera (1932–2004); Rodinná historie skrývá osobní vzpomínky, které matrika nezachytí.; Další krok: Zkusit dohledat člověka, který předka osobně znal. Zeptat se na práci úředníka, 
+2 CONC bydliště, vyznání, rodinu a život v Rozhraní. Se souhlasem zaznamenat datum rozhovoru, vzpomínku a fotografie; oddělit vlastní paměť od doslechu. Kontakty a soukromé záznamy nezveřejňovat.; prameny S4
 1 FAMC @F7CB28AE9@
 2 NOTE František Kučera: Rodinný doklad / údaj; Josefa Peterková: Rodinný doklad / údaj
 1 FAMS @F1A58F762@
@@ -2441,6 +2523,24 @@
 1 AUTH FamilySearch
 1 TEXT Jan Haschka/Haschke, rolník, Vítějeves č. 44, 20. 11. 1889; odkaz na knihu A, s. 62. Rejstříkový zápis ověřen a spárován s originálem H10.
 1 NOTE H11; Bělá nad Svitavou, rejstřík zemřelých 1835–1936, sign. 130-4334, snímek 40/104, levá strana, řádek po 13. listopadu 1889; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-V6KL?i=39
+0 @SH12@ SOUR
+1 TITL Sčítací arch Haškových 1921 – byt č. 1
+1 AUTH FamilySearch
+1 TEXT 16. 2. 1921: Adolf Haška, majitel bytu, *10. 12. 1872; Františka Hašková, manželka, *5. 11. 1878, rodiště Rosíčka, soudní okres Kunštát, Morava; Adolf Haška, syn, *11. 5. 1909, rodiště Vítějeves. Všichni tři česká národ
+2 CONC nost (mateřský jazyk), římskokatolické vyznání, čtou a píší. Rok 1909 souhlasí s H2, ne s H1; vlastní matrika narození stále chybí. Další členové domácnosti zachyceni v soukromém přepisu; vztah udává arch k majiteli 
+2 CONC bytu.
+1 NOTE H12; Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8; https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9VH-L8ST?view=explore
+0 @SH13@ SOUR
+1 TITL Sčítací arch Haškových 1921 – pokračování
+1 AUTH FamilySearch
+1 TEXT Dvě další osoby: dcera a nevlastní dcera Svobodová z Rosíčky, soudní okres Kunštát, Morava. Vztah k majiteli bytu; biologický vztah k Františce je třeba ověřit. Úplná jména a data zachována v soukromém přepisu, bez napoj
+2 CONC ení do rodokmenu.
+1 NOTE H13; Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 116/515, řádky 9–10; https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9VH-L8S7?view=explore
+0 @SH14@ SOUR
+1 TITL Sčítací operát domu Haškových 1921
+1 AUTH FamilySearch
+1 TEXT Majitel domu Adolf Haška. Dva obývané byty: jeho domácnost 10 osob, druhá domácnost 3 osoby, celkem 13 přítomných. Příbuznost členů druhého bytu nebyla prokázána.
+1 NOTE H14; Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 114/515; https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9VH-L8SB?view=explore
 0 @SH6@ SOUR
 1 TITL Rejstřík křtů Haschke – Staré Město
 1 AUTH FamilySearch

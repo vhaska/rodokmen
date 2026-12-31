@@ -248,6 +248,12 @@ assert(!notesForPerson('vaclav-kucera-1842').some(n=>n.id==='kucera-archive'));
 assert(notesForPerson('frantisek-1906').some(n=>n.id==='kucera-archive'));
 for(const p of people)
   assert.deepEqual(notesForPerson(p.id).map(n=>n.id),researchNotes.filter(n=>n.people.includes(p.id)).map(n=>n.id));
+assert.deepEqual(researchNotes.filter(n=>n.assignee==='owner').map(n=>n.people[0]).sort(),['adolf-1934','frantisek-1932','marie-1930','vera-1940']);
+assert(researchNotes.filter(n=>n.assignee==='owner').every(n=>n.people.length===1));
+assert(personNotesFor('adolf-1905').some(n=>n.category==='Vyznání'&&n.sources.includes('H12')));
+assert(people.find(p=>p.id==='adolf-1905')?.events?.find(e=>e.kind==='birth')?.date==='11. 5. 1909');
+assert(people.find(p=>p.id==='frantiska-svobodova')?.events?.some(e=>e.place?.includes('Rosíčka')));
+for(const id of ['H12','H13','H14']){const source=sources.find(s=>s.id===id);assert(source?.linkKind==='record'&&source.privateEvidence?.files.length&&!source.excerpts?.length);}
 console.log('OK: personal research task scope is explicit; relatives and relationship endpoints do not inherit tasks.');
 assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].color)).size,4,'Evidence colors must differ');
 assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].marker)).size,4,'Evidence symbols must differ');

@@ -83,10 +83,9 @@ export function gedcom(includeCollateral=false,includeHypotheses=true,includeAno
    if(e.kind==='residence'){event('RESI',e);continue;}
    if(!tags.length){event('EVEN',e);continue;}
    for(const tag of tags){
-    // H1 is preferred over H2 in the unresolved conflict. Retain the alternative
-    // and all standalone candidates as generic events, not duplicate vital facts.
-    const preferred=p.id==='adolf-1905'&&tag==='BIRT'&&e.sources.includes('H1');
-    if(used.has(tag)||(e.status==='uncertain'&&!preferred)){event('EVEN',e);continue;}
+    // A supported preferred vital fact precedes uncertain alternatives.
+    // Preserve all alternatives as generic events, not duplicate vital facts.
+    if(used.has(tag)||e.status==='uncertain'){event('EVEN',e);continue;}
     used.add(tag);event(tag,e);
    }
   }

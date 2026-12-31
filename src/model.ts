@@ -37,6 +37,8 @@ export function lifeDates(p:Pick<Person,'years'>):string {
   const value=p.years.trim();
   const birthOnly=value.match(/^nar\.\s+(\d{4})$/);
   if(birthOnly)return birthOnly[1]+'–?';
+  if(/^(?:zemřel[ay]?|úmrtí)\s+\d{4}$/i.test(value))return value;
+  if(/^křest\s+\d{4}\?$/i.test(value))return value;
   return /^(?:(?:nar\.|křest|asi)\s+)?\d{4}(?:\s*\/\s*\d{4})?(?:\s*[–-]\s*(?:(?:před|asi)\s+)?\d{4})?$/.test(value)?value:'';
 }
 

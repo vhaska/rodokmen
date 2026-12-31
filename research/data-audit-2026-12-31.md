@@ -44,3 +44,7 @@
 ## Pravidlo pro nové nálezy
 
 Každý nový nález má mít zdroj, přesné místo v prameni, přepis, samostatné fakty k osobám nebo rodinám a stav jistoty. Po změně dat spusťte `npm run archive`, `npm test` a `npm run build`. CI odmítne zastaralé odvozené výstupy.
+
+## Navazující konsolidace
+
+[Audit nálezů 29.–31. 12.](audit-2026-12-29-31.md) doplňuje úmrtí a pohřeb učitele, kandidátní křest Johanny, Barbaru, rozpor u Christiny a nespojenou rodinu č. 31; zároveň zachovává všechny zde dříve doplněné údaje.

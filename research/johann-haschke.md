@@ -1,12 +1,13 @@
 # Johann Haschke, učitel ve Skleném – badatelský protokol
 
-Aktualizováno 29. 12. 2026. **Nejde o nový důkaz totožnosti ani narození.** Katalogové nálezy a pracovní úkoly jsou oddělené od genealogických faktů.
+Základní katalogový výzkum 29. 12. 2026; doplněno 31. 12. 2026 o dříve nalezený úmrtní zápis (H9). Katalogové nálezy a pracovní úkoly jsou oddělené od genealogických faktů.
 
 ## 1. Doložené údaje
 - H5: křest Johanna Antona Haschkeho 25. 12. 1818 ve Skleném, M-29 2389, snímek 56/91, str. 107, první řádek vpravo. Otec Johann Haschke, školní učitel, matka Johanna, dcera Mathiase Walsche. [Originál na FamilySearch](https://www.familysearch.org/ark:/61903/3:1:33SQ-G5DP-98SV?i=55), [existující výřez](../public/evidence/H5-detail.webp).
 - H3: křest Adolfa Haškeho 10. 12. 1872, Bělá nad Svitavou, kniha 40910, snímek 39/131. Jan, pololáník, je uveden jako syn učitele Jana Haške ve Skleném č. 16 a Johany Válšové. Adresa č. 16 pochází z retrospektivního zápisu; nelze ji automaticky přenést do roku 1818. [Originál](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-V94X?i=38), [výřez](../public/evidence/H3-detail.webp). Totožnost Jana z H3 s Johannem Antonem z H5 zůstává pravděpodobná, ne definitivně prokázaná.
 - M6: [indikační skica Sklené 1835](https://www.mza.cz/indikacniskici/skica/detail/MOR057918350) lokalizuje čp. 16 k parcele 42, nedokládá vlastnictví Haschkeových ani umístění školy v domě.
-- Narození, rodiče, úmrtí a vlastní sňatek hledaného Johanna dosud neověřeny.
+- **H9 (nalezeno 30. 12. 2026):** [originál úmrtní matriky Sklené M29-2392, snímek 42/89](https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-993?i=41), Johann Haschke, „Schullehrer von hier“, úmrtí 23. 10. 1819, pohřeb 25. 10. 1819, 42 let, příčina „Lungensucht“. Jméno, povolání a místo těsně navazují na H5. Přesná data úmrtí a pohřbu jsou převzata z dřívějšího přepisu; originál se při této konsolidaci znovu neprohlížel.
+- Narození kolem 1777 je odhad z věku (v GEDCOMu ABT 1777) (při přesném věku 42 dokončených let interval 24. 10. 1776 – 23. 10. 1777), nikoli nalezený křest. Rodiče, přesný křest a vlastní sňatek hledaného Johanna dosud neověřeny.
 
 ## 2. Státní okresní archiv Svitavy se sídlem v Litomyšli
 Následující údaje byly přímo ověřeny v oficiálním katalogu ARON 29. 12. 2026.
@@ -45,12 +46,12 @@ Kartonové položky pocházejí z veřejné kopie inventáře, nikoli z prohlíd
 - [Oficiální katalog farnosti Sklené](https://aron.vychodoceskearchivy.cz/apu/fea53f20-74bd-4760-9740-230ddbb72f02).
 - [Oddaní M-29 2391, listopad 1784 – únor 1881 (90 snímků, mikrofilm 2169)](https://aron.vychodoceskearchivy.cz/apu/77ead04b-5fc9-44e4-a973-665166f093c9); [ZIP všech snímků z katalogu](https://storage.vychodoceskearchivy.cz/matriky/4/CZ_215000010_00190_4SNF2EK4_sign-M29-2391.zip). Nejprve hledat sňatek rodičů před křtem 1818, též sňatky Walschových.
 - M-29 2389 narození 1784–1835; vyhledat všechny křty dětí páru a svědky, zaznamenat první/poslední výskyt učitele i adresy.
-- M-29 2392 zemřelí 1784–1856 (index pouze 1784–1790 dle ARON); M-29 5875 zemřelí 1857–1904. Hledat Johannovo úmrtí a manželku, porovnat věk, povolání a dům.
+- M-29 2392 zemřelí 1784–1856 (index pouze 1784–1790 dle ARON); M-29 5875 zemřelí 1857–1904. Johannovo úmrtí již nalezeno H9; hledat úmrtí manželky a další doklady, porovnat věk, povolání a dům.
 - Před rokem 1784 Sklené patřilo k farnosti Hradec nad Svitavou (Greifendorf). [Přehled historických matrik](https://www.zwittau.de/orte/glaselsdorf/glaselsdorf.htm), [historický popis děkanátu a odštěpení farnosti](https://www.zwittau.de/orte/zwittau-stadt/das_zwittauer_dekanat/zwittauer-dekanat.htm). Tamtéž jsou zmiňovány duplikáty matrik pro Sklené 1785–1878 v Olomouci, ověřit aktuální uložení.
 - Pracovní rozsah narození 1760–1800 je pouze odhad k prohledání, nikoliv údaj do stromu.
 
 ### Bariéry a negativní výsledky
-FamilySearch požadoval přihlášení. ARON otevřel popis oddací matriky a náhledy, ale velké snímky 25 a 90 se nepodařilo zobrazit (chyba načítání TileSource); stránky nebyly přečteny. Nejde o negativní výsledek pro sňatek. Existující výřezy H3 a H5 byly znovu vizuálně zkontrolovány v tomto repozitáři. Ve veřejném fulltextu nebyla nalezena bezpečná shoda hledaného učitele. Žádné datum narození, úmrtí či nové rodičovství se do grafu nepřidává.
+FamilySearch požadoval přihlášení. ARON otevřel popis oddací matriky a náhledy, ale velké snímky 25 a 90 se nepodařilo zobrazit (chyba načítání TileSource); stránky nebyly přečteny. Nejde o negativní výsledek pro sňatek. Existující výřezy H3 a H5 byly znovu vizuálně zkontrolovány v tomto repozitáři. Ve veřejném fulltextu nebyla nalezena bezpečná shoda hledaného učitele. V etapě 29. 12. nebylo přidáno žádné datum narození ani úmrtí a žádné rodičovství; následně nalezené úmrtí H9 je doplněno výše.
 
 ## 5. Další postup
 1. Objednat k nahlédnutí školní kopiář, inv. č. 2. Prověřit zejména roky 1806–1840 a zachytit jmenování, podpisy, korespondenci, odchody a příchody učitelů.

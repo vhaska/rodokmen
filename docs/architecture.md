@@ -148,6 +148,8 @@ Pole years z důvodu historie projektu uchovává i slovní neúplná data. Komp
 | nar. 1894 | Jen narození |
 | křest 1818 | Křest, ne automaticky narození |
 | doložen 1818 | Archivní zmínka, ne narození |
+| zemřel 1819 | Známý pouze rok úmrtí, narození není doloženo |
+| křest 1792? | Kandidátní křest, totožnost osoby ještě vyžaduje ověření |
 | asi 1804–1805 | Odhad rozsahu narození, nikoli dvouletý život |
 | 1905 / 1909–1937 | Sporné narození, známé úmrtí |
 | 1776–před 1840 | Horní hranice roku úmrtí |

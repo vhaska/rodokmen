@@ -2,25 +2,26 @@
 
 Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně spusťte `npm run archive`. Anonymní spojovací uzly nejsou v přehledu. Počet zahrnuje odhady a pravděpodobné údaje, nikoli samostatné nejisté kandidáty; tabulka zachovává všechny varianty.
 
-- Historické osoby: **74** (z toho vedlejší 8).
-- Údaj o narození: 32; včetně známého místa narození 16.
-- Údaj o úmrtí: 12; včetně známého místa úmrtí 5.
-- Křest: 19 osob.
-- Datované sňatky v relacích: 16 (včetně 1 sporného; místo: 16). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
-- Prameny: 58. Rodičovské vazby: 84 včetně anonymní části.
+- Historické osoby: **75** (z toho vedlejší 8).
+- Údaj o narození: 34; včetně známého místa narození 16.
+- Údaj o úmrtí: 13; včetně známého místa úmrtí 6.
+- Křest: 20 osob.
+- Datované sňatky v relacích: 17 (včetně 1 sporného; místo: 17). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
+- Prameny: 62. Rodičovské vazby: 85 včetně anonymní části.
 
 | Osoba (ID) | Narození | Křest | Úmrtí | Sňatek / partnerství | Prameny osoby |
 |---|---|---|---|---|---|
 | Andreas Walsch (andreas-walsch-1718) | — | — | 22. 4. 1715 · Sklené · K ověření · W8<br>23. 9. 1728 · Sklené · K ověření · W8 | — | W7, W8, W9, W10 |
 | Valentin Schlögel (valentin-schlogel-1718) | — | — | 10. 6. 1720 · Sklené · K ověření · W8 | — | W7, W8, W10 |
 | Mathes Walsch (mathes-walsch-1718) | — | — | — | 23. 11. 1718 · Sklené · Doloženo v prameni · W7 | W7, W5, W10, W4 |
-| Christina Schlögel (christina-schlogel) | — | — | 24. 3. 1749 · Sklené · K ověření · W8 | 23. 11. 1718 · Sklené · Doloženo v prameni · W7 | W7, W5, W10, W8 |
+| Christina Schlögel (christina-schlogel) | — | — | 24. 3. 1749 · Sklené · K ověření · W8 | 23. 11. 1718 · Sklené · Doloženo v prameni · W7 | W7, W5, W10, W8, W13 |
 | Barthl Fuchs (barthl-fuchs) | — | — | — | — | W4 |
 | Josef Walsch (josef-walsch-1725) | — | 19. 3. 1725 · Sklené · Doloženo v prameni · W5 | 30. 1. 1775 · Sklené č. 6 · Doloženo v prameni · W6 | 11. 1. 1750 · Sklené · Doloženo v prameni · W4 | W4, W5, W6, W1, W2, W3, W10 |
 | Johanna Fuchs (johanna-fuchs) | — | — | — | 11. 1. 1750 · Sklené · Doloženo v prameni · W4 | W4, W1, W10 |
-| Mathias Walsch (mathias-walsch) | — | 18. 2. 1761 · Sklené · Pravděpodobné · W1 | — | 19. 7. 1789 · Sklené č. 6 · Pravděpodobné · W2 | H5, W1, W2, W3, W4, W6 |
-| Johann Haschke (johann-ucitel) | — | — | — | — | H3, H5, M6 |
-| Johanna Walsch (johanna-walsch) | — | — | — | — | H3, H5 |
+| Mathias Walsch (mathias-walsch) | — | 18. 2. 1761 · Sklené · Pravděpodobné · W1 | 8. 4. 1836 · Sklené č. 6 · K ověření · W12 | 19. 7. 1789 · Sklené č. 6 · Pravděpodobné · W2, W11 | H5, W1, W2, W3, W4, W6, W11, W12 |
+| Barbara (barbara-walsch-1789) | asi 1765 · místo neznámé · Pravděpodobné · W2 | — | — | 19. 7. 1789 · Sklené č. 6 · Pravděpodobné · W2, W11 | W2, W11 |
+| Johann Haschke (johann-ucitel) | asi 1777 · místo neznámé · Pravděpodobné · H9 | — | 23. 10. 1819 · Sklené · Doloženo v prameni · H9 | — | H3, H5, H9, M6 |
+| Johanna Walsch (johanna-walsch) | — | 21. 5. 1792 · Sklené č. 6 · Pravděpodobné · W11 | — | — | H3, H5, W2, W11 |
 | Johann Anton Haschke (jan-1818) | — | 25. 12. 1818 · Sklené · Doloženo v prameni · H5 | — | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4, H5 |
 | Terezie Meisl (terezie-meisl) | — | — | — | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4 |
 | Adolf Haške (adolf-1872) | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3 | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3 | 18. 5. 1941 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H3 |

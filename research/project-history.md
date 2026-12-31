@@ -108,3 +108,9 @@ Commit: 6964b68e
 - Prameny, osoby a rodinné vazby rozděleny do samostatných registrů. Web i standardní GEDCOM čtou stejná data. V sekci Osoby je tabulka pokrytí životních údajů; generován GEDCOM, CSV a audit mezer.
 - Sporné údaje ani žijící příbuzní nejsou vydáváni za doložené skutečnosti. Anonymní uzly jsou exportovány, aby se obě strany propojily. Testy kontrolují strukturu, vazby, zdroje a synchronizaci exportů; skutečné chování konkrétní genealogické aplikace vyžaduje kontrolní import.
 - Podrobnosti viz [revize podkladů](data-audit-2026-12-31.md) a [generovaný přehled](coverage.md).
+
+## 31. 12. 2026 | Konsolidace genealogických nálezů z 29.–31. prosince
+- Porovnány dřívější výsledky s aktuálním datovým modelem a výzkumnými protokoly. Do H9 přidán dříve přečtený úmrtní zápis učitele Johanna Haschkeho (23. 10. 1819, pohřeb 25. 10., 42 let, Lungensucht), včetně přímého ARK. Odhad narození kolem 1777 není doložený křest; v GEDCOMu jde pouze o ABT 1777, nikoli přesné datum.
+- Doplněn kandidátní křest Johanny Walsch 21. 5. 1792 v č. 6, rodiče Mathes a Barbara (W11), a Barbara jako pravděpodobná matka; sňatek 1789 W2. Přesný odkaz na W11, nejisté rodné příjmení Schrey (?) a možné úmrtí Mathiase 8. 4. 1836 (W12) čekají na kontrolu originálu. Nová nejistá vazba je v grafu označena, nikoli vydána za potvrzenou.
+- Ze dvou předaných Excelových přepisů znovu přečteny přesné konfliktní záznamy 24. 3. a 20. 8. 1716 pro Christinu Schlögel, dceru Valentina (W13); doloženy řádky, čísla a důvody nejistoty. Kandidátní úmrtí nebylo vloženo jako jisté.
+- Odděleně uložen [protokol rodiny Walsch ze Skleného č. 31](walsch-sklene-31.md) se sňatkem Josefa a Berty 1930 a sčítáním 1900 (neověřená příbuznost, chybí přesné signatury/URL); nezahrnuto do vývodu. Doplněn stav G3–G6 do samostatného protokolu Gazda. Konsolidační rozcestník: [audit nálezů 29.–31. 12.](audit-2026-12-29-31.md).

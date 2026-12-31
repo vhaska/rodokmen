@@ -19,7 +19,7 @@ export function parseLifeSpan(person: Pick<Person, 'years' | 'placeholder'>): Li
   const s = label.replace(/[–—]/g,'-').replace(/\s+/g,' ').trim();
   let m: RegExpMatchArray | null;
   if ((m=s.match(/^doložen[ay]? (\d{4})$/i))) return {kind:'mention', start:+m[1],label};
-  if ((m=s.match(/^křest (\d{4})$/i))) return {kind:'baptism',start:+m[1],label};
+  if ((m=s.match(/^křest (\d{4})(\?)?$/i))) return {kind:'baptism',start:+m[1],...(m[2]?{approximate:true}:{}),label};
   if ((m=s.match(/^(?:zemřel[ay]?|úmrtí) (\d{4})$/i))) return {kind:'death',start:+m[1],label};
   if ((m=s.match(/^asi (\d{4})\s*-\s*(\d{4})$/i)) && +m[2]>=+m[1]) return {kind:'birth-range',start:+m[1],birthLatest:+m[2],approximate:true,label};
   if ((m=s.match(/^(\d{4})\s*(?:\/\s*(\d{4})\s*)?-\s*před\s+(\d{4})$/i)) && +m[3]>+m[1]) return {kind:'upper-bound',start:+m[1],birthLatest:m[2]?+m[2]:undefined,end:+m[3],label};

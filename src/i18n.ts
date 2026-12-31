@@ -186,6 +186,7 @@ chalupník|Kleinbauer|Smallholder
 Sňatek|Heirat|Marriage
 Křest|Taufe|Baptism
 Úmrtí|Tod|Death
+Pohřeb|Bestattung|Burial
 Křest (silně pravděpodobná totožnost)|Taufe (Identität sehr wahrscheinlich)|Baptism (identity highly probable)
 Sňatek (silně pravděpodobná totožnost)|Heirat (Identität sehr wahrscheinlich)|Marriage (identity highly probable)
 Narození a křest|Geburt und Taufe|Birth and baptism
@@ -212,7 +213,7 @@ export function translate(lang:Language,value:string):string {
 }
 export function localYears(lang:Language,value:string):string{
  if(lang==='cs')return value;
- return translate(lang,value).replace(/\bdoložen[ay]?\b/g,lang==='de'?'belegt':'documented').replace(/křest/g,lang==='de'?'Taufe':'baptism').replace(/\bnar\./g,lang==='de'?'geb.':'born').replace(/\basi\b/g,lang==='de'?'ca.':'c.').replace(/před/g,lang==='de'?'vor':'before').replace(/(\d+)\. století/g,lang==='de'?'$1. Jahrhundert':'$1th century');
+ return translate(lang,value).replace(/\bzemřel[ay]?\b/g,lang==='de'?'gestorben':'died').replace(/\bdoložen[ay]?\b/g,lang==='de'?'belegt':'documented').replace(/křest/g,lang==='de'?'Taufe':'baptism').replace(/\bnar\./g,lang==='de'?'geb.':'born').replace(/\basi\b/g,lang==='de'?'ca.':'c.').replace(/před/g,lang==='de'?'vor':'before').replace(/(\d+)\. století/g,lang==='de'?'$1. Jahrhundert':'$1th century');
 }
 export function localTimelineNote(lang:Language,value:string):string {
  return lang==='cs'?value:translate(lang,value).replace(/ let$/,lang==='de'?' Jahre':' years');
@@ -223,6 +224,15 @@ export function localPlace(lang:Language,value:string):string {
 }
 
 const relationshipRows = `
+Věk 42 let; příčina Lungensucht.|Alter 42 Jahre; Ursache Lungensucht.|Aged 42; cause Lungensucht.
+Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.|Die mögliche Taufe 1792 nennt Barbara; Identität mit der Mutter aus H5 prüfen.|The candidate baptism in 1792 names Barbara; verify identity with the mother from H5.
+Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.|Identität des Paares mit den Eltern in der möglichen Taufe 1792 ist sehr wahrscheinlich.|Identity of the couple with the parents in the candidate baptism of 1792 is highly probable.
+Křest W1 dokládá rodiče Mathiase 1761; identitu s otcem Johanny podporují dům, křest Apollonie a kandidátní křest Johanny W11.|Taufe W1 belegt die Eltern des Mathias 1761; Haus, Taufe Apollonias und mögliche Taufe Johannas W11 stützen die Identität mit Johannas Vater.|Baptism W1 documents the parents of Mathias in 1761; house, Apollonia’s baptism and candidate baptism W11 support identity with Johanna’s father.
+Úmrtí a pohřeb učitele Johanna Haschkeho|Tod und Bestattung des Lehrers Johann Haschke|Death and burial of schoolteacher Johann Haschke
+Kandidátní křest Johanny Walschové 1792|Mögliche Taufe der Johanna Walsch 1792|Candidate baptism of Johanna Walsch 1792
+Kandidátní úmrtí Mathiase Walsche 1836|Möglicher Tod des Mathias Walsch 1836|Candidate death of Mathias Walsch 1836
+Rozpor v přepisech Christiny Schlögel 1716|Widerspruch in Abschriften zu Christina Schlögel 1716|Conflict in Christina Schlögel transcriptions 1716
+Nepřipojená rodina Walsch ze Skleného č. 31|Nicht verknüpfte Familie Walsch aus Sklené Nr. 31|Unconnected Walsch family from Sklené no. 31
 Věk v přepisu 50 let, podle křtu 49 let a 10 měsíců.|Alter laut Abschrift 50 Jahre, laut Taufe 49 Jahre und 10 Monate.|Age in transcription 50 years, according to baptism 49 years and 10 months.
 Nevěsta Barbara, 24 let; ženich Mathes, 26 let.|Braut Barbara, 24 Jahre; Bräutigam Mathes, 26 Jahre.|Bride Barbara, 24; groom Mathes, 26.
 Otec jmenován v přepisu sňatku; konkrétní identita staršího Andrease zůstává otevřená.|Vater in Heiratsabschrift genannt; genaue Identität des älteren Andreas bleibt offen.|Father named in marriage transcription; exact identity of the elder Andreas remains unresolved.
@@ -878,5 +888,28 @@ Object.assign(translations,{
   "Tabelle1, řádek / č. zápisu 661 / 660.": [
     "Tabelle1, Zeile / Eintragsnummer 661 / 660.",
     "Tabelle1, row / entry no. 661 / 660."
+  ]
+});
+
+Object.assign(translations,{
+  "Odhad narození podle věku": [
+    "Geschätzte Geburt anhand des Alters",
+    "Estimated birth based on age"
+  ],
+  "Věk nevěsty při sňatku 24 let; odhad, nikoliv křest.": [
+    "Braut bei der Heirat 24 Jahre alt; Schätzung, keine Taufe.",
+    "Bride aged 24 at marriage; estimate, not a baptism."
+  ],
+  "Věk 42 let při úmrtí 1819; odhad, nikoliv křest.": [
+    "Alter 42 Jahre beim Tod 1819; Schätzung, keine Taufe.",
+    "Aged 42 at death in 1819; estimate, not a baptism."
+  ],
+  "Možné úmrtí Mathiase Walsche": [
+    "Möglicher Tod des Mathias Walsch",
+    "Possible death of Mathias Walsch"
+  ],
+  "Bez přesného snímku a přímého odkazu; střední jistota.": [
+    "Ohne genaues Bild und direkten Link; mittlere Sicherheit.",
+    "No exact image or direct link; moderate confidence."
   ]
 });

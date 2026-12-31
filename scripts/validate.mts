@@ -67,12 +67,22 @@ console.log('OK: '+full.nodes.length+' graph nodes, all persons visible, both li
 for (const p of people) {
   if (/^(doložen|datum neznámé|\d+\. století)/i.test(p.years)) assert.equal(lifeDates(p),'','Archival mention shown on card: '+p.id);
 }
-for (const id of ['johann-ucitel','johanna-walsch','terezie-meisl','vaclav-peterka']) {
+for (const id of ['terezie-meisl','vaclav-peterka']) {
   const p=people.find(p=>p.id===id)!;
   assert.equal(lifeDates(p),'');
   assert(p.years.includes('doložen'),'Detailed archival mention must remain: '+id);
 }
 assert.equal(lifeDates(people.find(p=>p.id==='jan-1818')!),'křest 1818');
+const teacher=people.find(p=>p.id==='johann-ucitel')!;
+assert.equal(lifeDates(teacher),'zemřel 1819');
+assert(teacher.events?.some(e=>e.label==='Úmrtí'&&e.date==='23. 10. 1819'&&e.sources.includes('H9')));
+assert(teacher.events?.some(e=>e.label==='Pohřeb'&&e.date==='25. 10. 1819'));
+assert(teacher.events?.some(e=>e.kind==='birth'&&e.date==='asi 1777'&&e.status==='probable'),'Birth estimate must remain an estimate');
+assert.equal(sources.find(s=>s.id==='H9')?.url,'https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-993?i=41');
+assert(people.find(p=>p.id==='johanna-walsch')?.events?.some(e=>e.date==='21. 5. 1792'&&e.sources.includes('W11')));
+assert(relationships.some(r=>r.parent==='barbara-walsch-1789'&&r.child==='johanna-walsch'&&r.status==='probable'));
+assert(people.find(p=>p.id==='mathias-walsch')?.events?.some(e=>e.date==='8. 4. 1836'&&e.status==='uncertain'),'Unconfirmed death must remain a candidate');
+assert(people.find(p=>p.id==='christina-schlogel')?.sources.includes('W13'));
 assert.equal(lifeDates(people.find(p=>p.id==='anna-gazdova')!),'1894–?');
 assert.equal(lifeDates(people.find(p=>p.id==='adolf-1905')!),'1905 / 1909–1937');
 assert.equal(lifeDates(people.find(p=>p.id==='jan-szalay')!),'asi 1799–1800');
@@ -197,7 +207,7 @@ for(const u of unions.filter(u=>isUncertain(u.status)))
   assert(notesForPartnerLink(u).some(note=>note.kind==='verify'),'Unexplained uncertain union: '+u.a+' & '+u.b);
 // A task's context and relation metadata must not turn it into somebody else's personal task.
 assert.deepEqual(notesForPerson('johann-ucitel').map(n=>n.id),['teacher-origin']);
-assert.deepEqual(notesForPerson('johanna-walsch').map(n=>n.id),[]);
+assert.deepEqual(notesForPerson('johanna-walsch').map(n=>n.id),['walsch-mathias-identity']);
 assert.deepEqual(notesForPerson('mathias-walsch').map(n=>n.id),['walsch-mathias-identity']);
 assert.equal(people.find(p=>p.id==='josef-walsch-1725')?.years,'1725–1775');
 assert.equal(unions.find(u=>u.a==='josef-walsch-1725'&&u.b==='johanna-fuchs')?.date,'11. 1. 1750');
@@ -217,7 +227,7 @@ console.log('OK: '+researchNotes.length+' specific source-linked research tasks;
 
 // Names show only life dates from the existing record, never the date of an archival mention.
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1872')), 'Adolf Haške (1872–1941)');
-assert.equal(nameWithLifeDates(people.find(p=>p.id==='johann-ucitel')), 'Johann Haschke');
+assert.equal(nameWithLifeDates(people.find(p=>p.id==='johann-ucitel')), 'Johann Haschke (zemřel 1819)');
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='josef-1847')), 'Josef Ducháček (1847–?)');
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1905')), 'Adolf Haške (1905 / 1909–1937)');
 assert.equal(nameWithLifeDates(undefined), '');
@@ -235,6 +245,9 @@ assert.equal(l('1776–před 1840').kind,'upper-bound');
 assert.equal(l('nar. 1894').end,undefined);
 assert.equal(l('doložena 1818').kind,'mention');
 assert.equal(l('křest 1818').kind,'baptism');
+assert.equal(l('zemřel 1819').kind,'death');
+assert.equal(l('křest 1792?').approximate,true);
+assert.equal(lifeDates(people.find(p=>p.id==='johanna-walsch')!),'křest 1792?');
 assert.equal(l('19. století').start,undefined);
 assert.equal(parseLifeSpan({years:'1990–2020',placeholder:true}).kind,'unknown');
 assert.equal(timelinePercentage(1900,1700,400),50);

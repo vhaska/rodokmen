@@ -58,8 +58,9 @@
 2 SOUR @SW8@
 3 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
 1 NOTE Výzkum: Ověřit životní data rodiny Schlögel; W7 jmenuje Valentina jako otce Christiny. W8 uvádí kandidáty: Valentin zemřel 1720 ve věku 69 let, Christina Walsch zemřela 1749 ve věku 63 let. W10 uvádí Valentina a Salomenu jako 
-2 CONC rodiče Martina 1690, W8 úmrtí Salomeny 1707. Totožnost s Christininými rodiči není jistá, proto jsou životní data i Salomena ponechány mimo graf.; Další krok: Ověřit úmrtí a křest Christiny a sňatek Valentina v originálec
-2 CONC h; hledat před rokem 1688, pokud věk z úmrtí 1749 souhlasí.; prameny W7, W8, W10
+2 CONC rodiče Martina 1690, W8 úmrtí Salomeny 1707. W13 je skutečný rozpor v přepisech z roku 1716: úmrtí 24. 3. (22 let, dcera Valentina, ř. 175/č. 174) a kmotrovství 20. 8. (také dcera Valentina, ř. 254/č. 253). Oba XLS znovu přeč
+2 CONC teny 31. 12. 2026. Totožnost s Christininými rodiči není jistá, proto jsou životní data i Salomena ponechány mimo graf.; Další krok: Ověřit oba originální zápisy W13 a možný záznam 1749, rozlišit jmenovkyně a ověřit kř
+2 CONC est Christiny i sňatek Valentina. Hledat před rokem 1688, pokud věk z úmrtí 1749 souhlasí.; prameny W7, W8, W10, W13
 1 FAMS @F96724412@
 0 @I94C76CF2@ INDI
 1 NAME Mathes /Walsch/
@@ -80,7 +81,8 @@
 0 @IDD8E5BE4@ INDI
 1 NAME Christina /Schlögel/
 1 SEX F
-1 NOTE Christina Schlögel; doložena 1718; Doloženo v prameni; Dcera Valentina, nevěsta 1718; matka Josefa Walsche. Přepis zachycuje možnou jmenovkyni zemřelou 24. 3. 1749 ve věku 63 let, totožnost dosud nepotvrzena.
+1 NOTE Christina Schlögel; doložena 1718; Doloženo v prameni; Dcera Valentina, nevěsta 1718; matka Josefa Walsche. Přepis úmrtí 24. 3. 1749 (63 let) je možná jmenovkyně. Přepisy pro 1716 si odporují: úmrtí Christiny, dcery Valentina, 
+2 CONC 24. 3. a stejným popisem označená kmotra 20. 8. Totožnost ani životní data zatím nepotvrzena.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
 1 SOUR @SW7@
 2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
@@ -90,6 +92,8 @@
 2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
 1 SOUR @SW8@
 2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
+1 SOUR @SW13@
+2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, ř. 175, č. 174; M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, ř. 254, č. 253
 1 EVEN
 2 TYPE Možné úmrtí jmenovkyně
 2 DATE 24 MAR 1749
@@ -98,8 +102,9 @@
 2 SOUR @SW8@
 3 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
 1 NOTE Výzkum: Ověřit životní data rodiny Schlögel; W7 jmenuje Valentina jako otce Christiny. W8 uvádí kandidáty: Valentin zemřel 1720 ve věku 69 let, Christina Walsch zemřela 1749 ve věku 63 let. W10 uvádí Valentina a Salomenu jako 
-2 CONC rodiče Martina 1690, W8 úmrtí Salomeny 1707. Totožnost s Christininými rodiči není jistá, proto jsou životní data i Salomena ponechány mimo graf.; Další krok: Ověřit úmrtí a křest Christiny a sňatek Valentina v originálec
-2 CONC h; hledat před rokem 1688, pokud věk z úmrtí 1749 souhlasí.; prameny W7, W8, W10
+2 CONC rodiče Martina 1690, W8 úmrtí Salomeny 1707. W13 je skutečný rozpor v přepisech z roku 1716: úmrtí 24. 3. (22 let, dcera Valentina, ř. 175/č. 174) a kmotrovství 20. 8. (také dcera Valentina, ř. 254/č. 253). Oba XLS znovu přeč
+2 CONC teny 31. 12. 2026. Totožnost s Christininými rodiči není jistá, proto jsou životní data i Salomena ponechány mimo graf.; Další krok: Ověřit oba originální zápisy W13 a možný záznam 1749, rozlišit jmenovkyně a ověřit kř
+2 CONC est Christiny i sňatek Valentina. Hledat před rokem 1688, pokud věk z úmrtí 1749 souhlasí.; prameny W7, W8, W10, W13
 1 FAMS @FCE56BAD7@
 1 FAMC @F96724412@
 2 NOTE Valentin Schlögel: Doloženo v prameni (Otec jmenován v přepisu sňatku.)
@@ -182,9 +187,9 @@
 1 NAME Matěj /Walsch/
 2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX M
-1 NOTE Mathias Walsch; křest 1761; Doloženo v prameni; Otec Johanny podle H5; silně pravděpodobně Mathias pokřtěný 18. 2. 1761, syn Josefa a Johanny. Sňatek Mathese 1789 v domě č. 6 uvádí věk o dva roky odlišný; křest Apollonie 180
-2 CONC 3 uvádí dědečka Josefa. Přesná návaznost na Johannu 1818 a datum úmrtí ještě k ověření.
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 NOTE Mathias Walsch; křest 1761; Doloženo v prameni; Otec Johanny podle H5; silně pravděpodobně Mathias pokřtěný 18. 2. 1761, syn Josefa a Johanny. Sňatek 1789 a kandidátní křest Johanny 1792 spojuje dům č. 6 a jména Mathes a Barba
+2 CONC ra. Křest Apollonie 1803 uvádí dědečka Josefa. Možné úmrtí 8. 4. 1836 v č. 6 zůstává bez přesného snímku a potvrzení.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené č. 6
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
 1 SOUR @SW1@
@@ -197,6 +202,10 @@
 2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
 1 SOUR @SW6@
 2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515
+1 SOUR @SW11@
+2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+1 SOUR @SW12@
+2 PAGE Sklené č. 6; úmrtní matrika M29-2392 k prověření
 1 CHR
 2 DATE 18 FEB 1761
 2 PLAC Sklené
@@ -204,21 +213,41 @@
 2 SOUR @SW1@
 3 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
 1 EVEN
-2 TYPE Sňatek (silně pravděpodobná totožnost)
-2 DATE 19 JUL 1789
+2 TYPE Možné úmrtí Mathiase Walsche
+2 DATE 8 APR 1836
 2 PLAC Sklené č. 6
-2 NOTE Pravděpodobné; Nevěsta Barbara, 24 let; ženich Mathes, 26 let. Barbara zatím není přiřazena jako matka Johanny.
-2 SOUR @SW2@
-3 PAGE Sklené, snímek 5, zápis 19. 7. 1789
-1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, věk 26 namísto 28; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako sedlák č. 
-2 CONC 6. Sňatek rodičů W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny, nikoli jeho věk či rodiče. Návaznost je silně pravděpodobná, ne absolutní; svatba a vlastní křest mladší Johanny ani přesný odkaz
-2 CONC  na úmrtí Mathiase dosud nejsou doloženy.; Další krok: Najít vlastní křest Johanny Walsch a sňatek s učitelem Haschkem, porovnat rodiče, čp. a věk. Doložit úmrtí Mathiase v originálu. Porovnat všechny stejnojmenné rodiny.;
-2 CONC  prameny H5, W1, W2, W3, W4, W6, W10
+2 NOTE K ověření; Bez přesného snímku a přímého odkazu; střední jistota.
+2 SOUR @SW12@
+3 PAGE Sklené č. 6; úmrtní matrika M29-2392 k prověření
+1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
+2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
+2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?), nízká jistota, a Mathiasovo možné úmrtí 8. 4. 1836 (W12) jsou jen vodítka. ; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W
+2 CONC 2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Doložit Mathiasovo úmrtí W12 v M29-2392; porovnat všechny stejnojmenné rodiny.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
 1 FAMC @FC96B18FC@
 2 STAT challenged
-2 NOTE Josef Walsch: Pravděpodobné (Křest W1 přímo dokládá rodiče Mathiase 1761; identita s otcem Johanny 1818 je podložená shodou jména, domu a dalšího křtu, nikoli jejím vlastním křtem.); Johanna Fuchs: Pravděpodobné (Křest W1
-3 CONC  jmenuje matku Johannu, sňatek W4 uvádí její rodné příjmení. Jde o silně pravděpodobnou identitu s rodiči Mathiase známého z H5.)
-1 FAMS @F3688F49F@
+2 NOTE Josef Walsch: Pravděpodobné (Křest W1 dokládá rodiče Mathiase 1761; identitu s otcem Johanny podporují dům, křest Apollonie a kandidátní křest Johanny W11.); Johanna Fuchs: Pravděpodobné (Křest W1 jmenuje matku Johannu, sňate
+3 CONC k W4 uvádí její rodné příjmení. Jde o silně pravděpodobnou identitu s rodiči Mathiase známého z H5.)
+1 FAMS @F62F4E1B1@
+0 @IFE1D1649@ INDI
+1 NAME Barbara
+1 SEX F
+1 NOTE Barbara; asi 1765; Pravděpodobné; Manželka Mathese Walsche podle sňatku 19. 7. 1789, nevěsta měla 24 let. Pravděpodobná matka Johanny pokřtěné 21. 5. 1792 ve Skleném č. 6. Rodné příjmení Schrey (?) je nejisté čtení, nikol
+2 CONC i potvrzený údaj; datum narození a úmrtí neznámé.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené č. 6
+1 SOUR @SW2@
+2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+1 SOUR @SW11@
+2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+1 BIRT
+2 DATE ABT 1765
+2 NOTE Pravděpodobné; Věk nevěsty při sňatku 24 let; odhad, nikoliv křest.
+2 SOUR @SW2@
+3 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
+2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
+2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?), nízká jistota, a Mathiasovo možné úmrtí 8. 4. 1836 (W12) jsou jen vodítka. ; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W
+2 CONC 2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Doložit Mathiasovo úmrtí W12 v M29-2392; porovnat všechny stejnojmenné rodiny.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
+1 FAMS @F62F4E1B1@
 0 @IC47CE704@ INDI
 1 NAME Johann /Haschke/
 1 NAME Jan /Haške/
@@ -226,44 +255,82 @@
 1 NAME Johann /Haške/
 2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX M
-1 NOTE Johann Haschke; doložen 1818; Doloženo v prameni; Učitel. V retrospektivním zápisu 1872 uvedeno Sklené č. 16. Jeho původ nebyl zatím zjištěn.
+1 NOTE Johann Haschke; zemřel 1819; Doloženo v prameni; Učitel ve Skleném, doložen 1818. Zemřel 23. 10. 1819, pohřben 25. 10. 1819 ve věku 42 let; zápis uvádí Lungensucht. Narození kolem 1777 je pouze odhad podle věku. Čp. 16 je uvede
+2 CONC no retrospektivně roku 1872. Jeho rodiče, přesný křest a vlastní sňatek dosud neznáme.
 1 OCCU učitel
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
 1 SOUR @SH3@
 2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 SOUR @SH9@
+2 PAGE Sklené, M29-2392, snímek 42/89
 1 SOUR @SM6@
 2 PAGE MZA D9, 1835, sign. 0579, MOR057918350
+1 BIRT
+2 DATE ABT 1777
+2 NOTE Pravděpodobné; Věk 42 let při úmrtí 1819; odhad, nikoliv křest.
+2 SOUR @SH9@
+3 PAGE Sklené, M29-2392, snímek 42/89
 1 RESI
 2 DATE 1818
 2 PLAC Sklené
 2 NOTE Doloženo v prameni; Čp. 16 uvedeno retrospektivně v H3.
 2 SOUR @SH5@
 3 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
-1 NOTE Výzkum: Původ učitele Johanna Haschke; H5 dokládá školního učitele roku 1818. Č. 16 je uvedeno retrospektivně v H3 (1872); původ, narození a rodiče neznáme. Výsledky staršího katalogového výzkumu z 29. 12. 2026 jsou zachov
-2 CONC ány v historickém protokolu v repozitáři. Nová neprokázaná stopa: MyHeritage Johann Haschke *24. 12. 1688 Radišov, žena Anna Hertl. V originálu H7 je Anna, křest 20. 7. 1723, Staré Město, rodiče Joannes Haschke a Anna; H8 Maria
-2 CONC , křest 17. 8. 1725, rodiče Joannes Haschke a Maria. Jde o možného jmenovce či druhý sňatek, nikoli doložené předky. Další významná stopa (30. 12. 2026): výzkum Burkharda Götzla rodiny Haschke z Boršova (Porstendorf) od roku
-2 CONC  1677, výchozí osoba č. 3547, 3 212 evidovaných potomků k 1. 9. 2026 bez partnerů. V příspěvku z roku 2008 uvádí svého předka Johanna Haschkeho narozeného 1767. Totožnost s učitelem není prokázána; rok 1767 se liší od pr
-2 CONC acovního odhadu kolem 1777. Jde o sekundární genealogické vodítko, bez kontroly originálu.; Další krok: V současné etapě prohledat snímky FamilySearch nebo již stažené oddací a úmrtní matriky Skleného, zejména sňatek Joh
-2 CONC anna a Johanny před 1818 a úmrtí učitele. Před 1784 hledat ve farnosti Hradec nad Svitavou. Pokud příslušný digitalizát není v povolených zdrojích, úkol odložit. Šnekov není prokázaný. Vedlejší výzkumné vodítko: Star
-2 CONC é Město, M13-1739E oddací index 1633–1787 (Johann + Anna Hertl, případně Maria); ověřit *1688 v M13-1724/1725. Protokol research/haschke-radisov.md. Přednostně požádat Götzla o přehled rodiny č. 3547 a prověřit Boršov/Út
-2 CONC ěchov v indexu M-2 1538 (N 1746–1876, O/Z 1784–1876), M-2 1523 (1746–1788) a oddací M-2 1530 (1785–1818). Podrobnosti viz protokol Haschke–Boršov; přímé napojení není potvrzeno.; prameny H3, H5, M6, H6, H7, H8
+1 DEAT
+2 DATE 23 OCT 1819
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Věk 42 let; příčina Lungensucht.
+2 SOUR @SH9@
+3 PAGE Sklené, M29-2392, snímek 42/89
+1 BURI
+2 DATE 25 OCT 1819
+2 PLAC Sklené
+2 NOTE Doloženo v prameni
+2 SOUR @SH9@
+3 PAGE Sklené, M29-2392, snímek 42/89
+1 NOTE Výzkum: Původ učitele Johanna Haschke; H5 dokládá školního učitele roku 1818 a H9 jeho úmrtí 23. 10. 1819, pohřeb 25. 10., věk 42 let a Lungensucht. Narození kolem 1777 je odhad (při přesném věku dokončených let zhruba ř
+2 CONC íjen 1776 až říjen 1777). Č. 16 je uvedeno retrospektivně v H3 (1872); původ, přesný křest a rodiče neznáme. Výsledky staršího katalogového výzkumu z 29. 12. 2026 jsou zachovány v historickém protokolu v repozitáři. Nov
+2 CONC á neprokázaná stopa: MyHeritage Johann Haschke *24. 12. 1688 Radišov, žena Anna Hertl. V originálu H7 je Anna, křest 20. 7. 1723, Staré Město, rodiče Joannes Haschke a Anna; H8 Maria, křest 17. 8. 1725, rodiče Joannes Haschke a M
+2 CONC aria. Jde o možného jmenovce či druhý sňatek, nikoli doložené předky. Další významná stopa (30. 12. 2026): výzkum Burkharda Götzla rodiny Haschke z Boršova (Porstendorf) od roku 1677, výchozí osoba č. 3547, 3 212 evidovaný
+2 CONC ch potomků k 1. 9. 2026 bez partnerů. V příspěvku z roku 2008 uvádí svého předka Johanna Haschkeho narozeného 1767. Totožnost s učitelem není prokázána; rok 1767 se liší od pracovního odhadu kolem 1777. Jde o sekundární g
+2 CONC enealogické vodítko, bez kontroly originálu.; Další krok: V současné etapě prohledat snímky FamilySearch nebo již stažené oddací a úmrtní matriky Skleného, zejména sňatek Johanna a Johanny před 1818, případné další d
+2 CONC ěti a křest učitele kolem 1777. Úmrtí je zachyceno v H9, znovu zkontrolovat případné domovní číslo. Před 1784 hledat ve farnosti Hradec nad Svitavou. Pokud příslušný digitalizát není v povolených zdrojích, úkol odložit.
+2 CONC  Šnekov není prokázaný. Vedlejší výzkumné vodítko: Staré Město, M13-1739E oddací index 1633–1787 (Johann + Anna Hertl, případně Maria); ověřit *1688 v M13-1724/1725. Protokol research/haschke-radisov.md. Přednostně pož
+2 CONC ádat Götzla o přehled rodiny č. 3547 a prověřit Boršov/Útěchov v indexu M-2 1538 (N 1746–1876, O/Z 1784–1876), M-2 1523 (1746–1788) a oddací M-2 1530 (1785–1818). Podrobnosti viz protokol Haschke–Boršov; přímé napojen
+2 CONC í není potvrzeno.; prameny H3, H5, H9, M6, H6, H7, H8
 1 FAMS @FD603A63C@
 0 @I0EDECB01@ INDI
 1 NAME Johanna /Walsch/
 1 NAME Johana /Válšová/
 2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX F
-1 NOTE Johanna Walsch; doložena 1818; Doloženo v prameni; Také Johana Válšová. Dcera Mathiase Walsche, matka Jana Antonína.
+1 NOTE Johanna Walsch; křest 1792?; Doloženo v prameni; Také Johana Válšová. Dcera Mathiase Walsche a matka Jana Antonína podle H5. Kandidátní křest 21. 5. 1792 ve Skleném č. 6 uvádí otce Mathese a matku Barbaru; silná shoda se sňat
+2 CONC kem 1789, avšak přímý odkaz na křest a vlastní sňatek s učitelem chybí.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
 1 SOUR @SH3@
 2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 SOUR @SW2@
+2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+1 SOUR @SW11@
+2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+1 CHR
+2 DATE 21 MAY 1792
+2 PLAC Sklené č. 6
+2 NOTE Pravděpodobné
+2 SOUR @SW11@
+3 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
+2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
+2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?), nízká jistota, a Mathiasovo možné úmrtí 8. 4. 1836 (W12) jsou jen vodítka. ; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W
+2 CONC 2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Doložit Mathiasovo úmrtí W12 v M29-2392; porovnat všechny stejnojmenné rodiny.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
+1 FAMC @F62F4E1B1@
+2 STAT challenged
+2 NOTE Mathias Walsch: Doloženo v prameni; Barbara: Pravděpodobné (Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.)
 1 FAMS @FD603A63C@
-1 FAMC @F3688F49F@
-2 NOTE Mathias Walsch: Doloženo v prameni
 0 @I45BE94C1@ INDI
 1 NAME Johann Anton /Haschke/
 1 NAME Jan /Haške/
@@ -1793,8 +1860,8 @@
 1 NOTE Doloženo v prameni; Přepis matriky Skleného, nikoli originální snímek.
 1 SOUR @SW4@
 2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
-1 NOTE Mathias Walsch: Josef Walsch: Pravděpodobné (Křest W1 přímo dokládá rodiče Mathiase 1761; identita s otcem Johanny 1818 je podložená shodou jména, domu a dalšího křtu, nikoli jejím vlastním křtem.); Johanna Fuchs: Pravděpod
-2 CONC obné (Křest W1 jmenuje matku Johannu, sňatek W4 uvádí její rodné příjmení. Jde o silně pravděpodobnou identitu s rodiči Mathiase známého z H5.)
+1 NOTE Mathias Walsch: Josef Walsch: Pravděpodobné (Křest W1 dokládá rodiče Mathiase 1761; identitu s otcem Johanny podporují dům, křest Apollonie a kandidátní křest Johanny W11.); Johanna Fuchs: Pravděpodobné (Křest W1 jmenuje matku
+2 CONC  Johannu, sňatek W4 uvádí její rodné příjmení. Jde o silně pravděpodobnou identitu s rodiči Mathiase známého z H5.)
 1 SOUR @SW1@
 2 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
 1 SOUR @SW2@
@@ -1805,6 +1872,8 @@
 2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
 1 SOUR @SW6@
 2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515
+1 SOUR @SW11@
+2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
 1 SOUR @SW10@
 2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
 1 NOTE Anna Walsch: Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
@@ -1816,6 +1885,30 @@
 1 NOTE Martin Walsch: Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
 1 SOUR @SW10@
 2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+0 @F62F4E1B1@ FAM
+1 HUSB @I3688F49F@
+1 WIFE @IFE1D1649@
+1 CHIL @I0EDECB01@
+1 MARR
+2 DATE 19 JUL 1789
+2 PLAC Sklené č. 6
+2 NOTE Pravděpodobné; Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.
+2 SOUR @SW2@
+3 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+2 SOUR @SW11@
+3 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+1 NOTE Pravděpodobné; Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.
+1 SOUR @SW2@
+2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+1 SOUR @SW11@
+2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+1 NOTE Johanna Walsch: Mathias Walsch: Doloženo v prameni; Barbara: Pravděpodobné (Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.)
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 SOUR @SW11@
+2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+1 SOUR @SW2@
+2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
 0 @FD603A63C@ FAM
 1 HUSB @IC47CE704@
 1 WIFE @I0EDECB01@
@@ -2191,12 +2284,6 @@
 1 NOTE Johanna Fuchs: Barthl Fuchs: Doloženo v prameni
 1 SOUR @SW4@
 2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
-0 @F3688F49F@ FAM
-1 HUSB @I3688F49F@
-1 CHIL @I0EDECB01@
-1 NOTE Johanna Walsch: Mathias Walsch: Doloženo v prameni
-1 SOUR @SH5@
-2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
 0 @F3DBCEC2C@ FAM
 1 HUSB @I3DBCEC2C@
 1 CHIL @I12D8DEBE@
@@ -2279,6 +2366,11 @@
 1 AUTH FamilySearch
 1 TEXT 25. 12. 1818. Otec Johann Haschke, učitel; matka Johanna, dcera Mathiase Walsche.
 1 NOTE H5; Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo; https://www.familysearch.org/ark:/61903/3:1:33SQ-G5DP-98SV?i=55
+0 @SH9@ SOUR
+1 TITL Úmrtí a pohřeb učitele Johanna Haschkeho
+1 AUTH FamilySearch
+1 TEXT 23. 10. 1819 úmrtí, 25. 10. 1819 pohřeb; 42 let, „Haschke Johann, Schullehrer von hier“, Lungensucht (dobové označení plicní choroby). Přepis z kontroly originálu 30. 12. 2026; rok narození kolem 1777 je pouze odhad z věku.
+1 NOTE H9; Sklené, M29-2392, snímek 42/89; https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-993?i=41
 0 @SH6@ SOUR
 1 TITL Rejstřík křtů Haschke – Staré Město
 1 AUTH FamilySearch
@@ -2349,6 +2441,24 @@
 1 TEXT 19. 10. 1690 Martin, syn Valentina Schlögla a Salomeny. 1717 Ludmilla uvedena jako vdova Andrease. Mathes a Christina mají děti Veroniku 15. 1. 1721, Martina a Andrease 7. 11. 1722, Josefa W5. Josef a Johanna mají Annu 18. 3. 1750, Katha
 2 CONC rinu 19. 2. 1752 a Martina 10. 10. 1754; 16. 9. 1775 Johanna uvedena jako manželka zesnulého Josefa Walsche, sedláka. Přepis má mezery 1754–1772, samotný křest Mathiase 1761 je doložen W1.
 1 NOTE W10; Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706; https://www.matriken.de/wiki/index.php?title=Datei:M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls
+0 @SW11@ SOUR
+1 TITL Kandidátní křest Johanny Walschové 1792
+1 AUTH FamilySearch – dřívější badatelský přepis
+1 TEXT 21. 5. 1792 křest Johanny Walsch, Sklené č. 6, katolické vyznání, otec Mathes Walsch a matka Barbara. Údaj byl přečten při výzkumu 30. 12. 2026; přesný ARK a originální snímek při přenosu nedostupné. Totožnost s matkou z 
+2 CONC H5 je silně pravděpodobná, ne definitivní.
+1 NOTE W11; Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+0 @SW12@ SOUR
+1 TITL Kandidátní úmrtí Mathiase Walsche 1836
+1 AUTH Badatelská poznámka z 30. 12. 2026
+1 TEXT Možné úmrtí 8. 4. 1836, věk nečitelný. Původní snímek, číslo zápisu a přímý odkaz chybí; střední jistota. Nejde o potvrzené životní datum.
+1 NOTE W12; Sklené č. 6; úmrtní matrika M29-2392 k prověření
+0 @SW13@ SOUR
+1 TITL Rozpor v přepisech Christiny Schlögel 1716
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT Úmrtí 24. 3. 1716: Christina Schlögl, dcera Valentina, 22 let. Přepis křtu Bartholomäa Leichera 20. 8. 1716 uvádí kmotru Christinu Schlögl, Tochter des Valentin Schlögel. Oba údaje byly 31. 12. 2026 znovu přečteny z dodaných XL
+2 CONC S; rozpor vyžaduje kontrolu originálů a rozlišení jmenovkyň.
+1 NOTE W13; Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, ř. 175, č. 174; M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, ř. 254, č. 253; https://www.matriken.de/wiki/index.php?title=Datei:M23_2330_Z_Verstorbene_
+2 CONC Glaselsdorf_1688-1784.xls
 0 @SD1@ SOUR
 1 TITL Sňatek Josefa Ducháčka a Leopoldiny Janků
 1 AUTH FamilySearch

@@ -94,11 +94,11 @@ assert.equal(new Set(webSources.map(s=>s.id)).size,webSources.length,'Duplicate 
 const privateMeisel = webSources.filter(s=>s.privateEvidence?.archive==='meisel-matriky-2026-12-31.zip');
 assert.equal(privateMeisel.length,9,'Missing archived Meisel sources');
 assert.equal(new Set(privateMeisel.flatMap(s=>s.privateEvidence!.files)).size,10,'Missing archived Meisel images');
-for(const s of privateMeisel){assert(s.url&&s.linkKind==='record','Archived source requires exact record link: '+s.id);assert(s.privateEvidence!.files.every(f=>/^[0-9]{2}_[A-Za-z0-9_]+\.jpg$/.test(f)),'Invalid private filename');if(s.id.startsWith('ME'))assert(!s.excerpts?.length,'Private image must not be published: '+s.id);}
+for(const s of privateMeisel){assert(s.url&&s.linkKind==='record','Archived source requires exact record link: '+s.id);assert(s.privateEvidence!.files.every(f=>/^[0-9]{2}_[A-Za-z0-9_]+\.jpg$/.test(f)),'Invalid private filename');assert(!s.excerpts?.length,'Private image must not be published: '+s.id);}
 
 assert(privateMeisel.every(s=>webResearchNotes.find(n=>n.id==='meisl-origin')?.sources.includes(s.id)),'Archived source missing from Terezie research note');
 assert(webSources.filter(s=>s.id.startsWith('ME')).every(s=>!sources.some(existing=>existing.id===s.id)),'Research-only sources must not modify the canonical export before verification');
-console.log('OK: 9 Meisel sources reference 10 private archival images, with direct original links and no new public excerpts.');
+console.log('OK: 9 Meisel sources reference 10 private archival images, with direct original links and no public excerpts.');
 const excerptFiles=new Set<string>();
 for(const s of webSources){
   if(s.linkKind)assert(s.url,'Link kind without URL: '+s.id);

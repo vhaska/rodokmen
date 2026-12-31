@@ -138,3 +138,5 @@ Commit: 6964b68e
 - Vojtěch upustil od hesla na veřejném webu. Rozšířeny citace všech pramenů: devět dokladů Meisel–Weiß má archivní citace, signaturu nebo evidenční číslo, datum, číslo a polohu snímku, datum nahlédnutí a přímý odkaz. H3 má číslo knihy, archivní signatura dosud neověřena.
 - V katalogu i detailu osoby je kopírovatelná citace a filtry přesných a dosud chybějících odkazů. Starší neúplné prameny jsou označeny, odkazy nevymýšlíme. Kanonické genealogické údaje a exporty se nemění.
 - Ověřeny podmínky FamilySearch, Acta Publica a kontakty příslušných archivů. Stav žádostí o souhlas k publikaci dokumentuje samostatný [protokol](publication-permissions.md); žádný nový obrazový výřez zatím nepřidán na veřejný web.
+
+- Po kontrole nasazeného webu odpojeny také dva dříve zveřejněné výřezy H3/H4; jejich soukromé originály jsou zachovány, na webu zůstávají citace, přepisy a přesné adresy snímků. Historii Gitu nepřepisujeme. Starší výřezy ostatních větví vyžadují samostatný audit.

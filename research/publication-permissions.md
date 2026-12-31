@@ -1,6 +1,6 @@
 # Oprávnění k publikaci matričních výřezů
 
-Stav ze dne 31. 12. 2026: původní snímky jsou v soukromém badatelském archivu. Na webu jsou odkazy a přepisy. Zatím není doložen písemný souhlas ani odeslání žádosti.
+Stav ze dne 31. 12. 2026: původní snímky jsou v soukromém badatelském archivu. Na webu jsou odkazy a přepisy. Zatím není doložen písemný souhlas ani odeslání žádosti. Starší zveřejněné výřezy H3/H4 byly odstraněny z aktuální verze webu a repozitáře; soukromé originály jsou zachovány. Dřívější verze mohou být stále dostupné v historii Gitu. U starších ostatních veřejných výřezů zatím není evidován audit oprávnění.
 
 ## Zásady
 - [FamilySearch – podmínky použití obrazů z matrik](https://articles.familysearch.org/hc/en-us/articles/41672056350235-Do-I-have-a-legal-right-to-use-images-I-find-on-FamilySearch): pro zveřejnění obrazů je vyžadováno svolení držitele originálu.

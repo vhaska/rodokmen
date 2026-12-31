@@ -118,3 +118,9 @@ Commit: 6964b68e
 ## 31. 12. 2026 | Křest Terezie Meisel z Březiny a stopa Weis ze Slatiny
 - Porovnány originální sňatek H4 (12. 6. 1860), jmenný index M7-1621 (snímek 119/219) a originální křest M7-1613 (snímek 54/298, pravá strana, předposlední řádek). Terezie Meisel se narodila a byla pokřtěna 15. 11. 1838, čp. 54; otec Johann Meisel, sedlák, matka Terezie, dcera zemřelého Martina Weis (?) ze Slatiny. Věk, čp. i rodiče souhlasí s H4.
 - Předběžné čtení Weis a povolání Martina vyžadují další doklad. H3 křest Adolfa 1872 uvádí u matky Terezie otce Josefa místo Johanna; totožnost matky s nevěstou H4 dosud vyžaduje kontrolu. Graf neměníme a kandidátní sourozenci z rejstříku nejsou potvrzeni. Odkazy, přepis a další kroky v [protokolu Meisel–Březina–Slatina](meisel-brezina-slatina.md). Použit přihlášený lokální Chrome, ARON nepoužit.
+
+## 31. 12. 2026 | Oddavky Meisel–Weiß a předchozí generace
+- V přihlášeném lokálním Chromu znovu přečten H3 (křest Adolfa 1872): otec matky Josef Meisl, Březina čp. 54, manželka Terezie ze Slatiny. H4 obsahuje souhlas nevěstina otce Johanna Meisela. Shoda domu a původu matky činí totožnost s Terezií 1838 silně pravděpodobnou; rozpor křestních jmen zachován.
+- Doložen originál sňatku Johann Meißl (30 let, Březina 54) a Theresia Weiß (21 let, Slatina 39) dne 14. 11. 1820: MZA Brno, Roubanina, kniha 751, snímek 75/120. Otcové Gabriel Meißl, rolník, a Martin Weiß, familiant, již zemřelý. Příjmení Weiß potvrzeno.
+- Křenovský oddací rejstřík M7-1623, snímek 55/112, uvádí 18. 11. 1788 Gabriel Maysel (20) a Elisabeth Weis (21), Březina 54. Originál sňatku a křest Johanna ještě chybí; Elisabeth není potvrzena jako matka Johanna.
+- Podrobné přepisy a odkazy uloženy do [výzkumného protokolu](meisel-brezina-slatina.md), commit [ff01a9d](https://github.com/vhaska/rodokmen/commit/ff01a9d1ffb7121b0ffca2044d7dc9df27fc722a). Graf a archivní datový model zatím nezměněny; ARON nepoužit.

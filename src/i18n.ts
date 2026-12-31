@@ -221,6 +221,7 @@ učitel|Lehrer|Teacher
 pololáník|Halbhüfner|Half-hide farmer
 rolník|Landwirt|Farmer
 domkář|Häusler|Cottager
+Datum z úmrtní matriky; vlastní rodný zápis ještě neověřen.|Datum aus der Sterbematrikel; eigener Geburtseintrag noch nicht bestätigt.|Date from death register; original birth entry not yet verified.
 obuvník / čtvrtláník|Schuhmacher / Viertelhüfner|Shoemaker / quarter-hide farmer
 sklenář|Glaser|Glazier
 zdravotní sestra|Krankenschwester|Nurse

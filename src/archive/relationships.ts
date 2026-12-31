@@ -1,6 +1,10 @@
 import type { Relationship, Union, Confidence } from '../model.ts';
 const r=(parent:string,child:string,status:Confidence,sources:string[],note?:string):Relationship=>({parent,child,status,sources,note});
 export const directRelationships:Relationship[]=[
+  r('pavel-svoboda-rosicka','josef-svoboda-rosicka-vymenkar','documented',['H23','H25']),
+  r('terezie-svoboda-1824','josef-svoboda-rosicka-vymenkar','documented',['H23','H25']),
+  r('frantisek-machacek-rosicka','marie-machackova','documented',['H23']),
+  r('mariana-witek-rosicka','marie-machackova','documented',['H23']),
   r('josef-svoboda-rosicka-otec','frantiska-svobodova','documented',['H17','H20']),
   r('frantiska-bednarova','frantiska-svobodova','documented',['H17','H20']),
   r('josef-svoboda-rosicka-vymenkar','josef-svoboda-rosicka-otec','documented',['H17']),
@@ -64,7 +68,9 @@ export const relationships:Relationship[]=[...directRelationships,...collateralR
 const u=(a:string,b:string,status:Confidence,sources:string[],date?:string,note?:string,place?:string):Union=>({a,b,status,sources,date,note,place});
 export const unions:Union[]=[
  u('josef-svoboda-rosicka-otec','frantiska-bednarova','documented',['H17','H20']),
- u('josef-svoboda-rosicka-vymenkar','marie-machackova','documented',['H17']),
+ u('pavel-svoboda-rosicka','terezie-svoboda-1824','documented',['H23','H25']),
+ u('frantisek-machacek-rosicka','mariana-witek-rosicka','documented',['H23']),
+ u('josef-svoboda-rosicka-vymenkar','marie-machackova','documented',['H17','H23','H24'],'16. 2. 1848',undefined,'Rozsíčka, farnost Sulíkov'),
  u('josef-bednar-petrov','terezie-vavruska','documented',['H17']),
 
  u('mathes-walsch-1718','christina-schlogel','documented',['W7'],'23. 11. 1718','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),

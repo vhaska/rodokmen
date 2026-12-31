@@ -2,12 +2,12 @@
 
 Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně spusťte `npm run archive`. Anonymní spojovací uzly nejsou v přehledu. Počet zahrnuje odhady a pravděpodobné údaje, nikoli samostatné nejisté kandidáty; tabulka zachovává všechny varianty.
 
-- Historické osoby: **82** (z toho vedlejší 8).
-- Údaj o narození: 34; včetně známého místa narození 18.
-- Údaj o úmrtí: 17; včetně známého místa úmrtí 9.
-- Křest: 22 osob.
-- Datované sňatky v relacích: 18 (včetně 1 sporného; místo: 18). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
-- Prameny: 77. Rodičovské vazby: 92 včetně anonymní části.
+- Historické osoby: **86** (z toho vedlejší 8).
+- Údaj o narození: 36; včetně známého místa narození 20.
+- Údaj o úmrtí: 19; včetně známého místa úmrtí 11.
+- Křest: 23 osob.
+- Datované sňatky v relacích: 19 (včetně 1 sporného; místo: 19). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
+- Prameny: 82. Rodičovské vazby: 96 včetně anonymní části.
 
 | Osoba (ID) | Narození | Křest | Úmrtí | Sňatek / partnerství | Prameny osoby |
 |---|---|---|---|---|---|
@@ -27,8 +27,12 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 | Adolf Haške (adolf-1872) | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3, H12, H20 | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3, H12, H20 | 18. 5. 1941 · místo neznámé · Rodinný doklad / údaj · H2 | 28. 6. 1897 · Rozsíčka, farnost Sulíkov · Doloženo v prameni · H1, H2, H16, H19, H20 | H1, H2, H3, H12, H13, H14, H16, H19, H20 |
 | Josef Svoboda (josef-svoboda-rosicka-otec) | — | — | před 28. 6. 1897 · místo neznámé · Doloženo v prameni · H20 | — | H17, H20 |
 | Františka Bednářová (frantiska-bednarova) | — | — | — | — | H17, H18, H20 |
-| Josef Svoboda (josef-svoboda-rosicka-vymenkar) | — | — | — | — | H17, H18 |
-| Marie Macháčková (marie-machackova) | — | — | — | — | H17, H18 |
+| Josef Svoboda (josef-svoboda-rosicka-vymenkar) | 5. 1. 1824 · Rozsíčka č. 2 · Doloženo v prameni · H25 | 5. 1. 1824 · Rozsíčka č. 2 · Doloženo v prameni · H25 | 21. 1. 1905 · Rozsíčka č. 2 · Doloženo v prameni · H22 | 16. 2. 1848 · Rozsíčka, farnost Sulíkov · Doloženo v prameni · H17, H23, H24 | H17, H18, H21, H22, H23, H25 |
+| Marie Macháčková (marie-machackova) | 21. 3. 1824 · Hluboké u Kunštátu · Doloženo v prameni · H24 | — | 30. 12. 1908 · Rozsíčka č. 2 · Doloženo v prameni · H24 | 16. 2. 1848 · Rozsíčka, farnost Sulíkov · Doloženo v prameni · H17, H23, H24 | H17, H18, H23, H24 |
+| Pavel Svoboda (pavel-svoboda-rosicka) | — | — | — | — | H23, H25 |
+| Terezie (terezie-svoboda-1824) | — | — | — | — | H23, H25 |
+| František Macháček (frantisek-machacek-rosicka) | — | — | — | — | H23 |
+| Mariana (Witek?) (mariana-witek-rosicka) | — | — | — | — | H23 |
 | Josef Bednář (josef-bednar-petrov) | — | — | — | — | H17 |
 | Terezie (Vavrušková?) (terezie-vavruska) | — | — | — | — | H17 |
 | Františka Svobodová (frantiska-svobodova) | 5. 11. 1878 · Rozsíčka č. 2 · Doloženo v prameni · H2, H12, H16, H17, H20 | 7. 11. 1878 · Rozsíčka č. 2 · Doloženo v prameni · H17 | 26. 3. 1946 · místo neznámé · Rodinný doklad / údaj · H2 | 28. 6. 1897 · Rozsíčka, farnost Sulíkov · Doloženo v prameni · H1, H2, H16, H19, H20 | H1, H2, H12, H13, H16, H17, H19, H20 |

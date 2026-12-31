@@ -13,6 +13,11 @@ const moravian=(record:string):CitationData=>({custodian:mza,collection:moravia,
 // Verified source details recorded during the 31 December 2026 examination of the originals.
 // H3's book number is a recorded locator, not a confirmed archival signatura.
 const archiveCitations:Record<string,CitationData>={
+ H21:moravian("Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 818 (1850–1949), snímek 45/56, levá strana, rok 1905, odkaz tom. III, s. 2 (strana rejstříku neověřena), Rejstřík úmrtí Josefa Svobody 1905"),
+ H22:moravian("Římskokatolická farnost Sulíkov, matrika zemřelých č. 814 (1904–1949), Rozsíčka, s. 2, snímek 63/122, č. 2 vlevo, Úmrtí Josefa Svobody 1905"),
+ H23:moravian("Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Rozsíčka, s. 13, snímek 57/169, první zápis vpravo roku 1848, Sňatek Josefa Svobody a Mariany Macháčkové 1848"),
+ H24:moravian("Římskokatolická farnost Sulíkov, matrika zemřelých č. 814 (1904–1949), Rozsíčka, s. 5, snímek 64/122, č. 7 vpravo, Úmrtí Marie Svobodové 1908"),
+ H25:moravian("Římskokatolická farnost Sulíkov, matrika narozených č. 805 (1786–1849), Rozsíčka, s. 59, snímek 281/305, první vlastní zápis vpravo roku 1824, Narození Josefa Svobody 1824"),
  H19:moravian("Římskokatolická farnost Sulíkov, rejstřík oddaných č. 817 (1850–1949), 28. 6. 1897, snímek 32/42, pravá strana, odkaz s. 60 (strana rejstříku neověřena), Františka Svobodová a Adolf Haške"),
  H20:moravian("Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), oddíl Rozsíčka, 28. 6. 1897, s. 60, snímek 81/169, první zápis vlevo, Adolf Haške a Františka Svobodová"),
  D9:eastern('Římskokatolická farnost Bělá nad Svitavou, matrika křtů 1771–1784, kniha 13-60 (archivní signaturu ověřit), Vítějeves č. 66, 12. 7. 1774, Anna Ducháčková, str. 24, snímek 15/83, první zápis vlevo'),

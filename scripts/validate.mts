@@ -335,3 +335,20 @@ assert.equal(localYears('en','1842 – před 1896'),'1842 – before 1896');
 assert.equal(localPlace('en','Sklené č. 16'),'Sklené no. 16');
 assert.equal(localTimelineNote('en','≈ 54 let'),'≈ 54 years');
 console.log('OK: German and English biographies, occupations, events, relationship notes and original-data fallbacks.');
+
+const {sourceCitation,hasExactImage,needsExactImage}=await import('../src/citations.ts');
+for(const s of webSources){
+ const cited=sourceCitation(s);
+ assert(cited.display.trim() && cited.text.trim(),'Missing standardized citation: '+s.id);
+ if(s.url)assert(cited.text.includes(s.url),'Citation missing exact available URL: '+s.id);
+ if(s.linkKind==='film'||s.linkKind==='inventory')assert(!hasExactImage(s),'Film/inventory is not a direct original image');
+}
+for(const s of privateMeisel){
+ const cited=sourceCitation(s);
+ assert(cited.exact&&cited.hasVerifiedArchiveDetails&&cited.accessed==='2026-12-31','Meisel source needs archive-first citation: '+s.id);
+ assert(cited.text.includes('snímek')&&cited.text.includes('Sbírka matrik'),'Meisel citation missing book/image context: '+s.id);
+}
+assert(needsExactImage(webSources.find(s=>s.id==='S1')!));
+assert(!needsExactImage(webSources.find(s=>s.id==='ME1')!));
+assert(!hasExactImage(webSources.find(s=>s.id==='S10')!),'Unverified older lead must not be presented as verified');
+console.log('OK: standardized source citations, exact-record and missing-link categories validated.');

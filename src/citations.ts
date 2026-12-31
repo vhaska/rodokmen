@@ -1,0 +1,51 @@
+import type {Source} from './model.ts';
+
+/** Archive-first citations, independent of relationship certainty. Do not invent missing metadata. */
+type CitationData = {custodian:string; collection:string; record:string; digitization:string; accessed:string};
+const zamrsk='Státní oblastní archiv v Hradci Králové, Archivní oddělení Zámrsk';
+const east='Sbírka matrik Východočeského kraje';
+const mza='Moravský zemský archiv v Brně';
+const moravia='E 67, Sbírka matrik';
+const checked='2026-12-31';
+const eastern=(record:string):CitationData=>({custodian:zamrsk,collection:east,record,digitization:'FamilySearch',accessed:checked});
+const moravian=(record:string):CitationData=>({custodian:mza,collection:moravia,record,digitization:'Acta Publica',accessed:checked});
+
+// Verified source details recorded during the 31 December 2026 examination of the originals.
+// H3's book number is a recorded locator, not a confirmed archival signatura.
+const archiveCitations:Record<string,CitationData>={
+ H3:eastern('Římskokatolická farnost Bělá nad Svitavou, Vítějeves, matrika narozených, 10. 12. 1872, Adolf Haške, kniha č. 40910 (archivní signaturu ještě ověřit), snímek 39/131, třetí zápis'),
+ H4:eastern('Římskokatolická farnost Křenov, matrika oddaných, sign. M7-1616, 12. 6. 1860, Johann Haschke a Theresia Meisel, s. 256, snímek 107/138, třetí zápis vlevo'),
+ ME1:eastern('Římskokatolická farnost Křenov, Březina čp. 54, matrika narozených, sign. M7-1613, 15. 11. 1838, Theresia Meisel, snímek 54/298, pravá strana, předposlední zápis'),
+ ME2:moravian('Římskokatolická farnost Roubanina, oddíl Slatina, matrika oddaných, kniha č. 751, 14. 11. 1820, Johann Meißl a Theresia Weiß, snímek 75/120, poslední zápis vpravo'),
+ ME3:eastern('Římskokatolická farnost Křenov, Březina čp. 54, matrika narozených, sign. M7-1612, 22. 6. 1791, Johann Meisl, s. 130, snímek 66/343, třetí zápis vlevo'),
+ ME4:eastern('Římskokatolická farnost Křenov, Březina, matrika narozených, oddaných a zemřelých, sign. M7-1610, narození 27. 3. a křest 28. 3. 1767, Gabriel Meisel, fol. 124a, snímek 181/365, druhý řádek vlevo'),
+ ME5:eastern('Římskokatolická farnost Křenov, Březina čp. 54, rejstřík oddaných, sign. M7-1623, 18. 11. 1788, Gabriel Maysel a Elisabeth Weis, snímek 55/112, vlevo, odkaz na sv. III, s. 25 (jen rejstříkový zápis)'),
+ ME6:moravian('Římskokatolická farnost Roubanina, oddíl Slatina čp. 38, matrika zemřelých, kniha č. 755, 13. 7. 1812, Martin Weiß, snímek 59/91, třetí zápis vpravo v roce 1812'),
+ ME7:moravian('Římskokatolická farnost Roubanina, oddíl Slatina čp. 38, matrika narozených, kniha č. 748, 14. 1. 1796 (pracovní čtení data), Anna Weiß, snímek 85/157, první zápis vpravo v roce 1796')
+};
+
+/** True only for deliberately classified direct links to a particular archival image. */
+export function hasExactImage(source:Source):boolean{
+ if(source.linkKind!=='record'||!source.url)return false;
+ try{
+  const url=new URL(source.url);
+  if(url.protocol!=='https:')return false;
+  return (url.hostname==='www.familysearch.org'&&url.pathname.startsWith('/ark:/61903/3:1:'))||
+    (url.hostname==='www.mza.cz'&&/^\/actapublica\/matrika\/detail\/\d+$/.test(url.pathname)&&/^[\w-]+\.jp2$/.test(url.searchParams.get('image')||''));
+ }catch{return false;}
+}
+export const needsExactImage=(source:Source)=>(source.type==='register'||source.type==='index')&&source.archive!=='Veřejný rejstřík'&&!hasExactImage(source);
+
+export function sourceCitation(source:Source){
+ const meta=archiveCitations[source.id];
+ const exact=hasExactImage(source);
+ const archive=meta?.custodian??source.archive;
+ const display=meta
+   ? `${archive}, ${meta.collection}, ${meta.record}. Digitalizát: ${meta.digitization} [cit. ${meta.accessed}].`
+   : `${archive}. ${source.title}. ${source.reference}.`.replace(/\.\.+/g,'.');
+ const link=source.url
+    ? `${exact?'Přímý odkaz na snímek':needsExactImage(source)?'Dostupný odkaz (nikoli ověřený přímý snímek)':'Odkaz na zdroj'}: ${source.url}.`
+    : source.type==='family'?'Neveřejný rodinný pramen.':'Přímý odkaz zatím nedoložen.';
+ const note=needsExactImage(source)?' Přesný odkaz na originální záznam je třeba doplnit.':'';
+ return {display,text:`${display} ${link}${note}`,exact,archive,hasVerifiedArchiveDetails:!!meta,accessed:meta?.accessed};
+}

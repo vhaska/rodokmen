@@ -55,6 +55,14 @@ Zvětšit:|Vergrößern:|Enlarge:
 Výřez zatím nemáme.|Noch kein Ausschnitt vorhanden.|No excerpt available yet.
 Výřezy jsou uložené v soukromém archivu; originál otevřete odkazem výše.|Die Ausschnitte sind im privaten Archiv gespeichert; das Original finden Sie über den Link oben.|Excerpts are stored in the private archive; open the original using the link above.
 Se soukromým výřezem|Mit privatem Ausschnitt|With private excerpt
+Standardizovaná citace|Standardisierte Quellenangabe|Standardized citation
+Kopírovat citaci|Quellenangabe kopieren|Copy citation
+Citace zkopírována|Quellenangabe kopiert|Citation copied
+Přímý odkaz na konkrétní snímek|Direktlink zum konkreten Archivbild|Direct link to the specific image
+Přesný odkaz na originál je třeba doplnit|Der genaue Link zum Original muss noch ergänzt werden|Exact link to the original still needed
+Kopírování se nezdařilo; označte text ručně.|Kopieren fehlgeschlagen; Text bitte manuell markieren.|Copy failed; select the text manually.
+S přesným odkazem na snímek|Mit genauem Bildlink|With exact image link
+Chybí přesný odkaz na snímek|Genauer Bildlink fehlt|Missing exact image link
 Narození a křest Terezie Meiselové 1838|Geburt und Taufe von Theresia Meisel 1838|Birth and baptism of Terezie Meisel, 1838
 Sňatek Johanna Meißla a Terezie Weißové 1820|Heirat von Johann Meißl und Theresia Weiß 1820|Marriage of Johann Meißl and Theresia Weiß, 1820
 Narození a křest Johanna Meisla 1791|Geburt und Taufe von Johann Meisl 1791|Birth and baptism of Johann Meisl, 1791

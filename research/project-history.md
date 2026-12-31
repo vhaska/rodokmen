@@ -133,3 +133,8 @@ Commit: 6964b68e
 ## 31. 12. 2026 | Obrazové důkazy Meisel–Weiß přímo u pramenů
 - Zařazeno všech devět pramenů H3, H4 a ME1–ME7 do webového katalogu a výzkumné poznámky Terezie Meislové; přesný odkaz na originál, signatura, přepis a nejistoty jsou dostupné v detailu osoby.
 - Evidováno deset JPEG souborů ze soukromého archivu `meisel-matriky-2026-12-31.zip`; v sekci Prameny je filtr „Se soukromým výřezem“. Veřejné zveřejnění nových výřezů vyžaduje souhlas příslušných archivů podle podmínek FamilySearch a Acta Publica; nejsou proto nahrány jako veřejné soubory. Starší již připojené výřezy H3/H4 nebyly měněny. Podklady jsou v samostatném webovém badatelském katalogu; graf a kanonické exporty beze změny.
+
+## 31. 12. 2026 | Jednotný standard archivních citací a ověření práv
+- Vojtěch upustil od hesla na veřejném webu. Rozšířeny citace všech pramenů: devět dokladů Meisel–Weiß má archivní citace, signaturu nebo evidenční číslo, datum, číslo a polohu snímku, datum nahlédnutí a přímý odkaz. H3 má číslo knihy, archivní signatura dosud neověřena.
+- V katalogu i detailu osoby je kopírovatelná citace a filtry přesných a dosud chybějících odkazů. Starší neúplné prameny jsou označeny, odkazy nevymýšlíme. Kanonické genealogické údaje a exporty se nemění.
+- Ověřeny podmínky FamilySearch, Acta Publica a kontakty příslušných archivů. Stav žádostí o souhlas k publikaci dokumentuje samostatný [protokol](publication-permissions.md); žádný nový obrazový výřez zatím nepřidán na veřejný web.

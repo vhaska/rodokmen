@@ -101,3 +101,11 @@ Položky Commit jsou volitelné a musejí odkazovat na skutečnou dřívější 
 2. Přepisy a přesné citace jsou v `src/archive/sources.ts` a protokolech `research/`. Výzkumné hypotézy nesmějí být automaticky sloučeny s osobou.
 3. Narození, křty, úmrtí, pohřby, bydliště a další události zapiš samostatně, s vlastním datem, místem, stavem a zdrojem. Přibližné datum nikdy nezaměňuj za přesné. Sňatek zapiš jednou na dvojici v registru vazeb.
 4. Spusť `npm run archive`, ověř `research/coverage.md` a CSV, pak `npm test && npm run build`. V přehledu odhal chybějící údaje a do výzkumných úkolů zaznamenej, proč chybí nebo co ověřit.
+
+## Standard citací a oprávnění k webové reprodukci
+
+Jednotná archivní citace vychází z doporučení [SOA Hradec Králové, Reprodukce archiválií](https://soahradec.gov.cz/zivotni-situace/dalsi-sluzby/reprodukce-archivalii/) a [MZA, nápověda Acta Publica](https://www.mza.cz/actapublica/page/view/napoveda):
+
+> Archiv, fond/sbírka, farnost a obec, druh matriky, sign. / kniha č., datum a jméno zápisu, strana/folio, snímek a poloha zápisu. Digitalizát: poskytovatel [cit. RRRR-MM-DD]. Přímý odkaz na snímek: URL.
+
+V katalogu `Prameny` i v detailu osoby je standardizovaná citace, tlačítko *Kopírovat citaci* včetně URL a označení, zda odkaz vede přímo na konkrétní snímek. Filtry *S přesným odkazem na snímek* a *Chybí přesný odkaz na snímek* oddělují dohledatelné snímky od starších neúplných záznamů, rejstříků a sekundárních vodítek. Chybějící datum nahlédnutí, signaturu ani archiv nesmíme domýšlet. Rozšířené archivní údaje pro ověřené prameny jsou uloženy v `src/citations.ts`; jde o citace ve webu, nikoli nově potvrzené genealogické vazby. Soukromé obrázky zůstávají mimo veřejný Git; žádosti a souhlasy eviduje [protokol oprávnění](../research/publication-permissions.md).

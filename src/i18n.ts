@@ -53,6 +53,15 @@ Archivní snímky|Archivbilder|Archival images
 Zvětšit:|Vergrößern:|Enlarge:
 (nová záložka)|(neuer Tab)|(new tab)
 Výřez zatím nemáme.|Noch kein Ausschnitt vorhanden.|No excerpt available yet.
+Výřezy jsou uložené v soukromém archivu; originál otevřete odkazem výše.|Die Ausschnitte sind im privaten Archiv gespeichert; das Original finden Sie über den Link oben.|Excerpts are stored in the private archive; open the original using the link above.
+Se soukromým výřezem|Mit privatem Ausschnitt|With private excerpt
+Narození a křest Terezie Meiselové 1838|Geburt und Taufe von Theresia Meisel 1838|Birth and baptism of Terezie Meisel, 1838
+Sňatek Johanna Meißla a Terezie Weißové 1820|Heirat von Johann Meißl und Theresia Weiß 1820|Marriage of Johann Meißl and Theresia Weiß, 1820
+Narození a křest Johanna Meisla 1791|Geburt und Taufe von Johann Meisl 1791|Birth and baptism of Johann Meisl, 1791
+Narození a křest Gabriela Meisela 1767|Geburt und Taufe von Gabriel Meisel 1767|Birth and baptism of Gabriel Meisel, 1767
+Rejstřík sňatku Gabriela Maysela a Elisabeth Weisové 1788|Heiratsregister von Gabriel Maysel und Elisabeth Weis 1788|Marriage index of Gabriel Maysel and Elisabeth Weis, 1788
+Úmrtí Martina Weiß 1812|Tod von Martin Weiß 1812|Death of Martin Weiß, 1812
+Narození Anny Weißové 1796|Geburt von Anna Weiß 1796|Birth of Anna Weiß, 1796
 Ověřit|Prüfen|Verify
 Doplnit|Ergänzen|Extend
 Proč to zatím není uzavřené|Warum die Frage noch offen ist|Why this is unresolved

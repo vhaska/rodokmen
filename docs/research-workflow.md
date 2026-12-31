@@ -68,7 +68,7 @@ Použitelný výřez / omezení zveřejnění:
 Změněná data a ID pramene:
 ```
 
-Pro veřejné výřezy z historických pramenů použij přesný odkaz a popis. Zkontroluj oprávnění k reprodukci; pokud není jasné, ulož odkaz a přepis, nikoliv obrázek. Soukromé podklady nepatří do veřejného repozitáře.
+Ke každému použitému originálnímu matričnímu dokladu ulož skutečný snímek nebo čitelný výřez do soukromého badatelského archivu; v katalogu uveď soubory, signaturu, přímý odkaz, přepis a jistotu. Do veřejného webu přidej výřez pouze po ověření oprávnění k užití. Bez něj se v katalogu ukazuje přímý odkaz na originál a stav soukromé evidence (`privateEvidence` v `src/evidence.ts`), s filtrem »Se soukromým výřezem«. Prozatímní doklady Meisel–Weiß jsou v `src/webEvidence.ts`, aby byly k dispozici obratem v katalogu i detailu osoby, ale nezasahovaly do přímého vývodu a generovaných exportů před ověřením návaznosti. FamilySearch a Acta Publica vyžadují souhlas vlastníka k veřejné reprodukci; soukromé podklady a odkazy na soukromé úložiště nepatří do veřejného repozitáře.
 
 ## 6. Technická úprava nálezu
 

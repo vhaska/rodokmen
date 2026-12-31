@@ -73,3 +73,7 @@ Výzkum 31. 12. 2026. Originální snímky a index byly kontrolovány na FamilyS
 ## Soukromý obrazový archiv — 31. 12. 2026
 
 V soukromém archivu je `meisel-matriky-2026-12-31.zip`: 10 snímků z 9 pramenů, včetně originalů křtů Johanna 1791, Gabriela 1767, Terezie 1838, sňatku 1820, úmrtí Martina 1812, H3 (celá strana a detail), H4, sňatkového rejstříku 1788 a křtu Anny 1796. Přiloženy manifest názvů, signatur, čísel snímků a umístění, úplný výzkumný protokol a kontrolní součty SHA-256. Ostatní orientační rejstříky zůstávají doloženy odkazy; originál sňatku 1788 není nalezen. Obrazové doklady nebyly zveřejněny v GitHubu.
+
+## Evidence na webu
+
+Záznamy jsou indexovány jako H3, H4 a ME1–ME7 (ME1 Terezie 1838, ME2 sňatek 1820, ME3 Johann 1791, ME4 Gabriel 1767, ME5 rejstřík 1788, ME6 Martin 1812, ME7 Anna 1796). V detailu Terezie a katalogu pramenů je přesný přímý odkaz na digitální originál a informace o uloženém soukromém výřezu. Nové obrázky se bez souhlasu vlastníka archiválií veřejně nepřebírají: [podmínky Acta Publica](https://www.mza.cz/actapublica/page/view/podminky-uziti-sluzeb) a [pravidla FamilySearch pro použití snímků](https://articles.familysearch.org/hc/en-us/articles/41672056350235-Do-I-have-a-legal-right-to-use-images-I-find-on-FamilySearch).

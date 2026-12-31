@@ -89,11 +89,26 @@ assert.equal(lifeDates(people.find(p=>p.id==='jan-szalay')!),'asi 1799–1800');
 assert.equal(lifeDates(people.find(p=>p.id==='vaclav-kucera-1842')!),'1842 – před 1896');
 console.log('OK: compact life-date labels exclude archival evidence dates; detailed notes preserved.');
 
+const {webSources,webResearchNotes}=await import('../src/webEvidence.ts');
+assert.equal(new Set(webSources.map(s=>s.id)).size,webSources.length,'Duplicate website research source');
+const privateMeisel = webSources.filter(s=>s.privateEvidence?.archive==='meisel-matriky-2026-12-31.zip');
+assert.equal(privateMeisel.length,9,'Missing archived Meisel sources');
+assert.equal(new Set(privateMeisel.flatMap(s=>s.privateEvidence!.files)).size,10,'Missing archived Meisel images');
+for(const s of privateMeisel){assert(s.url&&s.linkKind==='record','Archived source requires exact record link: '+s.id);assert(s.privateEvidence!.files.every(f=>/^[0-9]{2}_[A-Za-z0-9_]+\.jpg$/.test(f)),'Invalid private filename');if(s.id.startsWith('ME'))assert(!s.excerpts?.length,'Private image must not be published: '+s.id);}
+
+assert(privateMeisel.every(s=>webResearchNotes.find(n=>n.id==='meisl-origin')?.sources.includes(s.id)),'Archived source missing from Terezie research note');
+assert(webSources.filter(s=>s.id.startsWith('ME')).every(s=>!sources.some(existing=>existing.id===s.id)),'Research-only sources must not modify the canonical export before verification');
+console.log('OK: 9 Meisel sources reference 10 private archival images, with direct original links and no new public excerpts.');
 const excerptFiles=new Set<string>();
-for(const s of sources){
+for(const s of webSources){
   if(s.linkKind)assert(s.url,'Link kind without URL: '+s.id);
   if(s.linkKind==='film')assert(s.url?.includes('/search/film/'),'Film must not be presented as a record: '+s.id);
-  if(s.linkKind==='record')assert(s.url?.includes('/ark:/'),'Record must have exact archive identifier: '+s.id);
+  if(s.linkKind==='record'){
+    const url=new URL(s.url!);
+    const exactFamilySearch=url.hostname==='www.familysearch.org'&&url.pathname.startsWith('/ark:/61903/3:1:');
+    const exactActaPublica=url.hostname==='www.mza.cz'&&/^\/actapublica\/matrika\/detail\/\d+$/.test(url.pathname)&&/^[\w-]+\.jp2$/.test(url.searchParams.get('image')||'');
+    assert(exactFamilySearch||exactActaPublica,'Record must have exact archive identifier: '+s.id);
+  }
   if(s.type==='family')assert(!s.excerpts?.length,'Private family material must not be published: '+s.id);
   for(const excerpt of s.excerpts||[]){
     assert(excerpt.caption.trim(),'Missing excerpt caption: '+s.id);

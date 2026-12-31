@@ -6,7 +6,16 @@ const img=(file:string,caption:string):SourceExcerpt=>({file:file+'.webp',captio
 const record=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'record',excerpts});
 const film=(id:string,...excerpts:SourceExcerpt[]):Partial<Source>=>({url:'https://www.familysearch.org/search/film/'+id,linkKind:'film',excerpts});
 const map=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'map',excerpts});
+// The JPEGs remain in the private research archive; this metadata does not expose a download URL.
+const privateMeisel=(...files:string[]):Partial<Source>=>({linkKind:'record',privateEvidence:{archive:'meisel-matriky-2026-12-31.zip',files:files.map(file=>file+'.jpg')}});
 export const evidence:Record<string,Partial<Source>>={
+ ME1:privateMeisel('03_Terezie_Meisl_narozeni_1838'),
+ ME2:privateMeisel('04_Johann_Meisl_Terezie_Weiss_snatek_1820'),
+ ME3:privateMeisel('01_Johann_Meisl_narozeni_1791'),
+ ME4:privateMeisel('02_Gabriel_Meisel_narozeni_1767'),
+ ME5:privateMeisel('09_Gabriel_Meisl_Elisabeth_Weiss_index_snatku_1788'),
+ ME6:privateMeisel('05_Martin_Weiss_umrti_1812'),
+ ME7:privateMeisel('10_Anna_Weiss_narozeni_1796'),
  W1:record(),
  W2:record(),
  W3:record(),
@@ -17,8 +26,8 @@ export const evidence:Record<string,Partial<Source>>={
  G5:record(),
  G6:record(),
  K1:{excerpts:[img('K1-par','Snoubenci, rodiče a původ obou rodin'),img('K1-data','Data narození a ohlášky')]},
- H3:record(img('H3-detail','Křest Adolfa 1872 - výřez zápisu s rodiči')),
- H4:record(img('H4-detail','Oddací záznam z roku 1860 - ženich, nevěsta a rodinné údaje')),
+ H3:{...record(img('H3-detail','Křest Adolfa 1872 - výřez zápisu s rodiči')),...privateMeisel('06_Adolf_Haske_narozeni_1872_cela_strana','07_Adolf_Haske_narozeni_1872_detail_rodicu')},
+ H4:{...record(img('H4-detail','Oddací záznam z roku 1860 - ženich, nevěsta a rodinné údaje')),...privateMeisel('08_Johann_Haschke_Terezie_Meisl_snatek_1860')},
  H6:record(),
  H7:record(),
  H8:record(),

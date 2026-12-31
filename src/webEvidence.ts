@@ -1,0 +1,30 @@
+import type {Source,Relationship,Union} from './model.ts';
+import {sources} from './archive/sources.ts';
+import {evidence} from './evidence.ts';
+import {researchNotes,type ResearchNote} from './researchNotes.ts';
+
+// Research-only evidence: not integrated into the pedigree or its generated exports until the identity is resolved.
+const fs = (id:string, title:string, reference:string, description:string, ark:string, type:Source['type']='register'):Source => ({id,title,reference,description,archive:'FamilySearch',url:'https://www.familysearch.org/ark:/61903/3:1:'+ark,type});
+const s = (id:string,title:string,archive:string,reference:string,description:string,type:Source['type']='register',url?:string):Source => ({id,title,archive,reference,description,type,url});
+const supplement:Source[]=[
+  fs('H3','Narození a křest Adolfa Haške','Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek','10. 12. 1872. Jan, pololáník, syn učitele Jana Haške ve Skleném č. 16 a Johany Válšové; matka Terezie Meisl, dcera Josefa Meisla, sedláka v Březině č. 54, a Terezie ze Slatiny. Jméno Josef je v rozporu s H4 a ME1, které uvádějí Johanna.','3QS7-L9S1-V94X?i=38'),
+  fs('H4','Sňatek Johanna Haschke a Theresie','Křenov, M7-1616, snímek 107/138, str. 256, třetí řádek vlevo','12. 6. 1860. Ženich 41 let, vdovec. Nevěsta Theresia, 21 let a 7 měsíců, dcera Johanna Meisela z Březiny a Terezie, dcery Martina Weiß ze Slatiny. Zápis obsahuje souhlas otce Johanna Meisela. Rozpor se jménem Josef v H3 zůstává.','33SQ-G51B-6BF'),
+  fs('ME1','Narození a křest Terezie Meiselové 1838','Křenov, M7-1613, snímek 54/298, pravá strana, předposlední řádek','15. 11. 1838, Březina č. 54, Theresia, otec Johann Meisel, sedlák, matka Theresia, dcera zemřelého Martina Weiß ze Slatiny. Shoda s H4 je silná; H3 uvádí u otce Josef místo Johann, takže připojení k matce Adolfa 1872 je silně pravděpodobné.','33S7-951B-DRB?i=53'),
+  s('ME2','Sňatek Johanna Meißla a Terezie Weißové 1820','Moravský zemský archiv Brno · Acta Publica','Roubanina, matrika oddaných 751, snímek 75/120, poslední zápis vpravo','14. 11. 1820. Johann Meißl, 30 let, Březina č. 54, syn sedláka Gabriela Meißla; Theresia Weiß, 21 let, Slatina č. 39, dcera zemřelého familianta Martina Weiß. Dokládá příjmení a oba otce.','register','https://www.mza.cz/actapublica/matrika/detail/3590?image=216000010-000253-003368-000000-000751-000000-00-B00961-00750.jp2'),
+  fs('ME3','Narození a křest Johanna Meisla 1791','Křenov, M7-1612, snímek 66/343, str. 130, vlevo, třetí zápis','22. 6. 1791, Březina č. 54. Johann Maißl, otec Gabriel Maißl, sedlák, matka Elisabeth rozená Weiß. Otec a číslo domu souhlasí s ME2; věk ženicha souhlasí přibližně.','33S7-951B-DHS?i=65'),
+  fs('ME4','Narození a křest Gabriela Meisela 1767','Křenov, M7-1610, snímek 181/365, fol. 124a, levá strana, druhý řádek','27. 3. 1767 narození, 28. 3. křest. Gabriel, otec Antonius Meisel, sedlák, matka Marina, Březina. Identita s otcem Johanna je silně pravděpodobná; číslo domu chybí.','33SQ-G51B-83C?i=180'),
+  fs('ME5','Rejstřík sňatku Gabriela Maysela a Elisabeth Weisové 1788','Křenov, oddací rejstřík M7-1623, snímek 55/112, vlevo, svazek III str. 25','18. 11. 1788, Gabriel Maysel, 20 let, Elisabeth Weis, 21 let, Březina č. 54. Jde o rejstřík, původní oddací zápis ještě chybí. ME3 prokazuje Elisabeth rozenou Weiß jako matku Johanna.','33S7-951B-FF3?i=54','index'),
+  s('ME6','Úmrtí Martina Weiß 1812','Moravský zemský archiv Brno · Acta Publica','Roubanina, matrika zemřelých 755, snímek 59/91, vpravo, třetí zápis 1812','13. 7. 1812 úmrtí, 15. 7. pohřeb, Slatina č. 38, Martin Weiß, familiant, 46 let. Přibližné narození 1766. Totožnost s otcem nevěsty v ME2 je silně pravděpodobná, nikoli jistá.','register','https://www.mza.cz/actapublica/matrika/detail/3592?image=216000010-000253-003368-000000-000755-000000-00-B08621-00590.jp2'),
+  s('ME7','Narození Anny Weißové 1796','Moravský zemský archiv Brno · Acta Publica','Roubanina, matrika narozených 748, snímek 85/157, vpravo, první zápis 1796','14. 1. 1796 (pracovní čtení), Slatina č. 38, Anna Weiß, otec Martin Weiß, matka Margaretha (rodné příjmení neověřeno), kmotr Gabriel Meißl z Březiny. Neprokazuje, že Margaretha byla matkou Terezie.','register','https://www.mza.cz/actapublica/matrika/detail/3588?image=216000010-000253-003368-000000-000748-000000-00-B08620-00850.jp2'),
+];
+const overlays=supplement.map(source=>({...source,...evidence[source.id]}));
+const replacement=new Map(overlays.map(source=>[source.id,source]));
+export const webSources:Source[]=[...sources.map(source=>replacement.get(source.id)??source),...overlays.filter(source=>!sources.some(existing=>existing.id===source.id))];
+const meislNote:ResearchNote={id:'meisl-origin',branch:'haska',kind:'verify',title:'Rodiče a původ Terezie Meislové',
+    reason:'H3 uvádí Terezii jako matku Adolfa a jejího otce Josefa Meisla z Březiny č. 54. H4 a ME1 (15. 11. 1838) uvádějí Johanna Meisela, stejný dům a matku Terezii ze Slatiny; totožnost je silně pravděpodobná, rozpor Josef/Johann zůstává. ME2–ME7 dokládají další generace a kandidáty Meisel–Weiß; obrazové výřezy všech devíti pramenů jsou v soukromém archivu.',
+    next:'Ověřit další doklady Terezie a Adolfa, zda rozpor v křestním jménu otce vznikl chybou zápisu. Doložit originální sňatek Gabriela a Elisabeth, křest Terezie Weißové kolem 1799 a sňatek Martina Weiß. Nezapisovat pravděpodobnou návaznost jako jistou.',
+    people:['terezie-meisl'],sources:['H3','H4','ME1','ME2','ME3','ME4','ME5','ME6','ME7']};
+export const webResearchNotes=researchNotes.map(note=>note.id===meislNote.id?meislNote:note);
+export const notesForPerson=(id:string)=>webResearchNotes.filter(n=>n.people.includes(id));
+export const notesForParentLink=(r:Pick<Relationship,'parent'|'child'>)=>webResearchNotes.filter(n=>n.parentLinks?.some(([parent,child])=>parent===r.parent&&child===r.child));
+export const notesForPartnerLink=(u:Pick<Union,'a'|'b'>)=>webResearchNotes.filter(n=>n.partnerLinks?.some(([a,b])=>(a===u.a&&b===u.b)||(a===u.b&&b===u.a)));

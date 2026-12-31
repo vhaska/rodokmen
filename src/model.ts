@@ -1,13 +1,15 @@
 export type Confidence = 'documented' | 'probable' | 'uncertain' | 'family';
 export type Branch = 'haska' | 'duchacek' | 'salaj' | 'kucera' | 'gazda' | 'sterba' | 'root';
-export type Event = { label: string; date: string; place?: string; sources: string[]; note?: string };
+export type EventKind = 'birth' | 'baptism' | 'birth-baptism' | 'death' | 'burial' | 'marriage' | 'residence' | 'other';
+/** Event-level provenance: place belongs to this event, not to the person's general locality. */
+export type Event = { kind: EventKind; label: string; date: string; place?: string; sources: string[]; note?: string; status: Confidence };
 export type Person = {
   id: string; name: string; branch: Branch; sex: 'M' | 'F' | 'U'; years: string;
   place?: string; occupation?: string; status: Confidence; summary: string; sources: string[];
-  events?: Event[]; aliases?: string[]; placeholder?: boolean;
+  events?: Event[]; aliases?: string[]; birthName?: string; placeholder?: boolean;
 };
 export type Relationship = { parent: string; child: string; status: Confidence; sources: string[]; note?: string };
-export type Union = { a: string; b: string; date?: string; status: Confidence; sources: string[]; note?: string };
+export type Union = { a: string; b: string; date?: string; place?: string; status: Confidence; sources: string[]; note?: string };
 export type SourceLinkKind = 'record' | 'film' | 'inventory' | 'map' | 'profile';
 export type SourceExcerpt = { file:string; caption:string };
 export type Source = { id: string; title: string; archive: string; reference: string; description: string; url?: string; linkKind?: SourceLinkKind; excerpts?: SourceExcerpt[]; type: 'register' | 'family' | 'map' | 'index' };

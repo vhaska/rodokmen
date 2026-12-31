@@ -28,7 +28,7 @@ function visit(id:string,path:Set<string>){
   for(const r of relationships.filter(r=>r.child===id))visit(r.parent,new Set([...path,id]));
 }
 for(const p of people)visit(p.id,new Set());
-for(const s of sources)if(s.url){const url=new URL(s.url);assert.equal(url.protocol,'https:');assert(['www.familysearch.org','ags.cuzk.cz','www.mza.cz','www.wikitree.com','www.minv.sk','www.matriken.de'].includes(url.hostname),'Unapproved external source host');}
+for(const s of sources)if(s.url){const url=new URL(s.url);assert.equal(url.protocol,'https:');assert(['www.familysearch.org','ags.cuzk.cz','www.mza.cz','www.wikitree.com','www.minv.sk','www.matriken.de','or.justice.cz'].includes(url.hostname),'Unapproved external source host');}
 assert(people.find(p=>p.id==='adolf-1905')?.years.includes('1909'),'Conflicting year must remain visible');
 console.log('OK: '+people.length+' persons, '+relationships.length+' parent relationships, '+unions.length+' unions, '+sources.length+' sources; no broken references or ancestry cycles.');
 

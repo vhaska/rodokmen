@@ -86,9 +86,14 @@ Kliknutí na ID zdroje v detailu přesune pozornost k příslušné zdrojové ka
 
 V ovládací liště grafu otevři **Export**:
 
-- GEDCOM: celý veřejný soubor evidovaných předků, případně i vedlejší osoby podle přepínače. Nejde pouze o aktuálně vybranou větev. Anonymní spojovací uzly se neexportují.
+- Celý rodokmen · GEDCOM: všechny veřejné osoby včetně doložených vedlejších větví.
+- Přímí předci · GEDCOM: bez vedlejších osob.
+- Bez nejistých vazeb · GEDCOM: zachová osoby, ale neexportuje nejisté a pravděpodobné rodičovské či partnerské vazby; některé osoby mohou zůstat oddělené.
+- Všechny varianty zachovávají anonymní spojovací uzly bez reálných jmen a životních dat, aby bylo možné spojit obě strany.
 - SVG: obraz viditelné klasické větve; při časovém zobrazení tlačítko výslovně exportuje klasický strom. Svislá časová osa vlastní SVG export zatím nemá.
 
-GEDCOM je přenosný soubor s údaji a poznámkami; část přesných dat je v poznámkách či obecných událostech, takže jiný genealogický program nemusí správně převzít všechny životní údaje a nejistoty. Import zkontroluj ručně.
+GEDCOM 5.5.1 obsahuje standardní strukturované datum a místo narození, křtu, úmrtí a sňatku, pokud jsou známé. Všechny události mají odkazy na prameny. Sporné alternativy a nejistá totožnost zůstávají označené; například 1905 je preferované datum Adolfa a 1909 samostatný alternativní údaj. Při importu do jiného programu zkontroluj poznámky, nejistoty a případné sloučení osob.
+
+V sekci **Osoby** je přehled životních údajů s prameny a filtrem neúplných záznamů. Přepínač **Vedlejší** zpřístupňuje i vedlejší osoby. Kliknutí otevře detail se všemi událostmi, variantami jmen, rodinnými vazbami a zdroji.
 
 Web je veřejný, není soukromým editorem ani místem pro vkládání neveřejných listin. Vedlejší přepínač je pouze filtr pohledu, nikoli přístupová ochrana. Změny dat se provádějí v repozitáři podle [metodiky](research-workflow.md).

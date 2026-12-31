@@ -25,7 +25,15 @@ flowchart TD
 
 | Cesta | Úloha |
 |---|---|
-| `src/data.ts` | Zdroje, osoby, události, rodičovské a partnerské vazby, oddělené vedlejší údaje |
+| `src/data.ts` | Fasáda, reexport čtyř datových registrů |
+| `src/archive/people.ts` | Osoby a přesně typované události, jména a zdrojové odkazy |
+| `src/archive/relationships.ts` | Rodiče, děti, sňatky a partnerství |
+| `src/archive/sources.ts` | Katalog podkladů; evidenční ID, odkazy, signatury, přepisy |
+| `src/archive/research.ts` | Tematický přehled otevřeného výzkumu |
+| `src/facts.ts` | Společný pohled na životní fakta a pokrytí pro web a audit |
+| `src/gedcom.ts` | Formátování dat, strukturovaný GEDCOM a stabilní křížové odkazy |
+| `scripts/archive.mts` | Generuje GEDCOM, CSV a přehled pokrytí z jednoho zdroje |
+| `exports/` | Generované tabulky osob, událostí, vazeb a zdrojů |
 | `src/model.ts` | Datové typy, význam jistoty, barvy větví, kompaktní zobrazení životních dat |
 | `src/evidence.ts` | Doplnění přesného typu odkazu a veřejných archivních výřezů |
 | `src/researchNotes.ts` | Strukturované výzkumné otázky s osobami, vazbami a zdroji |
@@ -35,7 +43,7 @@ flowchart TD
 | `src/lifeTimeline.ts` | Čtení formátu životních let, vertikální časové rozložení a prevence kolizí |
 | `src/TreeView.tsx` | Graf, klasické i časové karty, osy, ovladače, spojnice |
 | `src/App.tsx` | Hlavní navigace, detail osoby, ostatní sekce a historie |
-| `src/export.ts` | Textový GEDCOM, klasický SVG a stahování souborů |
+| `src/export.ts` | Reexport GEDCOM, klasický SVG a stahování souborů |
 | `src/style.css` | Vzhled, světlý/tmavý režim a responzivní pravidla |
 | `public/evidence/` | Pouze schválené historické výřezy, pojmenované podle ID zdroje |
 | `research/project-history.md` | Jediný zdroj projektového deníku vykreslovaného na webu |
@@ -79,7 +87,7 @@ Diagram popisuje logické vztahy v TypeScriptu, nikoli skutečné SQL tabulky.
 | summary | Kontext, důkazy, nejistoty |
 | sources | ID zdrojů (neprázdné pole) |
 | events | Volitelný seznam datovaných událostí |
-| aliases | Volitelné varianty jména pro hledání |
+| aliases, birthName | Varianty jména a známé rodné jméno pro hledání i GEDCOM |
 | placeholder | Anonymní spojovací uzel, nepublikovat identifikační údaje |
 
 Přímé osoby jsou v `directPeople`, evidované vedlejší osoby v `collateralPeople`. Pole `people` je jejich spojením. `collateralIds` slouží jako rychlý filtr.
@@ -94,11 +102,11 @@ Přímé osoby jsou v `directPeople`, evidované vedlejší osoby v `collateralP
 
 ### Partnerství – Union
 
-`a` a `b` jsou ID partnerů, `status` a `sources` uvádějí důkaz vztahu, `date` a `note` jsou volitelné. Nezakládej nového předka jen pro doplnění všech manželství.
+`a` a `b` jsou ID partnerů, `status` a `sources` uvádějí důkaz vztahu, `date`, `place` (místo sňatku ze zdroje) a `note` jsou volitelné. Nezakládej nového předka jen pro doplnění všech manželství.
 
 ### Událost – Event
 
-`label` (např. Narození, Křest, Úmrtí, Sňatek), `date` (text, přesnost a nejistota zachovány), `sources`, volitelně `place` a `note`. Události jsou v osobě; neduplikuj totožné sňatky bez důvodu, přímé partnerské vazby už vlastní datum podporují.
+`kind` (birth, baptism, birth-baptism, death, burial, marriage, residence, other), `label`, `date` (původní přesnost zachována), `status` platný pro konkrétní údaj, `sources`, volitelně `place` a `note`. Místo je místo konkrétní události; obecnou lokalitu osoby nikdy nedoplňujeme jako místo narození nebo úmrtí. Události jsou v osobě; neduplikuj totožné sňatky bez důvodu, přímé partnerské vazby už vlastní datum podporují.
 
 ### Pramen – Source
 
@@ -157,7 +165,7 @@ URL fragmenty `#osoba/<id>`, `#vetev/<id>` nesou pohled, browser history udržuj
 
 ## 6. Historie a export
 
-Historie čte `research/project-history.md` při sestavení. Formát je popsán v [metodice](research-workflow.md). Výstup GEDCOM je aktuálně 5.5.1 textový export s poznámkami a obecnými událostmi; neposuzuje se zde formální interoperabilita všech externích programů. SVG exportuje klasické rozložení, i když je aktivní chronologický režim.
+Historie čte `research/project-history.md` při sestavení. Formát je popsán v [metodice](research-workflow.md). Výstup GEDCOM je 5.5.1 s UTF-8, BIRT/CHR/DEAT/BURI/MARR, DATE/PLAC a citacemi SOUR/PAGE; obecné události EVEN uchovávají nejisté kandidáty a samostatné poznámky. Datum se převádí na anglické zkratky měsíců, ABT, BET/AND nebo BEF/AFT. U Adolfa H1/H2 je preferováno 1905 s upozorněním a alternativní 1909 jako EVEN; nedoplňují se data ze zmínek ani fiktivní místa. Neznámé místo se neexportuje. Nejisté rodičovské vazby jsou označené FAMC/STAT challenged, alternativně lze stáhnout výstup bez těchto vazeb. Tři anonymní uzly propojují větve bez osobních údajů. Kód automaticky testuje reciproční ukazatele všech osob a rodin, strukturu a citace; import do všech externích programů tím není zaručen. SVG exportuje klasické rozložení, i když je aktivní chronologický režim.
 
 ## 7. Známá technická omezení
 
@@ -167,3 +175,7 @@ Historie čte `research/project-history.md` při sestavení. Formát je popsán 
 - Některá data jsou textová, obsluha nového tvaru years může vyžadovat rozšíření parseru a test.
 - Citace a archivní výřezy mají různou dostupnost a nejistotu; externí odkazy se nekontrolují živě při každém buildu.
 - CI kontroluje integritu, typy a sestavení, nenahrazuje nezávislé genealogické ověření ani vizuální test v prohlížeči.
+
+## Generování a konzistence
+
+Po každé změně dat spusťte `npm run archive`: vytvoří `public/rodokmen.ged`, čtyři CSV v `exports/` a `research/coverage.md`. `npm test` ověřuje shodu těchto souborů s kanonickými daty a samostatně parsuje GEDCOM. Výstupy ručně neupravujte.

@@ -1,0 +1,2570 @@
+0 HEAD
+1 SOUR RODOKMEN-HASKA
+2 NAME Rodokmen Haškových
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @SUB1@
+0 @SUB1@ SUBM
+1 NAME Rodinný archiv
+0 @I52D0CEA2@ INDI
+1 NAME Andreas /Walsch/
+1 SEX M
+1 NOTE Andreas Walsch; doložen 1718; Doloženo v prameni; Otec Mathese Walsche podle přepisu jeho sňatku 1718. Ve Skleném žili dva Andreasové; jeho konkrétní křest, manželku ani úmrtí nelze zatím určit.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW7@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+1 SOUR @SW8@
+2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
+1 SOUR @SW9@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 13 a 41
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 EVEN
+2 TYPE Možné úmrtí prvního jmenovce
+2 DATE 22 APR 1715
+2 PLAC Sklené
+2 NOTE K ověření; 40 let; totožnost neověřena.
+2 SOUR @SW8@
+3 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
+1 EVEN
+2 TYPE Možné úmrtí druhého jmenovce
+2 DATE 23 SEP 1728
+2 PLAC Sklené
+2 NOTE K ověření; 59 let; totožnost neověřena.
+2 SOUR @SW8@
+3 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
+1 NOTE Výzkum: Rozlišit dva Andrease Walsche; W7 jmenuje otce ženicha Mathese Andrease, ale W8 uvádí dva stejnojmenné zemřelé (1715, věk 40; 1728, věk 59). W9: Andreas, syn zemřelého Mathese, se oženil 1697 s Ludmillou; jiný kandidát
+2 CONC , vdovec Andreas, 1714 s Barbarou. W10: Ludmilla je roku 1717 vdovou. Starší generace Mathese z roku 1697 není bezpečně propojena s přímou linií.; Další krok: Najít křest Mathese, porovnat obě rodiny a gruntovní knihy Skleného
+2 CONC . Nepřipojovat staršího Mathese ani žádnou z manželek k Andreasovi bez důkazu.; prameny W7, W8, W9, W10
+1 FAMS @F52D0CEA2@
+0 @I96724412@ INDI
+1 NAME Valentin /Schlögel/
+1 SEX M
+1 NOTE Valentin Schlögel; doložen 1718; Doloženo v prameni; Otec Christiny podle přepisu sňatku 1718. Možné úmrtí 10. 6. 1720 ve věku 69 let a možná manželka Salomena jsou zaznamenány pouze jako výzkumné hypotézy.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW7@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+1 SOUR @SW8@
+2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 EVEN
+2 TYPE Možné úmrtí jmenovce
+2 DATE 10 JUN 1720
+2 PLAC Sklené
+2 NOTE K ověření; 69 let; totožnost neověřena.
+2 SOUR @SW8@
+3 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
+1 NOTE Výzkum: Ověřit životní data rodiny Schlögel; W7 jmenuje Valentina jako otce Christiny. W8 uvádí kandidáty: Valentin zemřel 1720 ve věku 69 let, Christina Walsch zemřela 1749 ve věku 63 let. W10 uvádí Valentina a Salomenu jako 
+2 CONC rodiče Martina 1690, W8 úmrtí Salomeny 1707. Totožnost s Christininými rodiči není jistá, proto jsou životní data i Salomena ponechány mimo graf.; Další krok: Ověřit úmrtí a křest Christiny a sňatek Valentina v originálec
+2 CONC h; hledat před rokem 1688, pokud věk z úmrtí 1749 souhlasí.; prameny W7, W8, W10
+1 FAMS @F96724412@
+0 @I94C76CF2@ INDI
+1 NAME Mathes /Walsch/
+1 SEX M
+1 NOTE Mathes Walsch; doložen 1718; Doloženo v prameni; Syn Andrease, ženich 1718; s Christinou měl mimo jiné Josefa (*1725). Vztah doložen přepisy sňatku a křtu; původ konkrétního Andrease se ještě ověřuje.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW7@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+1 SOUR @SW5@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 349, č. 348
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 FAMS @FCE56BAD7@
+1 FAMC @F52D0CEA2@
+2 NOTE Andreas Walsch: Doloženo v prameni (Otec jmenován v přepisu sňatku; konkrétní identita staršího Andrease zůstává otevřená.)
+0 @IDD8E5BE4@ INDI
+1 NAME Christina /Schlögel/
+1 SEX F
+1 NOTE Christina Schlögel; doložena 1718; Doloženo v prameni; Dcera Valentina, nevěsta 1718; matka Josefa Walsche. Přepis zachycuje možnou jmenovkyni zemřelou 24. 3. 1749 ve věku 63 let, totožnost dosud nepotvrzena.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW7@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+1 SOUR @SW5@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 349, č. 348
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 SOUR @SW8@
+2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
+1 EVEN
+2 TYPE Možné úmrtí jmenovkyně
+2 DATE 24 MAR 1749
+2 PLAC Sklené
+2 NOTE K ověření; 63 let; totožnost neověřena.
+2 SOUR @SW8@
+3 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419
+1 NOTE Výzkum: Ověřit životní data rodiny Schlögel; W7 jmenuje Valentina jako otce Christiny. W8 uvádí kandidáty: Valentin zemřel 1720 ve věku 69 let, Christina Walsch zemřela 1749 ve věku 63 let. W10 uvádí Valentina a Salomenu jako 
+2 CONC rodiče Martina 1690, W8 úmrtí Salomeny 1707. Totožnost s Christininými rodiči není jistá, proto jsou životní data i Salomena ponechány mimo graf.; Další krok: Ověřit úmrtí a křest Christiny a sňatek Valentina v originálec
+2 CONC h; hledat před rokem 1688, pokud věk z úmrtí 1749 souhlasí.; prameny W7, W8, W10
+1 FAMS @FCE56BAD7@
+1 FAMC @F96724412@
+2 NOTE Valentin Schlögel: Doloženo v prameni (Otec jmenován v přepisu sňatku.)
+0 @I6FA85DE8@ INDI
+1 NAME Barthl /Fuchs/
+1 NAME Bartholomäus /Fuchs/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Bartoloměj /Fuchs/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Barthl Fuchs; doložen 1750; Doloženo v prameni; Bartholomäus (Bartoloměj), otec Johanny Fuchs podle přepisu jejího sňatku 1750. Její křest a sňatek rodičů zatím nenalezeny.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Hradec nad Svitavou
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 NOTE Výzkum: Původ Johanny Fuchs z Hradce nad Svitavou; Přepis sňatku W4 uvádí Johannu Fuchs z Greifendorfu a otce Barthla. Vlastní křest ani sňatek rodičů dosud nenalezen. Kmotra Christina Fuchs v jiné rodině není důkaz příbuzno
+2 CONC sti.; Další krok: Prohledat originální křestní matriku Hradec nad Svitavou M23-2321 přibližně 1715–1735 a oddací M23-2327, hledat Barthl/Barthel/Bartholomäus Fuchs. Ověřit i varianty pravopisu.; prameny W4, W10
+1 FAMS @F6FA85DE8@
+0 @I9D5AD641@ INDI
+1 NAME Josef /Walsch/
+1 SEX M
+1 NOTE Josef Walsch; 1725–1775; Doloženo v prameni; Sedlák, manžel Johanny Fuchs. Přepisy: křest 1725, sňatek 1750 a úmrtí 1775 (věk přibližně souhlasí). Dům č. 6 spojuje sňatek syna Mathese 1789; křest vnučky Apollonie 1803 jej
+2 CONC  uvádí jako dědečka.
+1 OCCU sedlák
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené č. 6
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 SOUR @SW5@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 349, č. 348
+1 SOUR @SW6@
+2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515
+1 SOUR @SW1@
+2 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
+1 SOUR @SW2@
+2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+1 SOUR @SW3@
+2 PAGE Sklené, snímek 29, zápis 13. 1. 1803
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 CHR
+2 DATE 19 MAR 1725
+2 PLAC Sklené
+2 NOTE Doloženo v prameni
+2 SOUR @SW5@
+3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 349, č. 348
+1 DEAT
+2 DATE 30 JAN 1775
+2 PLAC Sklené č. 6
+2 NOTE Doloženo v prameni; Věk v přepisu 50 let, podle křtu 49 let a 10 měsíců.
+2 SOUR @SW6@
+3 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515
+1 FAMC @FCE56BAD7@
+2 NOTE Mathes Walsch: Doloženo v prameni; Christina Schlögel: Doloženo v prameni
+1 FAMS @FC96B18FC@
+0 @I34510C2E@ INDI
+1 NAME Johanna /Fuchs/
+1 SEX F
+1 NOTE Johanna Fuchs; doložena 1750; Doloženo v prameni; Nevěsta Josefa Walsche, dcera Barthla Fuchse z Greifendorfu. Přepis sňatku 1750 uvádí rodné příjmení Fuchs. Matka dětí Josefa, včetně Mathiase 1761; jako žena zesnulého Josef
+2 CONC a uvedena ještě roku 1775. Narození a úmrtí nejsou doloženy.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Hradec nad Svitavou / Sklené
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 SOUR @SW1@
+2 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 EVEN
+2 TYPE Doložena jako vdova
+2 DATE 16 SEP 1775
+2 PLAC Sklené
+2 NOTE Doloženo v prameni
+2 SOUR @SW10@
+3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 NOTE Výzkum: Původ Johanny Fuchs z Hradce nad Svitavou; Přepis sňatku W4 uvádí Johannu Fuchs z Greifendorfu a otce Barthla. Vlastní křest ani sňatek rodičů dosud nenalezen. Kmotra Christina Fuchs v jiné rodině není důkaz příbuzno
+2 CONC sti.; Další krok: Prohledat originální křestní matriku Hradec nad Svitavou M23-2321 přibližně 1715–1735 a oddací M23-2327, hledat Barthl/Barthel/Bartholomäus Fuchs. Ověřit i varianty pravopisu.; prameny W4, W10
+1 FAMS @FC96B18FC@
+1 FAMC @F6FA85DE8@
+2 NOTE Barthl Fuchs: Doloženo v prameni
+0 @I3688F49F@ INDI
+1 NAME Mathias /Walsch/
+1 NAME Matěj /Walsch/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Mathias Walsch; křest 1761; Doloženo v prameni; Otec Johanny podle H5; silně pravděpodobně Mathias pokřtěný 18. 2. 1761, syn Josefa a Johanny. Sňatek Mathese 1789 v domě č. 6 uvádí věk o dva roky odlišný; křest Apollonie 180
+2 CONC 3 uvádí dědečka Josefa. Přesná návaznost na Johannu 1818 a datum úmrtí ještě k ověření.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 SOUR @SW1@
+2 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
+1 SOUR @SW2@
+2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+1 SOUR @SW3@
+2 PAGE Sklené, snímek 29, zápis 13. 1. 1803
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 SOUR @SW6@
+2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515
+1 CHR
+2 DATE 18 FEB 1761
+2 PLAC Sklené
+2 NOTE Pravděpodobné
+2 SOUR @SW1@
+3 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
+1 EVEN
+2 TYPE Sňatek (silně pravděpodobná totožnost)
+2 DATE 19 JUL 1789
+2 PLAC Sklené č. 6
+2 NOTE Pravděpodobné; Nevěsta Barbara, 24 let; ženich Mathes, 26 let. Barbara zatím není přiřazena jako matka Johanny.
+2 SOUR @SW2@
+3 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, věk 26 namísto 28; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako sedlák č. 
+2 CONC 6. Sňatek rodičů W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny, nikoli jeho věk či rodiče. Návaznost je silně pravděpodobná, ne absolutní; svatba a vlastní křest mladší Johanny ani přesný odkaz
+2 CONC  na úmrtí Mathiase dosud nejsou doloženy.; Další krok: Najít vlastní křest Johanny Walsch a sňatek s učitelem Haschkem, porovnat rodiče, čp. a věk. Doložit úmrtí Mathiase v originálu. Porovnat všechny stejnojmenné rodiny.;
+2 CONC  prameny H5, W1, W2, W3, W4, W6, W10
+1 FAMC @FC96B18FC@
+2 STAT challenged
+2 NOTE Josef Walsch: Pravděpodobné (Křest W1 přímo dokládá rodiče Mathiase 1761; identita s otcem Johanny 1818 je podložená shodou jména, domu a dalšího křtu, nikoli jejím vlastním křtem.); Johanna Fuchs: Pravděpodobné (Křest W1
+3 CONC  jmenuje matku Johannu, sňatek W4 uvádí její rodné příjmení. Jde o silně pravděpodobnou identitu s rodiči Mathiase známého z H5.)
+1 FAMS @F3688F49F@
+0 @IC47CE704@ INDI
+1 NAME Johann /Haschke/
+1 NAME Jan /Haške/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Johann /Haške/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Johann Haschke; doložen 1818; Doloženo v prameni; Učitel. V retrospektivním zápisu 1872 uvedeno Sklené č. 16. Jeho původ nebyl zatím zjištěn.
+1 OCCU učitel
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SH3@
+2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 SOUR @SM6@
+2 PAGE MZA D9, 1835, sign. 0579, MOR057918350
+1 RESI
+2 DATE 1818
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Čp. 16 uvedeno retrospektivně v H3.
+2 SOUR @SH5@
+3 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 NOTE Výzkum: Původ učitele Johanna Haschke; H5 dokládá školního učitele roku 1818. Č. 16 je uvedeno retrospektivně v H3 (1872); původ, narození a rodiče neznáme. Výsledky staršího katalogového výzkumu z 29. 12. 2026 jsou zachov
+2 CONC ány v historickém protokolu v repozitáři. Nová neprokázaná stopa: MyHeritage Johann Haschke *24. 12. 1688 Radišov, žena Anna Hertl. V originálu H7 je Anna, křest 20. 7. 1723, Staré Město, rodiče Joannes Haschke a Anna; H8 Maria
+2 CONC , křest 17. 8. 1725, rodiče Joannes Haschke a Maria. Jde o možného jmenovce či druhý sňatek, nikoli doložené předky. Další významná stopa (30. 12. 2026): výzkum Burkharda Götzla rodiny Haschke z Boršova (Porstendorf) od roku
+2 CONC  1677, výchozí osoba č. 3547, 3 212 evidovaných potomků k 1. 9. 2026 bez partnerů. V příspěvku z roku 2008 uvádí svého předka Johanna Haschkeho narozeného 1767. Totožnost s učitelem není prokázána; rok 1767 se liší od pr
+2 CONC acovního odhadu kolem 1777. Jde o sekundární genealogické vodítko, bez kontroly originálu.; Další krok: V současné etapě prohledat snímky FamilySearch nebo již stažené oddací a úmrtní matriky Skleného, zejména sňatek Joh
+2 CONC anna a Johanny před 1818 a úmrtí učitele. Před 1784 hledat ve farnosti Hradec nad Svitavou. Pokud příslušný digitalizát není v povolených zdrojích, úkol odložit. Šnekov není prokázaný. Vedlejší výzkumné vodítko: Star
+2 CONC é Město, M13-1739E oddací index 1633–1787 (Johann + Anna Hertl, případně Maria); ověřit *1688 v M13-1724/1725. Protokol research/haschke-radisov.md. Přednostně požádat Götzla o přehled rodiny č. 3547 a prověřit Boršov/Út
+2 CONC ěchov v indexu M-2 1538 (N 1746–1876, O/Z 1784–1876), M-2 1523 (1746–1788) a oddací M-2 1530 (1785–1818). Podrobnosti viz protokol Haschke–Boršov; přímé napojení není potvrzeno.; prameny H3, H5, M6, H6, H7, H8
+1 FAMS @FD603A63C@
+0 @I0EDECB01@ INDI
+1 NAME Johanna /Walsch/
+1 NAME Johana /Válšová/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Johanna Walsch; doložena 1818; Doloženo v prameni; Také Johana Válšová. Dcera Mathiase Walsche, matka Jana Antonína.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SH3@
+2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 FAMS @FD603A63C@
+1 FAMC @F3688F49F@
+2 NOTE Mathias Walsch: Doloženo v prameni
+0 @I45BE94C1@ INDI
+1 NAME Johann Anton /Haschke/
+1 NAME Jan /Haške/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Jan Antonín /Haške/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Johann Anton Haschke; křest 1818; Pravděpodobné; Shoda s Janem Haške, pololáníkem roku 1872, je silná, nikoli definitivní. Pravděpodobně vdovec při sňatku 1860.
+1 OCCU pololáník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené / Vítějeves
+1 SOUR @SH3@
+2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+1 SOUR @SH4@
+2 PAGE Křenov, snímek 107/138, str. 256, třetí řádek vlevo
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 CHR
+2 DATE 25 DEC 1818
+2 PLAC Sklené
+2 NOTE Doloženo v prameni
+2 SOUR @SH5@
+3 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 NOTE Výzkum: Totožnost Johanna Antona Haschke a Jana Haške; Křest ve Skleném 25. 12. 1818 (H5), vdovec ve věku 41 let při sňatku 1860 (H4) a Jan, pololáník, v křtu Adolfa 1872 (H3) si odpovídají. Přímý doklad propojující všechn
+2 CONC y tři zápisy ale chybí.; Další krok: V oddacích matrikách Křenova a okolí najít první sňatek Jana a úmrtí první manželky před 12. 6. 1860; znovu přečíst sňatek 1860, porovnat rodiče, původ, věk a domovní čísla s H3
+2 CONC  a H5.; prameny H3, H4, H5
+1 FAMC @FD603A63C@
+2 NOTE Johann Haschke: Doloženo v prameni; Johanna Walsch: Doloženo v prameni
+1 FAMS @F15165C74@
+0 @I3430BF3A@ INDI
+1 NAME Terezie /Meisl/
+1 NAME Terezie /Meisel/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Theresia /Meisel/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Terezie Meisl; doložena 1872; Pravděpodobné; Matka Adolfa 1872. Pravděpodobně nevěsta 1860. Otcovo jméno vyžaduje ověření: v indexu H4 Johann Meisel, v H3 možná Josef.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SH3@
+2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+1 SOUR @SH4@
+2 PAGE Křenov, snímek 107/138, str. 256, třetí řádek vlevo
+1 NOTE Výzkum: Rodiče a původ Terezie Meislové; H3 uvádí Terezii jako matku Adolfa; identifikace nevěsty 1860 a čtení jména jejího otce nejsou definitivní.; Další krok: Přečíst jméno otce a místo původu přímo v H4; podle věku
+2 CONC  a obce hledat její křest, porovnat rodiče a doložit jejich sňatek.; prameny H3, H4
+1 FAMS @F15165C74@
+0 @I6095E59E@ INDI
+1 NAME Adolf /Haške/
+1 SEX M
+1 NOTE Adolf Haške; 1872–1941; Doloženo v prameni; Rolník ve Vítějevsi č. 31. Rodiče Jan a Terezie.
+1 OCCU rolník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 SOUR @SH2@
+2 PAGE Fotografie náhrobku
+1 SOUR @SH3@
+2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+1 BIRT
+2 DATE 10 DEC 1872
+2 PLAC Vítějeves
+2 NOTE Doloženo v prameni
+2 SOUR @SH3@
+3 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+1 CHR
+2 DATE 10 DEC 1872
+2 PLAC Vítějeves
+2 NOTE Doloženo v prameni
+2 SOUR @SH3@
+3 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+1 DEAT
+2 DATE 18 MAY 1941
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 NOTE Výzkum: Sňatek Adolfa a Františky Svobodové; Rodičovství vyplývá z rodinného dokladu H1; samostatný oddací zápis této dvojice není doložen.; Další krok: Hledat sňatek před narozením mladšího Adolfa (nejpozději 1909) ve
+2 CONC  Vítějevsi a v místě původu Františky. Zapsat rodiče nevěsty a ženicha a původní odkaz.; prameny H1, H2
+1 FAMC @F15165C74@
+2 STAT challenged
+2 NOTE Johann Anton Haschke: Pravděpodobné (Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.); Terezie Meisl: Doloženo v prameni
+1 FAMS @F8A03D003@
+0 @IAD9B514E@ INDI
+1 NAME Františka /Svobodová/
+1 SEX F
+1 NOTE Františka Svobodová; 1878–1946; Rodinný doklad / údaj; Matka mladšího Adolfa. Sňatek je zatím nedoložen samostatnou matrikou.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 SOUR @SH2@
+2 PAGE Fotografie náhrobku
+1 BIRT
+2 DATE 5 NOV 1878
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 DEAT
+2 DATE 26 MAR 1946
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 NOTE Výzkum: Sňatek Adolfa a Františky Svobodové; Rodičovství vyplývá z rodinného dokladu H1; samostatný oddací zápis této dvojice není doložen.; Další krok: Hledat sňatek před narozením mladšího Adolfa (nejpozději 1909) ve
+2 CONC  Vítějevsi a v místě původu Františky. Zapsat rodiče nevěsty a ženicha a původní odkaz.; prameny H1, H2
+1 FAMS @F8A03D003@
+0 @IE70FD073@ INDI
+1 NAME Adolf /Haške/
+1 SEX M
+1 NOTE Adolf Haške; 1905 / 1909–1937; K ověření; Rodný list syna uvádí 11. 5. 1905, náhrobek 11. 5. 1909. Rozpor nelze rozhodnout bez matriky narození.
+1 OCCU rolník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 SOUR @SH2@
+2 PAGE Fotografie náhrobku
+1 BIRT
+2 DATE 11 MAY 1905
+2 PLAC Vítějeves
+2 NOTE K ověření; Preferovaná varianta H1; rok je v rozporu s náhrobkem.
+2 SOUR @SH1@
+3 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 EVEN
+2 TYPE Narození (alternativa z náhrobku)
+2 DATE 11 MAY 1909
+2 NOTE K ověření; Alternativní datum, nikoli druhé narození.
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 DEAT
+2 DATE 20 DEC 1937
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 NOTE Výzkum: Rozpor v datu narození Adolfa Haške; Rodný list syna uvádí 11. 5. 1905 (H1); náhrobek uvádí 11. 5. 1909 (H2). Podle dosavadního hledání jsme zápis v roce 1905 nenašli; to samo nedokazuje rok 1909. Kniha narozených M-17
+2 CONC  7550 končí rokem 1908.; Další krok: Prohledat dostupné snímky FamilySearch nebo již stažené matriky pro Vítějeves (roky 1905 a 1909); ověřit rodiče, číslo domu a úmrtí 20. 12. 1937. Zápis z roku 1909 není ověřen. Pokud
+2 CONC  vhodný snímek není dostupný, úkol odložit.; prameny H1, H2
+1 FAMC @F8A03D003@
+2 NOTE Adolf Haške: Rodinný doklad / údaj; Františka Svobodová: Rodinný doklad / údaj
+1 FAMS @F4E5690FB@
+0 @I7817707B@ INDI
+1 NAME Adolf /Haške/
+1 NAME Adolf /Haška/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Adolf Haške / Haška; 1934–1988; Rodinný doklad / údaj; Syn Adolfa a Marie. Dřívější přepis uvádí změnu příjmení 6. 9. 1974.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 SOUR @SH2@
+2 PAGE Fotografie náhrobku
+1 SOUR @SR2@
+2 PAGE Rodokmen_po_mamince.drawio, Prameny a poznámky, soupis z 26. 12. 2026
+1 SOUR @SR3@
+2 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
+1 BIRT
+2 DATE 31 JAN 1934
+2 PLAC Vítějeves č. 2
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH1@
+3 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 DEAT
+2 DATE 29 JUN 1988
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 EVEN
+2 TYPE Změna příjmení
+2 DATE 6 SEP 1974
+2 NOTE Rodinný doklad / údaj; Haške → Haška; dřívější rodinný přepis.
+2 SOUR @SH1@
+3 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 EVEN
+2 TYPE Možné místo úmrtí
+2 DATE 29 JUN 1988
+2 PLAC Svitavy (nemocnice)
+2 NOTE K ověření; Místo pouze rodinná vzpomínka.
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+2 SOUR @SR2@
+3 PAGE Rodokmen_po_mamince.drawio, Prameny a poznámky, soupis z 26. 12. 2026
+1 BURI
+2 PLAC Vítějeves
+2 NOTE Rodinný doklad / údaj; datum neznámé
+2 SOUR @SR2@
+3 PAGE Rodokmen_po_mamince.drawio, Prameny a poznámky, soupis z 26. 12. 2026
+1 EVEN
+2 TYPE Možný rejstříkový záznam
+2 PLAC Vítějeves č. 31
+2 NOTE K ověření; 1962–1973; Adolf Haška v představenstvu družstva; identitu ověřit.
+2 SOUR @SR3@
+3 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
+1 FAMC @F4E5690FB@
+2 NOTE Adolf Haške: Rodinný doklad / údaj; Marie Ducháčková: Rodinný doklad / údaj
+1 FAMS @FC4170D7E@
+0 @I12D8DEBE@ INDI
+1 NAME Věra /Štěrbová/
+1 NAME Věra /Hašková/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Věra Štěrbová / Hašková; 1940–1993; Rodinný doklad / údaj; Rodinný údaj o původu z Bohuňova. Linie Viléma, Vincence a Fabiána Štěrbových dle soupisu z 28. 12.; vazby čekají na přesné matriční doklady.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Bohuňov / Vítějeves
+1 SOUR @SH2@
+2 PAGE Fotografie náhrobku
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 SOUR @SR2@
+2 PAGE Rodokmen_po_mamince.drawio, Prameny a poznámky, soupis z 26. 12. 2026
+1 SOUR @SR3@
+2 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
+1 SOUR @SR4@
+2 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
+1 BIRT
+2 DATE 10 SEP 1940
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 DEAT
+2 DATE 23 JUL 1993
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+1 EVEN
+2 TYPE Možné místo úmrtí
+2 DATE 23 JUL 1993
+2 PLAC Svitavy (nemocnice)
+2 NOTE K ověření; Místo pouze rodinná vzpomínka.
+2 SOUR @SH2@
+3 PAGE Fotografie náhrobku
+2 SOUR @SR2@
+3 PAGE Rodokmen_po_mamince.drawio, Prameny a poznámky, soupis z 26. 12. 2026
+1 BURI
+2 PLAC Vítějeves
+2 NOTE Rodinný doklad / údaj; datum neznámé
+2 SOUR @SR2@
+3 PAGE Rodokmen_po_mamince.drawio, Prameny a poznámky, soupis z 26. 12. 2026
+1 EVEN
+2 TYPE Možný rejstříkový záznam
+2 PLAC Vítějeves č. 66
+2 NOTE K ověření; 1977–1980; Členka představenstva družstva; rejstřík Jednoty uvádí shodné datum narození, identita neověřena.
+2 SOUR @SR3@
+3 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
+2 SOUR @SR4@
+3 PAGE Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026
+1 NOTE Výzkum: Rodičovská vazba Věry na Viléma Štěrbu; V dějinné linii vycházíme z rodinného soupisu ST1 a náhrobku H2; přesný matriční doklad o rodičích Věry není evidovaný.; Další krok: Ověřit narození Věry 10. 9. 1940
+2 CONC  v příslušné matrice pro Bohuňov, případně ve zpřístupněných rodinných dokladech. Zjistit oba rodiče a dohledat jejich sňatek; rodinné vodítko k oddavkám Štěrby s Annou Dvořákovou 5. 11. 1932 zatím nepřiřazovat, doku
+2 CONC d není doložena totožnost ženicha a mateřství Věry. Respektovat zákonné podmínky přístupu.; prameny ST1, H2
+1 FAMS @FC4170D7E@
+1 FAMC @F3DBCEC2C@
+2 NOTE Vilém Štěrba: Rodinný doklad / údaj
+0 @IBB8B6595@ INDI
+1 NAME Jakub /Ducháček/
+1 SEX M
+1 NOTE Jakub Ducháček; doložen 1776; Doloženo v prameni; Domkář č. 86, otec Daniela, datum narození a sňatku zatím neznámé.
+1 OCCU domkář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD7@
+2 PAGE Snímek 20, strana 35, první zápis 1776 vpravo
+1 FAMS @FB3441999@
+0 @I961E7E5B@ INDI
+1 NAME Marina
+1 SEX F
+1 NOTE Marina (?); doložena 1776; K ověření; Matka Daniela. Čtení křestního jména je nejisté.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD7@
+2 PAGE Snímek 20, strana 35, první zápis 1776 vpravo
+1 NOTE Výzkum: Jméno Danielovy matky (Marina?); Křest Daniela roku 1776 (D7) dokládá matku, ale čtení jejího jména je nejisté. Není zpochybněno samotné rodičovství uvedené v tomto zápisu.; Další krok: Znovu přečíst D7, porovna
+2 CONC t dobové rukopisy a hledat sňatek Jakuba s matkou Daniela před 1776 ve Vítějevsi (13-7530, případně 13-6). Projít křty sourozenců v domě č. 86.; prameny D7, D8
+1 FAMS @FB3441999@
+0 @IB662BD51@ INDI
+1 NAME Matěj /Ducháček/
+1 SEX M
+1 NOTE Matěj Ducháček; doložen 1799; Doloženo v prameni; Domkář č. 66, otec Anny.
+1 OCCU domkář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD6@
+2 PAGE Vítějeves, snímek 24, poslední řádek
+1 FAMS @FB662BD51@
+0 @I94B1D9CC@ INDI
+1 NAME Daniel /Ducháček/
+1 SEX M
+1 NOTE Daniel Ducháček; 1776–před 1840; Doloženo v prameni; Domkář č. 86. Zemřel před 4. 2. 1840.
+1 OCCU domkář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD5@
+2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 SOUR @SD6@
+2 PAGE Vítějeves, snímek 24, poslední řádek
+1 SOUR @SD7@
+2 PAGE Snímek 20, strana 35, první zápis 1776 vpravo
+1 SOUR @SD8@
+2 PAGE M-20 5592, snímek 19
+1 CHR
+2 DATE 2 JAN 1776
+2 PLAC Vítějeves č. 86
+2 NOTE Doloženo v prameni
+2 SOUR @SD7@
+3 PAGE Snímek 20, strana 35, první zápis 1776 vpravo
+1 DEAT
+2 DATE BEF 4 FEB 1840
+2 NOTE Doloženo v prameni; Při sňatku syna už byl zemřelý.
+2 SOUR @SD5@
+3 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 FAMC @FB3441999@
+2 NOTE Jakub Ducháček: Doloženo v prameni; Marina (?): Doloženo v prameni (Nejisté je čtení jména, nikoli existence matky.)
+1 FAMS @FFE5FCCF6@
+0 @I1A86AC75@ INDI
+1 NAME Anna /Ducháčková/
+1 SEX F
+1 NOTE Anna Ducháčková; asi 1774; Doloženo v prameni; Při sňatku asi 25 let, dcera Matěje. Rok narození je odhad.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD6@
+2 PAGE Vítějeves, snímek 24, poslední řádek
+1 SOUR @SD5@
+2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 BIRT
+2 DATE ABT 1774
+2 NOTE Pravděpodobné; Věk při sňatku asi 25 let.
+2 SOUR @SD6@
+3 PAGE Vítějeves, snímek 24, poslední řádek
+1 RESI
+2 DATE 1799
+2 PLAC Vítějeves č. 66
+2 NOTE Doloženo v prameni
+2 SOUR @SD6@
+3 PAGE Vítějeves, snímek 24, poslední řádek
+1 NOTE Výzkum: Přesné narození Anny Ducháčkové; Přibližný rok kolem 1774 je vypočtený z věku 25 let při sňatku 1799. Otec Matěj je v oddacím zápisu D6 uveden.; Další krok: Hledat Annin křest kolem 1774 ve Vítějevsi, zejména 
+2 CONC rodinu Matěje z domu č. 66; z křtu zjistit matku a následně sňatek rodičů.; prameny D5, D6
+1 FAMS @FFE5FCCF6@
+1 FAMC @FB662BD51@
+2 NOTE Matěj Ducháček: Doloženo v prameni
+0 @I78018000@ INDI
+1 NAME František /Kovář/
+1 SEX M
+1 NOTE František Kovář; doložen 1840; Doloženo v prameni; Otec Kateřiny. Číslo domu 72 nebo 74 je nejisté.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD4@
+2 PAGE Vítějeves č. 86, snímek 73, první řádek
+1 SOUR @SD5@
+2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 NOTE Výzkum: Číslo domu Františka Kováře; Číslo 72 nebo 74 v matričním přepisu není spolehlivě přečteno. Otce Kateřiny dokládá sňatek D5.; Další krok: Znovu porovnat zápisy D4 a D5, další křty Kovářových ve Vítějevsi
+2 CONC  a případně mapy M1–M5 pro orientaci (mapa není důkaz vlastnictví).; prameny D4, D5
+1 FAMS @F78018000@
+0 @ID01904AF@ INDI
+1 NAME Jakub /Ducháček/
+1 SEX M
+1 NOTE Jakub Ducháček; asi 1804–1805; Doloženo v prameni; Domkář č. 86. Věk asi 35 let při sňatku 1840; vlastní křest zatím nenalezen.
+1 OCCU domkář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD4@
+2 PAGE Vítějeves č. 86, snímek 73, první řádek
+1 SOUR @SD5@
+2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 BIRT
+2 DATE BET 1804 AND 1805
+2 NOTE Pravděpodobné; Věk při sňatku asi 35 let.
+2 SOUR @SD5@
+3 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 NOTE Výzkum: Křest Jakuba Ducháčka kolem roku 1805; Věk asi 35 let je odvozen ze sňatku 1840 (D5); vlastní křest zatím nebyl nalezen. Rodičovství Daniela a Anny je v D5 uvedené.; Další krok: Projít křty ve Vítějevsi přibližně
+2 CONC  1803–1806, hledat dítě Daniela a Anny z domu č. 86; ověřit datum a shodu s pozdějším oddacím zápisem.; prameny D5, D6
+1 FAMC @FFE5FCCF6@
+2 NOTE Daniel Ducháček: Doloženo v prameni; Anna Ducháčková: Doloženo v prameni
+1 FAMS @FBD445BBC@
+0 @I8C9604F0@ INDI
+1 NAME Kateřina /Kovářová/
+1 SEX F
+1 NOTE Kateřina Kovářová; doložena 1840; Doloženo v prameni; Dcera Františka Kováře.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD4@
+2 PAGE Vítějeves č. 86, snímek 73, první řádek
+1 SOUR @SD5@
+2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 FAMS @FBD445BBC@
+1 FAMC @F78018000@
+2 NOTE František Kovář: Doloženo v prameni
+0 @IFFABA133@ INDI
+1 NAME Josef /Ducháček/
+1 SEX M
+1 NOTE Josef Ducháček; nar. 1847; Doloženo v prameni; Obuvník 1873, čtvrtláník 1876. Datum úmrtí 20. 10. 1938 se zatím nepotvrdilo.
+1 OCCU obuvník / čtvrtláník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD2@
+2 PAGE Vítějeves č. 82, snímek 61, druhý řádek
+1 SOUR @SD3@
+2 PAGE Vítějeves (Heinzendorf), snímek 93, strana 90, první řádek
+1 SOUR @SD4@
+2 PAGE Vítějeves č. 86, snímek 73, první řádek
+1 BIRT
+2 DATE 19 MAR 1847
+2 PLAC Vítějeves č. 86
+2 NOTE Doloženo v prameni
+2 SOUR @SD4@
+3 PAGE Vítějeves č. 86, snímek 73, první řádek
+1 CHR
+2 DATE 19 MAR 1847
+2 PLAC Vítějeves č. 86
+2 NOTE Doloženo v prameni
+2 SOUR @SD4@
+3 PAGE Vítějeves č. 86, snímek 73, první řádek
+1 NOTE Výzkum: Nepotvrzené datum úmrtí Josefa Ducháčka (*1847); Datum 20. 10. 1938 se nepotvrdilo; křest 1847 a vazby v 19. století jsou doložené, ale toto úmrtí ne.; Další krok: Zkontrolovat úmrtní matriky a případné náhrobky s
+2 CONC  ohledem na věk, manželku Veroniku a poslední bydliště; neztotožňovat jej s mladším Josefem (*1876).; prameny D2, D3, D4
+1 FAMC @FBD445BBC@
+2 NOTE Jakub Ducháček: Doloženo v prameni; Kateřina Kovářová: Doloženo v prameni
+1 FAMS @F0CA7464C@
+0 @I15D9A464@ INDI
+1 NAME Veronika /Kovářová/
+1 SEX F
+1 NOTE Veronika Kovářová; nar. 1845; Doloženo v prameni; V oddacím zápisu uvedena jako 28letá, podle data narození jí bylo 27 let.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD2@
+2 PAGE Vítějeves č. 82, snímek 61, druhý řádek
+1 SOUR @SD3@
+2 PAGE Vítějeves (Heinzendorf), snímek 93, strana 90, první řádek
+1 BIRT
+2 DATE 7 OCT 1845
+2 NOTE Doloženo v prameni
+2 SOUR @SD3@
+3 PAGE Vítějeves (Heinzendorf), snímek 93, strana 90, první řádek
+1 NOTE Výzkum: Vlastní křest Veroniky Kovářové; D3 uvádí narození 7. 10. 1845 a věk 28 let, podle data jí bylo při sňatku 27. Přímý křest zatím není evidován.; Další krok: Vyhledat narození kolem 7. 10. 1845 ve Vítějevsi, o
+2 CONC věřit rodiče i datum a porovnat s D3.; prameny D2, D3
+1 FAMS @F0CA7464C@
+0 @I00A9642F@ INDI
+1 NAME Josef /Ducháček/
+1 SEX M
+1 NOTE Josef Ducháček; nar. 1876; Doloženo v prameni; Narozen v domě č. 82. Syn Josefa a Veroniky.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD1@
+2 PAGE Vítějeves, kniha 130-4326, snímek 68, spodní řádek
+1 SOUR @SD2@
+2 PAGE Vítějeves č. 82, snímek 61, druhý řádek
+1 BIRT
+2 DATE 20 MAY 1876
+2 PLAC Vítějeves č. 82
+2 NOTE Doloženo v prameni
+2 SOUR @SD1@
+3 PAGE Vítějeves, kniha 130-4326, snímek 68, spodní řádek
+2 SOUR @SD2@
+3 PAGE Vítějeves č. 82, snímek 61, druhý řádek
+1 CHR
+2 DATE 21 MAY 1876
+2 PLAC Vítějeves č. 82
+2 NOTE Doloženo v prameni
+2 SOUR @SD2@
+3 PAGE Vítějeves č. 82, snímek 61, druhý řádek
+1 FAMC @F0CA7464C@
+2 NOTE Josef Ducháček: Doloženo v prameni; Veronika Kovářová: Doloženo v prameni
+1 FAMS @F67F72BFC@
+0 @I8AA87F28@ INDI
+1 NAME Leopoldina /Janků/
+1 SEX F
+1 NOTE Leopoldina Janků; nar. 1887; Doloženo v prameni; Narození uvádí oddací zápis, vlastní křest zatím není dohledán v tomto soupisu.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SD1@
+2 PAGE Vítějeves, kniha 130-4326, snímek 68, spodní řádek
+1 BIRT
+2 DATE 16 FEB 1887
+2 PLAC Vítějeves č. 14
+2 NOTE Doloženo v prameni; Čp. 14 podle archivního soupisu z 27. 12. 2026.
+2 SOUR @SD1@
+3 PAGE Vítějeves, kniha 130-4326, snímek 68, spodní řádek
+1 NOTE Výzkum: Křest Leopoldiny Janků a její předci; Datum 16. 2. 1887 známe ze sňatku 1907; přímý křest a rodiče zatím v soupisu chybí.; Další krok: Vyhledat v matrice Vítějevsi narození a křest kolem 16. 2. 1887, přepsat rodi
+2 CONC če, dům a případná rodná příjmení; navázat sňatkem jejích rodičů.; prameny D1
+1 FAMS @F67F72BFC@
+0 @I4E528F63@ INDI
+1 NAME Marie /Ducháčková/
+1 SEX F
+1 NOTE Marie Ducháčková; nar. 1910; Rodinný doklad / údaj; Matka Adolfa narozeného 1934. Datum narození dle dřívějšího rodinného přepisu, vlastní křest dosud neověřen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 BIRT
+2 DATE 20 JAN 1910
+2 PLAC Vítějeves č. 2
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SH1@
+3 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 NOTE Výzkum: Rodiče Marie Ducháčkové (*1910); Rodiče Josef a Leopoldina vycházejí z rodinného soupisu; oddací zápis D1 dokládá jejich sňatek roku 1907, nikoli přímo Mariino narození.; Další krok: Najít křest Marie 20. 1. 1910
+2 CONC  ve Vítějevsi, ověřit oba rodiče, domovní číslo a datum. Výsledek porovnat s rodným listem jejího syna (H1).; prameny H1, D1
+1 FAMS @F4E5690FB@
+1 FAMC @F67F72BFC@
+2 NOTE Josef Ducháček: Rodinný doklad / údaj (Rodinný soupis; vlastní křest Marie chybí.); Leopoldina Janků: Rodinný doklad / údaj
+0 @I01A1A68B@ INDI
+1 NAME Adam
+1 SEX M
+1 NOTE Adam; doložen 1769; K ověření; Otec kandidáta Matyáše; příjmení nejisté. Není potvrzeným předkem.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Dlhá Lúka (?)
+1 SOUR @SS8@
+2 PAGE Kvačany, sv. 408, 16. 5. 1769
+1 NOTE Výzkum: Je Matyášův křest 1769 správný?; V křtu ze 16. 5. 1769 (S8) je příjmení čitelné jako Sally či Pally; při sňatku 1797 by kandidát měl téměř 28 let místo uvedených 25. Adam a Sofie nejsou potvrzenými předky.; D
+2 CONC alší krok: Porovnat čtení příjmení v Kvačanech, sv. 408, a hledat další křty Matyášů přibližně 1769–1773 ve stejné oblasti. Teprve po potvrzení totožnosti hledat sňatek Adama a Sofie ve sv. 408 (str. 159–245, od kvě
+2 CONC tna 1769 zpět k roku 1760).; prameny S7, S8
+1 FAMS @F14DE23E6@
+0 @I718D16D6@ INDI
+1 NAME Sofie
+1 SEX F
+1 NOTE Sofie; doložena 1769; K ověření; Matka kandidáta Matyáše, rodné příjmení neznámé.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Dlhá Lúka (?)
+1 SOUR @SS8@
+2 PAGE Kvačany, sv. 408, 16. 5. 1769
+1 NOTE Výzkum: Je Matyášův křest 1769 správný?; V křtu ze 16. 5. 1769 (S8) je příjmení čitelné jako Sally či Pally; při sňatku 1797 by kandidát měl téměř 28 let místo uvedených 25. Adam a Sofie nejsou potvrzenými předky.; D
+2 CONC alší krok: Porovnat čtení příjmení v Kvačanech, sv. 408, a hledat další křty Matyášů přibližně 1769–1773 ve stejné oblasti. Teprve po potvrzení totožnosti hledat sňatek Adama a Sofie ve sv. 408 (str. 159–245, od kvě
+2 CONC tna 1769 zpět k roku 1760).; prameny S7, S8
+1 FAMS @F14DE23E6@
+0 @IF198F7CD@ INDI
+1 NAME Matyáš /Szalay/
+1 NAME Mathias /Szalaj/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Matyáš Szalay; asi 1771–1772; K ověření; Oddací zápis uvádí 25 let. Možný křest 16. 5. 1769, totožnost nejistá.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty
+1 SOUR @SS6@
+2 PAGE Huty, sv. 287, film 004945130
+1 SOUR @SS7@
+2 PAGE Huty, sv. 287, film 004945130
+1 SOUR @SS8@
+2 PAGE Kvačany, sv. 408, 16. 5. 1769
+1 BIRT
+2 DATE BET 1771 AND 1772
+2 NOTE Pravděpodobné; Podle věku při sňatku.
+2 SOUR @SS7@
+3 PAGE Huty, sv. 287, film 004945130
+1 EVEN
+2 TYPE Možný křest kandidáta
+2 DATE 16 MAY 1769
+2 NOTE K ověření; Dlhá Lúka je nejisté čtení; totožnost i příjmení nejisté.
+2 SOUR @SS8@
+3 PAGE Kvačany, sv. 408, 16. 5. 1769
+1 NOTE Výzkum: Je Ján Szalay narozený roku 1800 správný předek?; Oddací zápis 8. 2. 1824 uvádí ženicha ve věku 24 let (S5), kandidát z křtu 26. 12. 1800 (S6) by měl 23 let a měsíc. S7 dokládá sňatek Matyáše a Márie, ne automa
+2 CONC ticky jejich návaznost na našeho Jána.; Další krok: Projít křty Jánů Szalayů v Hutech kolem 1799–1801 (film 004945130), porovnat kmotry, rodiny a úmrtí dětí. Ověřit údaje v oddacím zápisu 1824 a případné dispenzní sp
+2 CONC isy; teprve poté potvrdit rodičovství Matyáše a Márie.; prameny S5, S6, S7
+1 NOTE Výzkum: Je Matyášův křest 1769 správný?; V křtu ze 16. 5. 1769 (S8) je příjmení čitelné jako Sally či Pally; při sňatku 1797 by kandidát měl téměř 28 let místo uvedených 25. Adam a Sofie nejsou potvrzenými předky.; D
+2 CONC alší krok: Porovnat čtení příjmení v Kvačanech, sv. 408, a hledat další křty Matyášů přibližně 1769–1773 ve stejné oblasti. Teprve po potvrzení totožnosti hledat sňatek Adama a Sofie ve sv. 408 (str. 159–245, od kvě
+2 CONC tna 1769 zpět k roku 1760).; prameny S7, S8
+1 FAMS @FFE620984@
+1 FAMC @F14DE23E6@
+2 STAT challenged
+2 NOTE Adam: K ověření; Sofie: K ověření
+0 @I56E55A8E@ INDI
+1 NAME Mária /Viparina/
+1 NAME Mária /Viperina/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Mária Viparina; asi 1775–1776; K ověření; Také Viperina. Sňatek doložen, příslušnost k přímé rodové větvi závisí na ověření Jána.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty
+1 SOUR @SS6@
+2 PAGE Huty, sv. 287, film 004945130
+1 SOUR @SS7@
+2 PAGE Huty, sv. 287, film 004945130
+1 BIRT
+2 DATE BET 1775 AND 1776
+2 NOTE Pravděpodobné; Podle věku při sňatku.
+2 SOUR @SS7@
+3 PAGE Huty, sv. 287, film 004945130
+1 NOTE Výzkum: Je Ján Szalay narozený roku 1800 správný předek?; Oddací zápis 8. 2. 1824 uvádí ženicha ve věku 24 let (S5), kandidát z křtu 26. 12. 1800 (S6) by měl 23 let a měsíc. S7 dokládá sňatek Matyáše a Márie, ne automa
+2 CONC ticky jejich návaznost na našeho Jána.; Další krok: Projít křty Jánů Szalayů v Hutech kolem 1799–1801 (film 004945130), porovnat kmotry, rodiny a úmrtí dětí. Ověřit údaje v oddacím zápisu 1824 a případné dispenzní sp
+2 CONC isy; teprve poté potvrdit rodičovství Matyáše a Márie.; prameny S5, S6, S7
+1 FAMS @FFE620984@
+0 @I5DFD045B@ INDI
+1 NAME Ján /Szalay/
+1 NAME János /Szalay/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Joannes /Szalay/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Ján Szalay; asi 1799–1800; Pravděpodobné; Sňatek z roku 1824 je doložen; možný křest 26. 12. 1800 není definitivně přiřazen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty
+1 SOUR @SS2@
+2 PAGE Huty, sv. 288, film 004945130
+1 SOUR @SS5@
+2 PAGE Huty, sv. 287, film 004945130
+1 SOUR @SS6@
+2 PAGE Huty, sv. 287, film 004945130
+1 BIRT
+2 DATE BET 1799 AND 1800
+2 NOTE Pravděpodobné; Podle věku při sňatku.
+2 SOUR @SS5@
+3 PAGE Huty, sv. 287, film 004945130
+1 EVEN
+2 TYPE Možný křest kandidáta
+2 DATE 26 DEC 1800
+2 PLAC Huty
+2 NOTE K ověření; Totožnost s ženichem 1824 není jistá.
+2 SOUR @SS6@
+3 PAGE Huty, sv. 287, film 004945130
+1 NOTE Výzkum: Je Ján Szalay narozený roku 1800 správný předek?; Oddací zápis 8. 2. 1824 uvádí ženicha ve věku 24 let (S5), kandidát z křtu 26. 12. 1800 (S6) by měl 23 let a měsíc. S7 dokládá sňatek Matyáše a Márie, ne automa
+2 CONC ticky jejich návaznost na našeho Jána.; Další krok: Projít křty Jánů Szalayů v Hutech kolem 1799–1801 (film 004945130), porovnat kmotry, rodiny a úmrtí dětí. Ověřit údaje v oddacím zápisu 1824 a případné dispenzní sp
+2 CONC isy; teprve poté potvrdit rodičovství Matyáše a Márie.; prameny S5, S6, S7
+1 NOTE Výzkum: Křest Petra Salaje a rodiče Ján a Mária; Křest 19. 3. 1845 (S2) dobře odpovídá 26letému ženichovi roku 1871 (S1); křestní zápis uvádí Jána a Márii Piszon. Totožnost s Petrem, otcem Tomáše (S3), je pravděpodobná
+2 CONC , ne definitivní.; Další krok: Porovnat další křty, sňatky a úmrtí Petrů/Péterů Szalayů v Hutech, domovní čísla 64 a 59, povolání a příbuzné. Ověřit rodiče v dalších záznamech téže osoby a křest Márie Piszonyov
+2 CONC é kolem 1805–1806.; prameny S1, S2, S3, S5
+1 NOTE Výzkum: Možný syn Paul Jána Szalaye a Márie Piszonyové; WikiTree S9 uvádí Paula jako možného syna Jána a Márie. Jde o sekundární vodítko bez ověřeného matričního záznamu.; Další krok: Vyhledat Paulův křest v Hutech, 
+2 CONC porovnat rodiče, dům a kmotry s S2. Nezařazovat jako jistého příbuzného před ověřením.; prameny S2, S9
+1 FAMC @FFE620984@
+2 STAT challenged
+2 NOTE Matyáš Szalay: K ověření; Mária Viparina: K ověření
+1 FAMS @F7F8C9CEA@
+0 @I66BDB64A@ INDI
+1 NAME Mária /Piszonyová/
+1 NAME Mária /Piszon/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Mária Piszonyová; asi 1805–1806; Pravděpodobné; V křtu Petra jako Mária Piszon. Její sňatek je doložen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty
+1 SOUR @SS2@
+2 PAGE Huty, sv. 288, film 004945130
+1 SOUR @SS5@
+2 PAGE Huty, sv. 287, film 004945130
+1 BIRT
+2 DATE BET 1805 AND 1806
+2 NOTE Pravděpodobné; Podle věku při sňatku.
+2 SOUR @SS5@
+3 PAGE Huty, sv. 287, film 004945130
+1 NOTE Výzkum: Křest Petra Salaje a rodiče Ján a Mária; Křest 19. 3. 1845 (S2) dobře odpovídá 26letému ženichovi roku 1871 (S1); křestní zápis uvádí Jána a Márii Piszon. Totožnost s Petrem, otcem Tomáše (S3), je pravděpodobná
+2 CONC , ne definitivní.; Další krok: Porovnat další křty, sňatky a úmrtí Petrů/Péterů Szalayů v Hutech, domovní čísla 64 a 59, povolání a příbuzné. Ověřit rodiče v dalších záznamech téže osoby a křest Márie Piszonyov
+2 CONC é kolem 1805–1806.; prameny S1, S2, S3, S5
+1 NOTE Výzkum: Možný syn Paul Jána Szalaye a Márie Piszonyové; WikiTree S9 uvádí Paula jako možného syna Jána a Márie. Jde o sekundární vodítko bez ověřeného matričního záznamu.; Další krok: Vyhledat Paulův křest v Hutech, 
+2 CONC porovnat rodiče, dům a kmotry s S2. Nezařazovat jako jistého příbuzného před ověřením.; prameny S2, S9
+1 FAMS @F7F8C9CEA@
+0 @IFD356A92@ INDI
+1 NAME Petr /Salaj/
+1 NAME Petrus /Szalay/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Péter /Szalay/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Petr Salaj; křest 1845; Pravděpodobné; Petrus / Péter Szalay. Sklenář, při sňatku bydlel v Hutech č. 64. Křest 1845 je velmi pravděpodobně jeho. Možní další potomci jsou uvedeni u pramene S9.
+1 OCCU sklenář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty
+1 SOUR @SS1@
+2 PAGE Huty, sv. 288, film 004945131, zápis č. 4
+1 SOUR @SS2@
+2 PAGE Huty, sv. 288, film 004945130
+1 SOUR @SS3@
+2 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+1 SOUR @SS9@
+2 PAGE Péter Szalay, profil Szalay-13, srovnání v soupisu z 26. 12. 2026
+1 SOUR @SS10@
+2 PAGE Odkaz ze staršího soupisu Rodokmen_po_mamince.drawio, údaj 21. 3. 1890
+1 BIRT
+2 DATE BET 1844 AND 1845
+2 NOTE Pravděpodobné; Věk 26 let při sňatku. Křest S2 je pouze velmi pravděpodobně jeho.
+2 SOUR @SS1@
+3 PAGE Huty, sv. 288, film 004945131, zápis č. 4
+1 CHR
+2 DATE 19 MAR 1845
+2 PLAC Huty
+2 NOTE Pravděpodobné
+2 SOUR @SS2@
+3 PAGE Huty, sv. 288, film 004945130
+1 RESI
+2 DATE 1871
+2 PLAC Huty č. 64
+2 NOTE Doloženo v prameni
+2 SOUR @SS1@
+3 PAGE Huty, sv. 288, film 004945131, zápis č. 4
+1 NOTE Výzkum: Křest Petra Salaje a rodiče Ján a Mária; Křest 19. 3. 1845 (S2) dobře odpovídá 26letému ženichovi roku 1871 (S1); křestní zápis uvádí Jána a Márii Piszon. Totožnost s Petrem, otcem Tomáše (S3), je pravděpodobná
+2 CONC , ne definitivní.; Další krok: Porovnat další křty, sňatky a úmrtí Petrů/Péterů Szalayů v Hutech, domovní čísla 64 a 59, povolání a příbuzné. Ověřit rodiče v dalších záznamech téže osoby a křest Márie Piszonyov
+2 CONC é kolem 1805–1806.; prameny S1, S2, S3, S5
+1 NOTE Výzkum: Děti Petra Salaje a sourozenci Tomáše; WikiTree S9 uvádí možné sourozence Tomáše. Jde o sekundární vodítka bez ověřených matričních záznamů.; Další krok: Vyhledat jednotlivé křty v Hutech, porovnat rodiče, d
+2 CONC ům a kmotry s S3; zkontrolovat, zda Josephzus a Josephus nejsou duplicitní záznamy. Nezařazovat jako jisté příbuzné před ověřením.; prameny S3, S9
+1 FAMC @F7F8C9CEA@
+2 STAT challenged
+2 NOTE Ján Szalay: Pravděpodobné; Mária Piszonyová: Pravděpodobné
+1 FAMS @F18568DC7@
+0 @I0A634582@ INDI
+1 NAME Veronika /Kuraňová/
+1 NAME Veronica /Kurany/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Veronica /Kuran/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Veronika Kuraňová; asi 1853–1854; Doloženo v prameni; Veronica Kurany / Kuran. Při sňatku 1871 jí bylo 17 let, bydliště Malé Borové č. 24. Vlastní křest hledáme ve sv. 288, str. 1–159.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Malé Borové
+1 SOUR @SS1@
+2 PAGE Huty, sv. 288, film 004945131, zápis č. 4
+1 SOUR @SS3@
+2 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+1 BIRT
+2 DATE BET 1853 AND 1854
+2 NOTE Pravděpodobné; Podle věku při sňatku.
+2 SOUR @SS1@
+3 PAGE Huty, sv. 288, film 004945131, zápis č. 4
+1 RESI
+2 DATE 1871
+2 PLAC Malé Borové č. 24
+2 NOTE Doloženo v prameni
+2 SOUR @SS1@
+3 PAGE Huty, sv. 288, film 004945131, zápis č. 4
+1 NOTE Výzkum: Rodiče Veroniky Kuraňové; Věk 17 let a bydliště Malé Borové č. 24 známe ze sňatku S1; vlastní křest a rodiče zatím chybí.; Další krok: Ve svazku 288 (str. 1–159) hledat křest kolem 1853–1854 podle variant Kura
+2 CONC ny/Kuran a domu č. 24. Doplnit rodiče a jejich sňatek.; prameny S1, S3
+1 FAMS @F18568DC7@
+0 @ID2CE0FB5@ INDI
+1 NAME Ján /Gazda/
+1 NAME Joannes /Gazda/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Ján Gazda; doložen 1864; Pravděpodobné; Joannes Gazda, otec Michala narozeného 2. 10. 1864. Shoda domu a věku v G2 a G3 silně podporuje návaznost na přímou větev. Narození a úmrtí neznámé.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty č. 87
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SG3@
+2 PAGE Huty, DGS 004945131, item 1, snímek 32/175, zápis č. 38
+1 NOTE Výzkum: Návaznost na rodiče Michala Gazdy a Anny Vahanové; G2 uvádí Michala, vdovce, 27 let, Huty č. 87, a Annu, 22 let, Huty č. 91. G3 dokládá Michalův křest 2. 10. 1864 v č. 87, G4 Annu 31. 1. 1870 v č. 91. G5 dokládá star
+2 CONC ší Annu 1868 se stejnými rodiči a adresou. G6 uvádí úmrtí stejnojmenné Anny v č. 91 dne 19. 2. 1869, podporuje tedy rozlišení s mladší Annou. Čtyři rodiče jsou velmi pravděpodobní, nikoli definitivně doloženi přímo ve 
+2 CONC sňatku.; Další krok: Ověřit věk v G6 a dohledat první sňatek Michala a úmrtí jeho první manželky. Orientačně prohlédnuty oddací snímky 89–95 (1860–1868), cílové dvojice dosud nepotvrzeny. Hledat sňatky a křty obou ro
+2 CONC dičovských dvojic i jejich úmrtí. Nepřidávat další jmenovce bez ověření.; prameny G1, G2, G3, G4, G5, G6
+1 FAMS @FAD958D53@
+0 @I5399F159@ INDI
+1 NAME Zuzana /Hlavajcsiková/
+1 NAME Susanna /Hlavajcsik/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Zuzana Hlavajcsiková; doložena 1864; Pravděpodobné; Susanna Hlavajcsik, matka Michala 1864. Příjmení uvedeno v originálu a indexu; přesná slovenská podoba a životní data zatím neověřeny.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty č. 87
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SG3@
+2 PAGE Huty, DGS 004945131, item 1, snímek 32/175, zápis č. 38
+1 NOTE Výzkum: Návaznost na rodiče Michala Gazdy a Anny Vahanové; G2 uvádí Michala, vdovce, 27 let, Huty č. 87, a Annu, 22 let, Huty č. 91. G3 dokládá Michalův křest 2. 10. 1864 v č. 87, G4 Annu 31. 1. 1870 v č. 91. G5 dokládá star
+2 CONC ší Annu 1868 se stejnými rodiči a adresou. G6 uvádí úmrtí stejnojmenné Anny v č. 91 dne 19. 2. 1869, podporuje tedy rozlišení s mladší Annou. Čtyři rodiče jsou velmi pravděpodobní, nikoli definitivně doloženi přímo ve 
+2 CONC sňatku.; Další krok: Ověřit věk v G6 a dohledat první sňatek Michala a úmrtí jeho první manželky. Orientačně prohlédnuty oddací snímky 89–95 (1860–1868), cílové dvojice dosud nepotvrzeny. Hledat sňatky a křty obou ro
+2 CONC dičovských dvojic i jejich úmrtí. Nepřidávat další jmenovce bez ověření.; prameny G1, G2, G3, G4, G5, G6
+1 FAMS @FAD958D53@
+0 @I7025FBA3@ INDI
+1 NAME Jozef /Vahan/
+1 NAME Josephus /Vahan/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Jozef Vahan; doložen 1868; Pravděpodobné; Josephus Vahan, otec Anny 1868 i Anny 1870, obě č. 91. Shoda domu a věku nevěsty G2 a úmrtí starší Anny v č. 91 roku 1869 (G6) silně podporují rodičovství. Narození a úmrtí neznám
+2 CONC é.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty č. 91
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SG4@
+2 PAGE Huty, DGS 004945131, snímek 43/282, zápis č. 8
+1 SOUR @SG5@
+2 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
+1 SOUR @SG6@
+2 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 NOTE Výzkum: Návaznost na rodiče Michala Gazdy a Anny Vahanové; G2 uvádí Michala, vdovce, 27 let, Huty č. 87, a Annu, 22 let, Huty č. 91. G3 dokládá Michalův křest 2. 10. 1864 v č. 87, G4 Annu 31. 1. 1870 v č. 91. G5 dokládá star
+2 CONC ší Annu 1868 se stejnými rodiči a adresou. G6 uvádí úmrtí stejnojmenné Anny v č. 91 dne 19. 2. 1869, podporuje tedy rozlišení s mladší Annou. Čtyři rodiče jsou velmi pravděpodobní, nikoli definitivně doloženi přímo ve 
+2 CONC sňatku.; Další krok: Ověřit věk v G6 a dohledat první sňatek Michala a úmrtí jeho první manželky. Orientačně prohlédnuty oddací snímky 89–95 (1860–1868), cílové dvojice dosud nepotvrzeny. Hledat sňatky a křty obou ro
+2 CONC dičovských dvojic i jejich úmrtí. Nepřidávat další jmenovce bez ověření.; prameny G1, G2, G3, G4, G5, G6
+1 FAMS @FFCF9925D@
+0 @I2D7993E1@ INDI
+1 NAME Johanna /Shottová/
+1 NAME Johanna /Shott/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Johanna /Sholth/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Johanna /Schott/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Johanna Shottová; doložena 1868; Pravděpodobné; Johanna Shott / Sholth, matka Anny 1868 i 1870, v obou zápisech manželka Josepha Vahana. Úmrtní záznam starší Anny v č. 91 (G6) podporuje rozlišení dcer. Rodný tvar jména a živ
+2 CONC otní data ověřit.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty č. 91
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SG4@
+2 PAGE Huty, DGS 004945131, snímek 43/282, zápis č. 8
+1 SOUR @SG5@
+2 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
+1 SOUR @SG6@
+2 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 NOTE Výzkum: Návaznost na rodiče Michala Gazdy a Anny Vahanové; G2 uvádí Michala, vdovce, 27 let, Huty č. 87, a Annu, 22 let, Huty č. 91. G3 dokládá Michalův křest 2. 10. 1864 v č. 87, G4 Annu 31. 1. 1870 v č. 91. G5 dokládá star
+2 CONC ší Annu 1868 se stejnými rodiči a adresou. G6 uvádí úmrtí stejnojmenné Anny v č. 91 dne 19. 2. 1869, podporuje tedy rozlišení s mladší Annou. Čtyři rodiče jsou velmi pravděpodobní, nikoli definitivně doloženi přímo ve 
+2 CONC sňatku.; Další krok: Ověřit věk v G6 a dohledat první sňatek Michala a úmrtí jeho první manželky. Orientačně prohlédnuty oddací snímky 89–95 (1860–1868), cílové dvojice dosud nepotvrzeny. Hledat sňatky a křty obou ro
+2 CONC dičovských dvojic i jejich úmrtí. Nepřidávat další jmenovce bez ověření.; prameny G1, G2, G3, G4, G5, G6
+1 FAMS @FFCF9925D@
+0 @I58FCAFD1@ INDI
+1 NAME Michal /Gazda/
+1 NAME Michael /Gazda/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Michal /Jakda/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Michal Gazda; asi 1864; Doloženo v prameni; Michael Gazda, při sňatku 1892 vdovec, 27 let, č. 87. Křest 2. 10. 1864 v témže domě a shodný věk představují silné potvrzení totožnosti. První sňatek a úmrtí zatím neověřeny.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty č. 87
+1 SOUR @SG1@
+2 PAGE Huty, DGS 004945131, item 2, snímek 44/58, zápis č. 4 roku 1894
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SG3@
+2 PAGE Huty, DGS 004945131, item 1, snímek 32/175, zápis č. 38
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 BIRT
+2 DATE 2 OCT 1864
+2 PLAC Huty č. 87
+2 NOTE Pravděpodobné
+2 SOUR @SG2@
+3 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+2 SOUR @SG3@
+3 PAGE Huty, DGS 004945131, item 1, snímek 32/175, zápis č. 38
+1 CHR
+2 DATE 2 OCT 1864
+2 PLAC Huty č. 87
+2 NOTE Pravděpodobné
+2 SOUR @SG2@
+3 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+2 SOUR @SG3@
+3 PAGE Huty, DGS 004945131, item 1, snímek 32/175, zápis č. 38
+1 NOTE Výzkum: Návaznost na rodiče Michala Gazdy a Anny Vahanové; G2 uvádí Michala, vdovce, 27 let, Huty č. 87, a Annu, 22 let, Huty č. 91. G3 dokládá Michalův křest 2. 10. 1864 v č. 87, G4 Annu 31. 1. 1870 v č. 91. G5 dokládá star
+2 CONC ší Annu 1868 se stejnými rodiči a adresou. G6 uvádí úmrtí stejnojmenné Anny v č. 91 dne 19. 2. 1869, podporuje tedy rozlišení s mladší Annou. Čtyři rodiče jsou velmi pravděpodobní, nikoli definitivně doloženi přímo ve 
+2 CONC sňatku.; Další krok: Ověřit věk v G6 a dohledat první sňatek Michala a úmrtí jeho první manželky. Orientačně prohlédnuty oddací snímky 89–95 (1860–1868), cílové dvojice dosud nepotvrzeny. Hledat sňatky a křty obou ro
+2 CONC dičovských dvojic i jejich úmrtí. Nepřidávat další jmenovce bez ověření.; prameny G1, G2, G3, G4, G5, G6
+1 FAMS @FDFE34CA8@
+1 FAMC @FAD958D53@
+2 STAT challenged
+2 NOTE Ján Gazda: Pravděpodobné; Zuzana Hlavajcsiková: Pravděpodobné
+0 @I896E89E4@ INDI
+1 NAME Anna /Vahanová/
+1 NAME Anna /Vahan/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Anna /Vakano/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Anna Vahanová; asi 1870; Doloženo v prameni; Anna Vahan, při sňatku 22 let, č. 91. Křest 31. 1. 1870 v témže domě silně odpovídá věku a adrese. Starší stejnojmenná dcera z roku 1868 velmi pravděpodobně zemřela 19. 2. 1869 
+2 CONC ve stejném domě (G6). Úmrtí nevěsty neznámé.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty č. 91
+1 SOUR @SG1@
+2 PAGE Huty, DGS 004945131, item 2, snímek 44/58, zápis č. 4 roku 1894
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SG4@
+2 PAGE Huty, DGS 004945131, snímek 43/282, zápis č. 8
+1 SOUR @SG5@
+2 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
+1 SOUR @SG6@
+2 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 BIRT
+2 DATE 31 JAN 1870
+2 PLAC Huty č. 91
+2 NOTE Pravděpodobné
+2 SOUR @SG2@
+3 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+2 SOUR @SG4@
+3 PAGE Huty, DGS 004945131, snímek 43/282, zápis č. 8
+2 SOUR @SG6@
+3 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 CHR
+2 DATE 31 JAN 1870
+2 PLAC Huty č. 91
+2 NOTE Pravděpodobné
+2 SOUR @SG2@
+3 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+2 SOUR @SG4@
+3 PAGE Huty, DGS 004945131, snímek 43/282, zápis č. 8
+2 SOUR @SG6@
+3 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 NOTE Výzkum: Návaznost na rodiče Michala Gazdy a Anny Vahanové; G2 uvádí Michala, vdovce, 27 let, Huty č. 87, a Annu, 22 let, Huty č. 91. G3 dokládá Michalův křest 2. 10. 1864 v č. 87, G4 Annu 31. 1. 1870 v č. 91. G5 dokládá star
+2 CONC ší Annu 1868 se stejnými rodiči a adresou. G6 uvádí úmrtí stejnojmenné Anny v č. 91 dne 19. 2. 1869, podporuje tedy rozlišení s mladší Annou. Čtyři rodiče jsou velmi pravděpodobní, nikoli definitivně doloženi přímo ve 
+2 CONC sňatku.; Další krok: Ověřit věk v G6 a dohledat první sňatek Michala a úmrtí jeho první manželky. Orientačně prohlédnuty oddací snímky 89–95 (1860–1868), cílové dvojice dosud nepotvrzeny. Hledat sňatky a křty obou ro
+2 CONC dičovských dvojic i jejich úmrtí. Nepřidávat další jmenovce bez ověření.; prameny G1, G2, G3, G4, G5, G6
+1 FAMS @FDFE34CA8@
+1 FAMC @FFCF9925D@
+2 STAT challenged
+2 NOTE Jozef Vahan: Pravděpodobné; Johanna Shottová: Pravděpodobné
+0 @I7C5EDE62@ INDI
+1 NAME Tomáš /Salaj/
+1 NAME Thomas /Szalay/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Tomáš Salaj; nar. 1894; Doloženo v prameni; Sklenář ve Slatinicích, narozen v Hutech čp. 59. Křestní přípis uvádí sňatek s vdovou Annou 1923 (patrně Fuzia). Možné sourozence podle WikiTree je nutno ověřit v matrikách.
+1 OCCU sklenář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty / Slatinice
+1 SOUR @SS3@
+2 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 SOUR @SS9@
+2 PAGE Péter Szalay, profil Szalay-13, srovnání v soupisu z 26. 12. 2026
+1 SOUR @SS10@
+2 PAGE Odkaz ze staršího soupisu Rodokmen_po_mamince.drawio, údaj 21. 3. 1890
+1 BIRT
+2 DATE 21 DEC 1894
+2 PLAC Huty č. 59
+2 NOTE Doloženo v prameni
+2 SOUR @SS3@
+3 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 CHR
+2 DATE 23 DEC 1894
+2 PLAC Huty č. 59
+2 NOTE Doloženo v prameni
+2 SOUR @SS3@
+3 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+1 NOTE Výzkum: Děti Petra Salaje a sourozenci Tomáše; WikiTree S9 uvádí možné sourozence Tomáše. Jde o sekundární vodítka bez ověřených matričních záznamů.; Další krok: Vyhledat jednotlivé křty v Hutech, porovnat rodiče, d
+2 CONC ům a kmotry s S3; zkontrolovat, zda Josephzus a Josephus nejsou duplicitní záznamy. Nezařazovat jako jisté příbuzné před ověřením.; prameny S3, S9
+1 FAMC @F18568DC7@
+2 NOTE Petr Salaj: Doloženo v prameni; Veronika Kuraňová: Doloženo v prameni
+1 FAMS @F269F939F@
+0 @IDCDA1714@ INDI
+1 NAME Anna /Gazdová/
+1 NAME Anna /Gazda/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Anna /Gyzdová/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Anna /Salajová/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Anna Gazdová; nar. 1894; Doloženo v prameni; Narozena 6. 2. 1894, pokřtěna 7. 2. 1894 v Hutech; rodiče Michal Gazda a Anna Vahan. Přesné datum narození se shoduje s rodinnými doklady z roku 1956 (Gyzdová, Jakda, Vakano…); původn
+2 CONC í křestní zápis upřesňuje pravopis. Totožnost s vdovou z přípisu 1923 zbývá doložit. Úmrtí neznámé.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty
+1 SOUR @SG1@
+2 PAGE Huty, DGS 004945131, item 2, snímek 44/58, zápis č. 4 roku 1894
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SS3@
+2 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 BIRT
+2 DATE 6 FEB 1894
+2 PLAC Huty
+2 NOTE Doloženo v prameni
+2 SOUR @SG1@
+3 PAGE Huty, DGS 004945131, item 2, snímek 44/58, zápis č. 4 roku 1894
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 CHR
+2 DATE 7 FEB 1894
+2 PLAC Huty
+2 NOTE Doloženo v prameni
+2 SOUR @SG1@
+3 PAGE Huty, DGS 004945131, item 2, snímek 44/58, zápis č. 4 roku 1894
+1 EVEN
+2 TYPE Rodinný doklad uvádí povolání
+2 DATE 1930
+2 NOTE Rodinný doklad / údaj; V domácnosti.
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE Výzkum: Totožnost Anny Gyzdové / Gazdové a vdovy ze sňatku 1923; Křestní přípis S3 uvádí sňatek s vdovou Annou, patrně Fuzia. Rodinný oddací list S4 uvádí rozenou Gyzdovou; G1 potvrzuje rodné příjmení Gazda. Není jisté
+2 CONC , zda jde o stejnou ženu ani zda je datum 15. 5. 1923 správně přiřazené.; Další krok: Najít originál oddacího zápisu 15. 5. 1923 v Hutech (ne pouze přípis), zjistit Annino rodné příjmení, místo narození, rodiče a jméno 
+2 CONC zemřelého manžela. Hledat její první sňatek a jeho úmrtí.; prameny G1, S3, S4
+1 FAMS @F269F939F@
+1 FAMC @FDFE34CA8@
+2 NOTE Michal Gazda: Doloženo v prameni; Anna Vahanová: Doloženo v prameni
+0 @IE24D6831@ INDI
+1 NAME Marie /Salajová/
+1 NAME Marie /Kučerová/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX F
+1 NOTE Marie Kučerová, roz. Salajová; 1930–2012; Rodinný doklad / údaj; Dcera Tomáše a Anny, zdravotní sestra. Rodný list: Slatinice, sv. V, roč. 1930, str. 117, č. 4, vydán 24. 11. 1956. Sňatek v Lutíně, sv. 1, roč. 1956, str. 69
+2 CONC , č. 21. Úmrtní zápis Brněnec, sv. 1, roč. 2012, str. 21, č. 3.
+1 OCCU zdravotní sestra
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Slatinice / Rozhraní
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 BIRT
+2 DATE 28 MAY 1930
+2 PLAC Slatinice
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 DEAT
+2 DATE 13 OCT 2012
+2 PLAC Rozhraní č. 51
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 RESI
+2 DATE 1956
+2 PLAC Svitavy, Kolárova ulice
+2 NOTE Rodinný doklad / údaj; Číslo domu pravděpodobně 7, neověřeno.
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 RESI
+2 DATE 2012
+2 PLAC Rozhraní č. 51
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 FAMC @F269F939F@
+2 NOTE Tomáš Salaj: Rodinný doklad / údaj; Anna Gazdová: Rodinný doklad / údaj
+1 FAMS @F1A58F762@
+0 @I19CFB07A@ INDI
+1 NAME Josef /Kučera/
+1 SEX M
+1 NOTE Josef Kučera; asi 1869–1870; Doloženo v prameni; V roce 1930 uveden jako zemědělský dělník v Sulkovci čp. 15. Tkadlec ze Svitávky, 26 let při sňatku 1896. Syn Václava Kučery a Františky Kinclové, otec Františka 1906.
+1 OCCU tkadlec
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Svitávka / Sulkovec
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 BIRT
+2 DATE BET 1869 AND 1870
+2 NOTE Pravděpodobné; Podle věku při sňatku.
+2 SOUR @SK2@
+3 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 RESI
+2 DATE 1930
+2 PLAC Sulkovec č. 15
+2 NOTE Doloženo v prameni
+2 SOUR @SK1@
+3 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 NOTE Výzkum: Návaznost Josefa Kučery na Václava a Františku; Josefův sňatek 1896 (K2) uvádí zemřelého Václava a Františku Kinclovou. Jména se shodují s párem ze sňatku 1868 (K3), vlastní křest Josefa zatím chybí.; Další kro
+2 CONC k: Hledat Josefův křest kolem 1869–1870 ve Svitávce, Rybném a podle bydliště rodičů. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3
+1 NOTE Výzkum: Originál sňatku Josefa Kučery a Josefy Krčilové (1896); K2 má signaturu a snímek, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat originál K2 (Sulkovec 16268, snímek 32, 1896); uložit přesnou signa
+2 CONC turu, permalink a čitelné výřezy.; prameny K2
+1 FAMS @F14550A0A@
+1 FAMC @F3D2CBE75@
+2 STAT challenged
+2 NOTE Václav Kučera: Pravděpodobné (Shoda rodičů ve sňatcích 1868 a 1896; křest Josefa ještě hledáme.); Františka Kinclová: Pravděpodobné
+0 @I62D2BCFF@ INDI
+1 NAME Václav /Peterka/
+1 SEX M
+1 NOTE Václav Peterka; doložen 1930; Doloženo v prameni; V oddacím zápisu dcery Josefy uveden jako domkář v Hlásnici čp. 22.
+1 OCCU domkář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Hlásnice
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 SOUR @SK4@
+2 PAGE Svojanov, kniha 7470, str. 135; dřívější soupis Rodokmen_po_mamince.drawio
+1 FAMS @FEC30AE15@
+0 @I02A598F1@ INDI
+1 NAME Marie /Peterková/
+1 SEX F
+1 NOTE Marie Peterková, roz. Peterková; doložena 1930; Doloženo v prameni; Matka Josefy. Oddací zápis dcery přímo uvádí rodné příjmení Peterková a původ z Hlásnice čp. 14. Alternativní starší index K4 uváděl jinou Marii; nelz
+2 CONC e ztotožnit.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Hlásnice
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 SOUR @SK4@
+2 PAGE Svojanov, kniha 7470, str. 135; dřívější soupis Rodokmen_po_mamince.drawio
+1 FAMS @FEC30AE15@
+0 @I5EC4FACD@ INDI
+1 NAME František /Kučera/
+1 SEX M
+1 NOTE František Kučera; nar. 1906; Doloženo v prameni; Narozen v Sulkovci č. 22. Při sňatku 29. 4. 1930 obuvnický pomocník, bydliště Sulkovec č. 15; později dělník. Otec Františka narozeného 1932.
+1 OCCU obuvnický pomocník / dělník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sulkovec
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 BIRT
+2 DATE 2 MAR 1906
+2 PLAC Sulkovec čp. 22
+2 NOTE Doloženo v prameni
+2 SOUR @SK1@
+3 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 RESI
+2 DATE 1930
+2 PLAC Sulkovec č. 15
+2 NOTE Doloženo v prameni
+2 SOUR @SK1@
+3 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 NOTE Výzkum: Originál sňatku Františka Kučery a Josefy Peterkové (1930); K1 má signaturu a snímek, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat originál K1 (Svojanov 8211, snímek 86, 1930); uložit přesnou si
+2 CONC gnaturu, permalink a čitelné výřezy.; prameny K1
+1 FAMS @F7CB28AE9@
+1 FAMC @F14550A0A@
+2 NOTE Josef Kučera: Doloženo v prameni; Josefa Krčilová: Doloženo v prameni
+0 @ID6832BEB@ INDI
+1 NAME Josefa /Peterková/
+1 SEX F
+1 NOTE Josefa Peterková; nar. 1907; Doloženo v prameni; Při sňatku bydlela v Hlásnici čp. 22. Poznámka k narození odkazuje na fol. 108. Matka Františka narozeného 1932.
+1 OCCU dělnice ve tkalcovské továrně
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Hlásnice
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 BIRT
+2 DATE 26 JAN 1907
+2 PLAC Hlásnice čp. 22
+2 NOTE Doloženo v prameni
+2 SOUR @SK1@
+3 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 NOTE Výzkum: Rodiče Josefy Peterkové (*1907); K1 uvádí Josefu z Hlásnice č. 22 a otce Václava podle indexu. Vlastní křest Josefy a rodičovská vazba v originále zatím nejsou ověřeny.; Další krok: Najít úplný oddací zápis 29.
+2 CONC  4. 1930 (Svojanov 8211, snímek 86) a narození kolem 1907 v Hlásnici č. 22. Ověřit otce i matku a rozšířit větev sňatkem rodičů.; prameny K1, S4
+1 NOTE Výzkum: Originál sňatku Františka Kučery a Josefy Peterkové (1930); K1 má signaturu a snímek, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat originál K1 (Svojanov 8211, snímek 86, 1930); uložit přesnou si
+2 CONC gnaturu, permalink a čitelné výřezy.; prameny K1
+1 FAMC @FEC30AE15@
+2 NOTE Marie Peterková, roz. Peterková: Doloženo v prameni; Václav Peterka: Doloženo v prameni
+1 FAMS @F7CB28AE9@
+0 @IC8BD52E6@ INDI
+1 NAME František /Kučera/
+1 SEX M
+1 NOTE František Kučera; 1932–2004; Rodinný doklad / údaj; Úředník. Syn Františka a Josefy. Narozen v Sulkovci č. 64; matrika sv. IV, roč. 1932, str. 96, č. 2. Sňatek 1956 v Lutíně, sv. 1, str. 69, č. 21. Úmrtní zápis Letovice, 
+2 CONC sv. 2, roč. 2004, str. 76, č. 86.
+1 OCCU úředník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sulkovec / Rozhraní
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 BIRT
+2 DATE 9 SEP 1932
+2 PLAC Sulkovec č. 64
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 DEAT
+2 DATE 19 APR 2004
+2 PLAC Letovice č. 55
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 RESI
+2 DATE 2004
+2 PLAC Rozhraní č. 51
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 RESI
+2 DATE 1956
+2 PLAC Rozhraní č. 67
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 FAMC @F7CB28AE9@
+2 NOTE František Kučera: Rodinný doklad / údaj; Josefa Peterková: Rodinný doklad / údaj
+1 FAMS @F1A58F762@
+0 @IE5324C03@ INDI
+1 NAME Josefa /Krčilová/
+1 SEX F
+1 NOTE Josefa Krčilová; asi 1866–1867; Doloženo v prameni; Při sňatku 1896 29 let, Sulkovec č. 13, dcera Ignáce Krčila a Josefy rozené Dvořákové. Matka Františka 1906.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sulkovec
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 BIRT
+2 DATE BET 1866 AND 1867
+2 NOTE Pravděpodobné; Podle věku při sňatku.
+2 SOUR @SK2@
+3 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 RESI
+2 DATE 1896
+2 PLAC Sulkovec č. 13
+2 NOTE Doloženo v prameni
+2 SOUR @SK2@
+3 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 NOTE Výzkum: Originál sňatku Josefa Kučery a Josefy Krčilové (1896); K2 má signaturu a snímek, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat originál K2 (Sulkovec 16268, snímek 32, 1896); uložit přesnou signa
+2 CONC turu, permalink a čitelné výřezy.; prameny K2
+1 FAMS @F14550A0A@
+1 FAMC @F0C90A3BF@
+2 NOTE Ignác Krčil: Doloženo v prameni; Josefa Dvořáková: Doloženo v prameni
+0 @I6490EF0B@ INDI
+1 NAME Ignác /Krčil/
+1 SEX M
+1 NOTE Ignác Krčil; doložen 1896; Doloženo v prameni; Otec Josefy Krčilové. Při sňatku vnuka označen jako podruh v Sulkovci.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sulkovec
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 FAMS @F0C90A3BF@
+0 @I0E18C96F@ INDI
+1 NAME Josefa /Dvořáková/
+1 SEX F
+1 NOTE Josefa Dvořáková; doložena 1896; Doloženo v prameni; Matka Josefy Krčilové podle jejího sňatku.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sulkovec
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 FAMS @F0C90A3BF@
+0 @ID60500FA@ INDI
+1 NAME Václav /Kučera/
+1 SEX M
+1 NOTE Václav Kučera; 1842 – před 1896; Pravděpodobné; Podruh v Rybném č. 59. Při sňatku uvedeno datum narození 26. 2. 1842. Josefův sňatek 1896 uvádí zemřelého otce stejného jména a stejnou matku Františku Kinclovou. Totožnos
+2 CONC t velmi pravděpodobná.
+1 OCCU podruh
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rybné / Damašek
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 BIRT
+2 DATE 26 FEB 1842
+2 NOTE Pravděpodobné
+2 SOUR @SK3@
+3 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 DEAT
+2 DATE BEF 6 OCT 1896
+2 NOTE Pravděpodobné; Totožnost se zemřelým otcem Josefa silně pravděpodobná.
+2 SOUR @SK2@
+3 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 NOTE Výzkum: Návaznost Josefa Kučery na Václava a Františku; Josefův sňatek 1896 (K2) uvádí zemřelého Václava a Františku Kinclovou. Jména se shodují s párem ze sňatku 1868 (K3), vlastní křest Josefa zatím chybí.; Další kro
+2 CONC k: Hledat Josefův křest kolem 1869–1870 ve Svitávce, Rybném a podle bydliště rodičů. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3
+1 NOTE Výzkum: Originál sňatku Václava Kučery a Františky Kinclové (1868); K3 je doložen výřezy, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat knihu sňatku 4. 10. 1868 v Rybném (K3); uložit přesnou signaturu,
+2 CONC  permalink a čitelné výřezy.; prameny K3
+1 FAMS @F3D2CBE75@
+1 FAMC @FC68BE09A@
+2 NOTE Václav Kučera (starší): Doloženo v prameni; Kateřina Soblasa (?): Doloženo v prameni (Rodné příjmení matky nejisté.)
+0 @I2E5D1F1E@ INDI
+1 NAME Františka /Kinclová/
+1 SEX F
+1 NOTE Františka Kinclová; nar. 1832; Pravděpodobné; Františka Kincl, evangelického vyznání. V oddacím zápisu narozena 29. 11. 1832, dcera Jiřího Kincla a Kateřiny. V sňatku Josefa 1896 uvedena jako jeho matka.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Damašek / Rybné
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 BIRT
+2 DATE 29 NOV 1832
+2 NOTE Pravděpodobné
+2 SOUR @SK3@
+3 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 NOTE Výzkum: Návaznost Josefa Kučery na Václava a Františku; Josefův sňatek 1896 (K2) uvádí zemřelého Václava a Františku Kinclovou. Jména se shodují s párem ze sňatku 1868 (K3), vlastní křest Josefa zatím chybí.; Další kro
+2 CONC k: Hledat Josefův křest kolem 1869–1870 ve Svitávce, Rybném a podle bydliště rodičů. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3
+1 NOTE Výzkum: Originál sňatku Václava Kučery a Františky Kinclové (1868); K3 je doložen výřezy, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat knihu sňatku 4. 10. 1868 v Rybném (K3); uložit přesnou signaturu,
+2 CONC  permalink a čitelné výřezy.; prameny K3
+1 FAMS @F3D2CBE75@
+1 FAMC @FAFB4C6F2@
+2 NOTE Jiří Kincl: Doloženo v prameni; Kateřina Vítová (?): Doloženo v prameni (Čtení rodného příjmení nejisté.)
+0 @ICD61EBAE@ INDI
+1 NAME Václav /Kučera/
+1 SEX M
+1 NOTE Václav Kučera (starší); doložen 1868; Doloženo v prameni; Podruh v Rybném č. 59, otec Václava narozeného 1842.
+1 OCCU podruh
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rybné
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 FAMS @FC68BE09A@
+0 @I3F21F957@ INDI
+1 NAME Kateřina /Soblasa/
+1 SEX F
+1 NOTE Kateřina Soblasa (?); doložena 1868; K ověření; Matka Václava narozeného 1842; rodné příjmení je z výřezu nejistě čitelné jako Soblasa. Nutno ověřit.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Hluboké / Rybné
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 NOTE Výzkum: Rodné příjmení Kateřiny (Soblasa?); Oddací výřez K3 uvádí matku Václava, ale její rodné příjmení je nejistě čitelné. Rodičovství v K3 není totéž co jistota pravopisu.; Další krok: Znovu přečíst výřez 
+2 CONC ženicha v K3 a dohledat Václavův křest 26. 2. 1842 (Rybné č. 59). Sňatek staršího Václava a Kateřiny hledat před 1842 v obcích Rybné a Hluboké; prověřit kopulační akta Telecí, fasc. 11/1868.; prameny K3
+1 FAMS @FC68BE09A@
+0 @I15CA1A01@ INDI
+1 NAME Jiří /Kincl/
+1 SEX M
+1 NOTE Jiří Kincl; doložen 1868; Doloženo v prameni; Chalupník z Damašku č. 14; otec Františky Kinclové.
+1 OCCU chalupník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Damašek
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 FAMS @FAFB4C6F2@
+0 @I16507968@ INDI
+1 NAME Kateřina /Vítová/
+1 SEX F
+1 NOTE Kateřina Vítová (?); doložena 1868; K ověření; Matka Františky Kinclové. V oddacím výřezu pravděpodobně rozená Vít z Kamence č. 72; čtení ověřit.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Kamenec (?) / Damašek
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 NOTE Výzkum: Rodné příjmení Kateřiny (Vít?) a Kamenec; V K3 je u matky Františky příjmení patrně Vít a místo patrně Kamenec č. 72; jde o pracovní čtení, nikoli jistý údaj.; Další krok: Znovu přečíst výřez nevěsty v K3
+2 CONC , najít Františčin křest 29. 11. 1832 v Damašku a příslušných evangelických matrikách; ověřit rodiče, obec Kamenec a jejich sňatek. Prověřit kopulační akta Telecí, fasc. 11/1868.; prameny K3
+1 FAMS @FAFB4C6F2@
+0 @I3DBCEC2C@ INDI
+1 NAME Vilém /Štěrba/
+1 SEX M
+1 NOTE Vilém Štěrba; nar. 1902; Rodinný doklad / údaj; Narozen 11. 10. 1902 v Prostředním Poříčí č. 41. Rodinná linie od Věry k Vincencovi podle soupisu 28. 12. 2026; ověřit originální doklady.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Prostřední Poříčí
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 BIRT
+2 DATE 11 OCT 1902
+2 PLAC Prostřední Poříčí č. 41
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SST1@
+3 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 NOTE Výzkum: Vilém a jeho uváděný otec Vincenc; Datum 11. 10. 1902 a dům Prostřední Poříčí č. 41 uvádí ST1; spojení s Vincencem je zatím podloženo rodinným soupisem.; Další krok: Najít Vilémův křest 11. 10. 1902 pro Prost
+2 CONC řední Poříčí č. 41, doložit oba rodiče, jejich sňatek a přesnou signaturu.; prameny ST1
+1 FAMS @F3DBCEC2C@
+1 FAMC @F119A1371@
+2 NOTE Vincenc Štěrba: Rodinný doklad / údaj
+0 @I119A1371@ INDI
+1 NAME Vincenc /Štěrba/
+1 SEX M
+1 NOTE Vincenc Štěrba; nar. 1871; Rodinný doklad / údaj; Narozen 16. 11. 1871 dle rodinného soupisu. Otec Viléma, syn Fabiána a Antonie podle soupisu; ověřit jednotlivé vazby.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Prostřední Poříčí
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 BIRT
+2 DATE 16 NOV 1871
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SST1@
+3 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 NOTE Výzkum: Vincenc, Fabián a Antonie Škrobová (?); ST1 uvádí narození Vincence 16. 11. 1871 a rodiče Fabiána a Antonii. Přesné matriční odkazy i pravopis Antonina rodného příjmení chybí.; Další krok: Najít křest Vincence 1
+2 CONC 6. 11. 1871 v matrikách pro Prostřední Poříčí/Křetín, přečíst rodiče a dům, potom hledat jejich sňatek a křty. Porovnat příjmení Antonie ve více zápisech.; prameny ST1, ST2
+1 FAMC @F76484D54@
+2 NOTE Fabián Štěrba: Rodinný doklad / údaj; Antonie Škrobová (?): Rodinný doklad / údaj
+1 FAMS @F119A1371@
+0 @I6439FD98@ INDI
+1 NAME Fabián /Štěrba/
+1 SEX M
+1 NOTE Fabián Štěrba; 19. století; Rodinný doklad / údaj; V rodinné linii otec Vincence. Sňatek s Antonií, vlastní křest a rodiče dosud nedoloženi.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): oblast Křetína
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 SOUR @SST2@
+2 PAGE Křetín, kniha 392
+1 NOTE Výzkum: Návaznost Fabiána na starší Štěrbovy; Sňatky z let 1708–1737 v Křetíně (ST2) jsou pouze vodítka. Přímé propojení s Fabiánem není doloženo.; Další krok: Od Vincencova křtu a sňatku Fabiána postupovat generaci
+2 CONC  po generaci přes narození, sňatky, úmrtí a domovní čísla. Ke starším kandidátům z Křetína 392 přistoupit až po potvrzení mezilehlých generací.; prameny ST1, ST2
+1 FAMS @F76484D54@
+0 @I972E36D7@ INDI
+1 NAME Antonie /Škrobová/
+1 SEX F
+1 NOTE Antonie Škrobová (?); 19. století; K ověření; Uváděná matka Vincence. Pravopis rodného příjmení není ověřen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): oblast Křetína
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 NOTE Výzkum: Vincenc, Fabián a Antonie Škrobová (?); ST1 uvádí narození Vincence 16. 11. 1871 a rodiče Fabiána a Antonii. Přesné matriční odkazy i pravopis Antonina rodného příjmení chybí.; Další krok: Najít křest Vincence 1
+2 CONC 6. 11. 1871 v matrikách pro Prostřední Poříčí/Křetín, přečíst rodiče a dům, potom hledat jejich sňatek a křty. Porovnat příjmení Antonie ve více zápisech.; prameny ST1, ST2
+1 FAMS @F76484D54@
+0 @IF8D533BB@ INDI
+1 NAME Výchozí osoba
+1 SEX U
+1 NOTE Anonymní spojovací uzel; jméno a životní údaje nejsou veřejné.
+1 SOUR @SR1@
+2 PAGE Celý rodokmen, 26. 12. 2026
+1 FAMC @FE0905B2E@
+2 NOTE Maminka: Rodinný doklad / údaj; Tatínek: Rodinný doklad / údaj
+0 @I7E0E4D4C@ INDI
+1 NAME Maminka
+1 SEX F
+1 NOTE Anonymní spojovací uzel; jméno a životní údaje nejsou veřejné.
+1 SOUR @SR1@
+2 PAGE Celý rodokmen, 26. 12. 2026
+1 FAMC @F1A58F762@
+2 NOTE František Kučera: Rodinný doklad / údaj; Marie Kučerová, roz. Salajová: Rodinný doklad / údaj
+1 FAMS @FE0905B2E@
+0 @I4997284D@ INDI
+1 NAME Tatínek
+1 SEX M
+1 NOTE Anonymní spojovací uzel; jméno a životní údaje nejsou veřejné.
+1 SOUR @SR1@
+2 PAGE Celý rodokmen, 26. 12. 2026
+1 FAMC @FC4170D7E@
+2 NOTE Adolf Haške / Haška: Rodinný doklad / údaj; Věra Štěrbová / Hašková: Rodinný doklad / údaj
+1 FAMS @FE0905B2E@
+0 @I973AD66E@ INDI
+1 NAME Anna /Vahanová/
+1 SEX F
+1 NOTE Anna Vahanová; křest 1868; Doloženo v prameni; Starší stejnojmenná sestra Anny Vahanové 1870, rodiče Josephus Vahan a Johanna Sholth podle G5. Pravděpodobně zemřela 19. 2. 1869; G6 neuvádí rodiče, totožnost podporuje shoda jm
+2 CONC éna a domu.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty č. 91
+1 SOUR @SG5@
+2 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
+1 SOUR @SG6@
+2 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 SOUR @SG4@
+2 PAGE Huty, DGS 004945131, snímek 43/282, zápis č. 8
+1 CHR
+2 DATE 1868
+2 PLAC Huty č. 91
+2 NOTE Doloženo v prameni
+2 SOUR @SG5@
+3 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
+1 DEAT
+2 DATE 19 FEB 1869
+2 PLAC Huty č. 91
+2 NOTE Pravděpodobné; Shoda domu i jména; rodiče neuvedeni.
+2 SOUR @SG5@
+3 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
+2 SOUR @SG6@
+3 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 BURI
+2 DATE 22 FEB 1869
+2 NOTE Pravděpodobné; Totožnost zemřelé velmi pravděpodobná.
+2 SOUR @SG6@
+3 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 NOTE Výzkum: Návaznost na rodiče Michala Gazdy a Anny Vahanové; G2 uvádí Michala, vdovce, 27 let, Huty č. 87, a Annu, 22 let, Huty č. 91. G3 dokládá Michalův křest 2. 10. 1864 v č. 87, G4 Annu 31. 1. 1870 v č. 91. G5 dokládá star
+2 CONC ší Annu 1868 se stejnými rodiči a adresou. G6 uvádí úmrtí stejnojmenné Anny v č. 91 dne 19. 2. 1869, podporuje tedy rozlišení s mladší Annou. Čtyři rodiče jsou velmi pravděpodobní, nikoli definitivně doloženi přímo ve 
+2 CONC sňatku.; Další krok: Ověřit věk v G6 a dohledat první sňatek Michala a úmrtí jeho první manželky. Orientačně prohlédnuty oddací snímky 89–95 (1860–1868), cílové dvojice dosud nepotvrzeny. Hledat sňatky a křty obou ro
+2 CONC dičovských dvojic i jejich úmrtí. Nepřidávat další jmenovce bez ověření.; prameny G1, G2, G3, G4, G5, G6
+1 FAMC @FFCF9925D@
+2 NOTE Jozef Vahan: Doloženo v prameni; Johanna Shottová: Doloženo v prameni
+0 @I694EC1E3@ INDI
+1 NAME Veronika /Walsch/
+1 SEX F
+1 NOTE Veronika Walsch; křest 1721; Doloženo v prameni; Dítě uvedené v přepisu křtů Skleného; originální snímek zatím neověřen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 CHR
+2 DATE 15 JAN 1721
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Tabelle1, řádek / č. zápisu 303 / 302.
+2 SOUR @SW10@
+3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 FAMC @FCE56BAD7@
+2 NOTE Mathes Walsch: Doloženo v prameni; Christina Schlögel: Doloženo v prameni
+0 @ICA9B2A72@ INDI
+1 NAME Martin /Walsch/
+1 SEX M
+1 NOTE Martin Walsch; křest 1722; Doloženo v prameni; Dítě uvedené v přepisu křtů Skleného; originální snímek zatím neověřen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 CHR
+2 DATE 7 NOV 1722
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Tabelle1, řádek / č. zápisu 320 / 319.
+2 SOUR @SW10@
+3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 FAMC @FCE56BAD7@
+2 NOTE Mathes Walsch: Doloženo v prameni; Christina Schlögel: Doloženo v prameni
+0 @I52CE900B@ INDI
+1 NAME Andreas /Walsch/
+1 SEX M
+1 NOTE Andreas Walsch; křest 1722; Doloženo v prameni; Dítě uvedené v přepisu křtů Skleného; originální snímek zatím neověřen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 CHR
+2 DATE 7 NOV 1722
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Tabelle1, řádek / č. zápisu 321 / 320.
+2 SOUR @SW10@
+3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 FAMC @FCE56BAD7@
+2 NOTE Mathes Walsch: Doloženo v prameni; Christina Schlögel: Doloženo v prameni
+0 @IA5248152@ INDI
+1 NAME Anna /Walsch/
+1 SEX F
+1 NOTE Anna Walsch; křest 1750; Doloženo v prameni; Dítě uvedené v přepisu křtů Skleného; originální snímek zatím neověřen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 CHR
+2 DATE 18 MAR 1750
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Tabelle1, řádek / č. zápisu 606 / 605.
+2 SOUR @SW10@
+3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 FAMC @FC96B18FC@
+2 NOTE Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
+0 @IF94E42E3@ INDI
+1 NAME Katharina /Walsch/
+1 SEX F
+1 NOTE Katharina Walsch; křest 1752; Doloženo v prameni; Dítě uvedené v přepisu křtů Skleného; originální snímek zatím neověřen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 CHR
+2 DATE 19 FEB 1752
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Tabelle1, řádek / č. zápisu 630 / 629.
+2 SOUR @SW10@
+3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 FAMC @FC96B18FC@
+2 NOTE Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
+0 @IC698E58F@ INDI
+1 NAME Martin /Walsch/
+1 SEX M
+1 NOTE Martin Walsch; křest 1754; Doloženo v prameni; Dítě uvedené v přepisu křtů Skleného; originální snímek zatím neověřen.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 CHR
+2 DATE 10 OCT 1754
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Tabelle1, řádek / č. zápisu 661 / 660.
+2 SOUR @SW10@
+3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 FAMC @FC96B18FC@
+2 NOTE Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
+0 @I9EE2B927@ INDI
+1 NAME Tomáš /Salaj/
+1 SEX M
+1 NOTE Tomáš Salaj; 1927–2001; Rodinný doklad / údaj; Bratr Marie podle rodinné informace, svobodný, zemřel v Boskovicích. Úmrtní zápis Boskovice, sv. 1, roč. 2001, list 2, č. 3.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Huty / Rozhraní
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 BIRT
+2 DATE 19 FEB 1927
+2 PLAC Huty
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 DEAT
+2 DATE 5 JUL 2001
+2 PLAC Boskovice č. 179
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 RESI
+2 DATE 2001
+2 PLAC Rozhraní č. 51
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE Výzkum: Rodiče Tomáše Salaje (*1927); Příbuznost s Marií je uvedena v rodinných podkladech S4; přímý křest v Hutech zde není doložen.; Další krok: Hledat originální narození/křest 19. 2. 1927 v Hutech, ověřit rodiče a 
+2 CONC bydliště; zohlednit nevyjasněnou totožnost Anny.; prameny S4, S3
+1 FAMC @F269F939F@
+2 NOTE Tomáš Salaj: Rodinný doklad / údaj; Anna Gazdová: Rodinný doklad / údaj
+0 @FCE56BAD7@ FAM
+1 HUSB @I94C76CF2@
+1 WIFE @IDD8E5BE4@
+1 CHIL @I9D5AD641@
+1 CHIL @I694EC1E3@
+1 CHIL @ICA9B2A72@
+1 CHIL @I52CE900B@
+1 MARR
+2 DATE 23 NOV 1718
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Přepis matriky Skleného, nikoli originální snímek.
+2 SOUR @SW7@
+3 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+1 NOTE Doloženo v prameni; Přepis matriky Skleného, nikoli originální snímek.
+1 SOUR @SW7@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+1 NOTE Josef Walsch: Mathes Walsch: Doloženo v prameni; Christina Schlögel: Doloženo v prameni
+1 SOUR @SW5@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 349, č. 348
+1 SOUR @SW7@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 NOTE Veronika Walsch: Mathes Walsch: Doloženo v prameni; Christina Schlögel: Doloženo v prameni
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 NOTE Martin Walsch: Mathes Walsch: Doloženo v prameni; Christina Schlögel: Doloženo v prameni
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 NOTE Andreas Walsch: Mathes Walsch: Doloženo v prameni; Christina Schlögel: Doloženo v prameni
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+0 @FC96B18FC@ FAM
+1 HUSB @I9D5AD641@
+1 WIFE @I34510C2E@
+1 CHIL @I3688F49F@
+1 CHIL @IA5248152@
+1 CHIL @IF94E42E3@
+1 CHIL @IC698E58F@
+1 MARR
+2 DATE 11 JAN 1750
+2 PLAC Sklené
+2 NOTE Doloženo v prameni; Přepis matriky Skleného, nikoli originální snímek.
+2 SOUR @SW4@
+3 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 NOTE Doloženo v prameni; Přepis matriky Skleného, nikoli originální snímek.
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 NOTE Mathias Walsch: Josef Walsch: Pravděpodobné (Křest W1 přímo dokládá rodiče Mathiase 1761; identita s otcem Johanny 1818 je podložená shodou jména, domu a dalšího křtu, nikoli jejím vlastním křtem.); Johanna Fuchs: Pravděpod
+2 CONC obné (Křest W1 jmenuje matku Johannu, sňatek W4 uvádí její rodné příjmení. Jde o silně pravděpodobnou identitu s rodiči Mathiase známého z H5.)
+1 SOUR @SW1@
+2 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
+1 SOUR @SW2@
+2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+1 SOUR @SW3@
+2 PAGE Sklené, snímek 29, zápis 13. 1. 1803
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+1 SOUR @SW6@
+2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 NOTE Anna Walsch: Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 NOTE Katharina Walsch: Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 NOTE Martin Walsch: Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
+1 SOUR @SW10@
+2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+0 @FD603A63C@ FAM
+1 HUSB @IC47CE704@
+1 WIFE @I0EDECB01@
+1 CHIL @I45BE94C1@
+1 NOTE Doloženo v prameni
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 NOTE Johann Anton Haschke: Johann Haschke: Doloženo v prameni; Johanna Walsch: Doloženo v prameni
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+0 @F15165C74@ FAM
+1 HUSB @I45BE94C1@
+1 WIFE @I3430BF3A@
+1 CHIL @I6095E59E@
+1 MARR
+2 DATE 12 JUN 1860
+2 PLAC Křenov
+2 NOTE Pravděpodobné
+2 SOUR @SH4@
+3 PAGE Křenov, snímek 107/138, str. 256, třetí řádek vlevo
+1 NOTE Pravděpodobné
+1 SOUR @SH4@
+2 PAGE Křenov, snímek 107/138, str. 256, třetí řádek vlevo
+1 NOTE Adolf Haške: Johann Anton Haschke: Pravděpodobné (Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.); Terezie Meisl: Doloženo v prameni
+1 SOUR @SH3@
+2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+0 @F8A03D003@ FAM
+1 HUSB @I6095E59E@
+1 WIFE @IAD9B514E@
+1 CHIL @IE70FD073@
+1 NOTE Rodinný doklad / údaj
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 SOUR @SH2@
+2 PAGE Fotografie náhrobku
+1 NOTE Adolf Haške: Adolf Haške: Rodinný doklad / údaj; Františka Svobodová: Rodinný doklad / údaj
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+0 @F4E5690FB@ FAM
+1 HUSB @IE70FD073@
+1 WIFE @I4E528F63@
+1 CHIL @I7817707B@
+1 NOTE Rodinný doklad / údaj
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 NOTE Adolf Haške / Haška: Adolf Haške: Rodinný doklad / údaj; Marie Ducháčková: Rodinný doklad / údaj
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+0 @FC4170D7E@ FAM
+1 HUSB @I7817707B@
+1 WIFE @I12D8DEBE@
+1 CHIL @I4997284D@
+1 NOTE Rodinný doklad / údaj
+1 SOUR @SH2@
+2 PAGE Fotografie náhrobku
+1 NOTE Tatínek: Adolf Haške / Haška: Rodinný doklad / údaj; Věra Štěrbová / Hašková: Rodinný doklad / údaj
+1 SOUR @SR1@
+2 PAGE Celý rodokmen, 26. 12. 2026
+0 @FB3441999@ FAM
+1 HUSB @IBB8B6595@
+1 WIFE @I961E7E5B@
+1 CHIL @I94B1D9CC@
+1 NOTE Doloženo v prameni
+1 SOUR @SD7@
+2 PAGE Snímek 20, strana 35, první zápis 1776 vpravo
+1 NOTE Daniel Ducháček: Jakub Ducháček: Doloženo v prameni; Marina (?): Doloženo v prameni (Nejisté je čtení jména, nikoli existence matky.)
+1 SOUR @SD7@
+2 PAGE Snímek 20, strana 35, první zápis 1776 vpravo
+0 @FFE5FCCF6@ FAM
+1 HUSB @I94B1D9CC@
+1 WIFE @I1A86AC75@
+1 CHIL @ID01904AF@
+1 MARR
+2 DATE 22 JUL 1799
+2 PLAC Vítějeves
+2 NOTE Doloženo v prameni
+2 SOUR @SD6@
+3 PAGE Vítějeves, snímek 24, poslední řádek
+1 NOTE Doloženo v prameni
+1 SOUR @SD6@
+2 PAGE Vítějeves, snímek 24, poslední řádek
+1 NOTE Jakub Ducháček: Daniel Ducháček: Doloženo v prameni; Anna Ducháčková: Doloženo v prameni
+1 SOUR @SD5@
+2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+0 @FBD445BBC@ FAM
+1 HUSB @ID01904AF@
+1 WIFE @I8C9604F0@
+1 CHIL @IFFABA133@
+1 MARR
+2 DATE 4 FEB 1840
+2 PLAC Vítějeves
+2 NOTE Doloženo v prameni
+2 SOUR @SD5@
+3 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 NOTE Doloženo v prameni
+1 SOUR @SD5@
+2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 NOTE Josef Ducháček: Jakub Ducháček: Doloženo v prameni; Kateřina Kovářová: Doloženo v prameni
+1 SOUR @SD4@
+2 PAGE Vítějeves č. 86, snímek 73, první řádek
+0 @F0CA7464C@ FAM
+1 HUSB @IFFABA133@
+1 WIFE @I15D9A464@
+1 CHIL @I00A9642F@
+1 MARR
+2 DATE 11 FEB 1873
+2 PLAC Vítějeves
+2 NOTE Doloženo v prameni
+2 SOUR @SD3@
+3 PAGE Vítějeves (Heinzendorf), snímek 93, strana 90, první řádek
+1 NOTE Doloženo v prameni
+1 SOUR @SD3@
+2 PAGE Vítějeves (Heinzendorf), snímek 93, strana 90, první řádek
+1 NOTE Josef Ducháček: Josef Ducháček: Doloženo v prameni; Veronika Kovářová: Doloženo v prameni
+1 SOUR @SD2@
+2 PAGE Vítějeves č. 82, snímek 61, druhý řádek
+0 @F67F72BFC@ FAM
+1 HUSB @I00A9642F@
+1 WIFE @I8AA87F28@
+1 CHIL @I4E528F63@
+1 MARR
+2 DATE 17 SEP 1907
+2 PLAC Vítějeves
+2 NOTE Doloženo v prameni
+2 SOUR @SD1@
+3 PAGE Vítějeves, kniha 130-4326, snímek 68, spodní řádek
+1 NOTE Doloženo v prameni
+1 SOUR @SD1@
+2 PAGE Vítějeves, kniha 130-4326, snímek 68, spodní řádek
+1 NOTE Marie Ducháčková: Josef Ducháček: Rodinný doklad / údaj (Rodinný soupis; vlastní křest Marie chybí.); Leopoldina Janků: Rodinný doklad / údaj
+1 SOUR @SH1@
+2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
+1 SOUR @SD1@
+2 PAGE Vítějeves, kniha 130-4326, snímek 68, spodní řádek
+0 @FFE620984@ FAM
+1 HUSB @IF198F7CD@
+1 WIFE @I56E55A8E@
+1 CHIL @I5DFD045B@
+1 MARR
+2 DATE 30 JAN 1797
+2 PLAC Huty
+2 NOTE Doloženo v prameni
+2 SOUR @SS7@
+3 PAGE Huty, sv. 287, film 004945130
+1 NOTE Doloženo v prameni
+1 SOUR @SS7@
+2 PAGE Huty, sv. 287, film 004945130
+1 NOTE Ján Szalay: Matyáš Szalay: K ověření; Mária Viparina: K ověření
+1 SOUR @SS6@
+2 PAGE Huty, sv. 287, film 004945130
+1 SOUR @SS7@
+2 PAGE Huty, sv. 287, film 004945130
+0 @F7F8C9CEA@ FAM
+1 HUSB @I5DFD045B@
+1 WIFE @I66BDB64A@
+1 CHIL @IFD356A92@
+1 MARR
+2 DATE 8 FEB 1824
+2 PLAC Huty
+2 NOTE Doloženo v prameni
+2 SOUR @SS5@
+3 PAGE Huty, sv. 287, film 004945130
+1 NOTE Doloženo v prameni
+1 SOUR @SS5@
+2 PAGE Huty, sv. 287, film 004945130
+1 NOTE Petr Salaj: Ján Szalay: Pravděpodobné; Mária Piszonyová: Pravděpodobné
+1 SOUR @SS2@
+2 PAGE Huty, sv. 288, film 004945130
+0 @F18568DC7@ FAM
+1 HUSB @IFD356A92@
+1 WIFE @I0A634582@
+1 CHIL @I7C5EDE62@
+1 MARR
+2 DATE 30 JAN 1871
+2 PLAC Huty
+2 NOTE Doloženo v prameni
+2 SOUR @SS1@
+3 PAGE Huty, sv. 288, film 004945131, zápis č. 4
+1 NOTE Doloženo v prameni
+1 SOUR @SS1@
+2 PAGE Huty, sv. 288, film 004945131, zápis č. 4
+1 NOTE Tomáš Salaj: Petr Salaj: Doloženo v prameni; Veronika Kuraňová: Doloženo v prameni
+1 SOUR @SS3@
+2 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+0 @F269F939F@ FAM
+1 HUSB @I7C5EDE62@
+1 WIFE @IDCDA1714@
+1 CHIL @IE24D6831@
+1 CHIL @I9EE2B927@
+1 EVEN
+2 TYPE Možný sňatek
+2 DATE 15 MAY 1923
+2 PLAC Huty
+2 NOTE K ověření; Přiřazení ke dvojici nejisté. Přípis dokládá Tomášův sňatek s vdovou Annou, pravděpodobně Fuzia; její ztotožnění s Annou Gazdovou zatím neověřeno.
+2 SOUR @SS3@
+3 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE K ověření; Přípis dokládá Tomášův sňatek s vdovou Annou, pravděpodobně Fuzia; její ztotožnění s Annou Gazdovou zatím neověřeno.
+1 SOUR @SS3@
+2 PAGE Huty, sv. 289, film 004945131, zápis č. 51
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE Marie Kučerová, roz. Salajová: Tomáš Salaj: Rodinný doklad / údaj; Anna Gazdová: Rodinný doklad / údaj
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE Tomáš Salaj: Tomáš Salaj: Rodinný doklad / údaj; Anna Gazdová: Rodinný doklad / údaj
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+0 @FDFE34CA8@ FAM
+1 HUSB @I58FCAFD1@
+1 WIFE @I896E89E4@
+1 CHIL @IDCDA1714@
+1 MARR
+2 DATE 9 MAY 1892
+2 PLAC Huty
+2 NOTE Doloženo v prameni
+2 SOUR @SG2@
+3 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 NOTE Doloženo v prameni
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 NOTE Anna Gazdová: Michal Gazda: Doloženo v prameni; Anna Vahanová: Doloženo v prameni
+1 SOUR @SG1@
+2 PAGE Huty, DGS 004945131, item 2, snímek 44/58, zápis č. 4 roku 1894
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+0 @FEC30AE15@ FAM
+1 HUSB @I62D2BCFF@
+1 WIFE @I02A598F1@
+1 CHIL @ID6832BEB@
+1 NOTE Doloženo v prameni
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 NOTE Josefa Peterková: Marie Peterková, roz. Peterková: Doloženo v prameni; Václav Peterka: Doloženo v prameni
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+0 @F7CB28AE9@ FAM
+1 HUSB @I5EC4FACD@
+1 WIFE @ID6832BEB@
+1 CHIL @IC8BD52E6@
+1 MARR
+2 DATE 29 APR 1930
+2 PLAC Svojanov, farní kostel
+2 NOTE Doloženo v prameni
+2 SOUR @SK1@
+3 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 NOTE Doloženo v prameni
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 NOTE František Kučera: František Kučera: Rodinný doklad / údaj; Josefa Peterková: Rodinný doklad / údaj
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+0 @F1A58F762@ FAM
+1 HUSB @IC8BD52E6@
+1 WIFE @IE24D6831@
+1 CHIL @I7E0E4D4C@
+1 MARR
+2 DATE 29 DEC 1956
+2 PLAC Lutín
+2 NOTE Rodinný doklad / údaj
+2 SOUR @SS4@
+3 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE Rodinný doklad / údaj
+1 SOUR @SS4@
+2 PAGE Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+1 NOTE Maminka: František Kučera: Rodinný doklad / údaj; Marie Kučerová, roz. Salajová: Rodinný doklad / údaj
+1 SOUR @SR1@
+2 PAGE Celý rodokmen, 26. 12. 2026
+0 @F14550A0A@ FAM
+1 HUSB @I19CFB07A@
+1 WIFE @IE5324C03@
+1 CHIL @I5EC4FACD@
+1 MARR
+2 DATE 6 OCT 1896
+2 PLAC Sulkovec
+2 NOTE Doloženo v prameni
+2 SOUR @SK2@
+3 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 NOTE Doloženo v prameni
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 NOTE František Kučera: Josef Kučera: Doloženo v prameni; Josefa Krčilová: Doloženo v prameni
+1 SOUR @SK1@
+2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+0 @F3D2CBE75@ FAM
+1 HUSB @ID60500FA@
+1 WIFE @I2E5D1F1E@
+1 CHIL @I19CFB07A@
+1 MARR
+2 DATE 4 OCT 1868
+2 PLAC Rybné
+2 NOTE Doloženo v prameni
+2 SOUR @SK3@
+3 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 NOTE Doloženo v prameni
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 NOTE Josef Kučera: Václav Kučera: Pravděpodobné (Shoda rodičů ve sňatcích 1868 a 1896; křest Josefa ještě hledáme.); Františka Kinclová: Pravděpodobné
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+0 @FC68BE09A@ FAM
+1 HUSB @ICD61EBAE@
+1 WIFE @I3F21F957@
+1 CHIL @ID60500FA@
+1 NOTE Doloženo v prameni
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 NOTE Václav Kučera: Václav Kučera (starší): Doloženo v prameni; Kateřina Soblasa (?): Doloženo v prameni (Rodné příjmení matky nejisté.)
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+0 @FAFB4C6F2@ FAM
+1 HUSB @I15CA1A01@
+1 WIFE @I16507968@
+1 CHIL @I2E5D1F1E@
+1 NOTE Doloženo v prameni
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+1 NOTE Františka Kinclová: Jiří Kincl: Doloženo v prameni; Kateřina Vítová (?): Doloženo v prameni (Čtení rodného příjmení nejisté.)
+1 SOUR @SK3@
+2 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+0 @F0C90A3BF@ FAM
+1 HUSB @I6490EF0B@
+1 WIFE @I0E18C96F@
+1 CHIL @IE5324C03@
+1 NOTE Doloženo v prameni
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 NOTE Josefa Krčilová: Ignác Krčil: Doloženo v prameni; Josefa Dvořáková: Doloženo v prameni
+1 SOUR @SK2@
+2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+0 @F76484D54@ FAM
+1 HUSB @I6439FD98@
+1 WIFE @I972E36D7@
+1 CHIL @I119A1371@
+1 NOTE Rodinný doklad / údaj
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 NOTE Vincenc Štěrba: Fabián Štěrba: Rodinný doklad / údaj; Antonie Škrobová (?): Rodinný doklad / údaj
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+0 @FE0905B2E@ FAM
+1 WIFE @I7E0E4D4C@
+1 HUSB @I4997284D@
+1 CHIL @IF8D533BB@
+1 NOTE Rodinný doklad / údaj
+1 SOUR @SR1@
+2 PAGE Celý rodokmen, 26. 12. 2026
+1 NOTE Výchozí osoba: Maminka: Rodinný doklad / údaj; Tatínek: Rodinný doklad / údaj
+1 SOUR @SR1@
+2 PAGE Celý rodokmen, 26. 12. 2026
+0 @F52D0CEA2@ FAM
+1 HUSB @I52D0CEA2@
+1 CHIL @I94C76CF2@
+1 NOTE Mathes Walsch: Andreas Walsch: Doloženo v prameni (Otec jmenován v přepisu sňatku; konkrétní identita staršího Andrease zůstává otevřená.)
+1 SOUR @SW7@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+0 @F96724412@ FAM
+1 HUSB @I96724412@
+1 CHIL @IDD8E5BE4@
+1 NOTE Christina Schlögel: Valentin Schlögel: Doloženo v prameni (Otec jmenován v přepisu sňatku.)
+1 SOUR @SW7@
+2 PAGE Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55
+0 @F6FA85DE8@ FAM
+1 HUSB @I6FA85DE8@
+1 CHIL @I34510C2E@
+1 NOTE Johanna Fuchs: Barthl Fuchs: Doloženo v prameni
+1 SOUR @SW4@
+2 PAGE Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120
+0 @F3688F49F@ FAM
+1 HUSB @I3688F49F@
+1 CHIL @I0EDECB01@
+1 NOTE Johanna Walsch: Mathias Walsch: Doloženo v prameni
+1 SOUR @SH5@
+2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+0 @F3DBCEC2C@ FAM
+1 HUSB @I3DBCEC2C@
+1 CHIL @I12D8DEBE@
+1 NOTE Věra Štěrbová / Hašková: Vilém Štěrba: Rodinný doklad / údaj
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+0 @FB662BD51@ FAM
+1 HUSB @IB662BD51@
+1 CHIL @I1A86AC75@
+1 NOTE Anna Ducháčková: Matěj Ducháček: Doloženo v prameni
+1 SOUR @SD6@
+2 PAGE Vítějeves, snímek 24, poslední řádek
+0 @F78018000@ FAM
+1 HUSB @I78018000@
+1 CHIL @I8C9604F0@
+1 NOTE Kateřina Kovářová: František Kovář: Doloženo v prameni
+1 SOUR @SD5@
+2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+0 @F14DE23E6@ FAM
+1 HUSB @I01A1A68B@
+1 WIFE @I718D16D6@
+1 CHIL @IF198F7CD@
+1 NOTE Matyáš Szalay: Adam: K ověření; Sofie: K ověření
+1 SOUR @SS8@
+2 PAGE Kvačany, sv. 408, 16. 5. 1769
+0 @FAD958D53@ FAM
+1 HUSB @ID2CE0FB5@
+1 WIFE @I5399F159@
+1 CHIL @I58FCAFD1@
+1 NOTE Michal Gazda: Ján Gazda: Pravděpodobné; Zuzana Hlavajcsiková: Pravděpodobné
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SG3@
+2 PAGE Huty, DGS 004945131, item 1, snímek 32/175, zápis č. 38
+0 @FFCF9925D@ FAM
+1 HUSB @I7025FBA3@
+1 WIFE @I2D7993E1@
+1 CHIL @I896E89E4@
+1 CHIL @I973AD66E@
+1 NOTE Anna Vahanová: Jozef Vahan: Pravděpodobné; Johanna Shottová: Pravděpodobné
+1 SOUR @SG2@
+2 PAGE Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12
+1 SOUR @SG4@
+2 PAGE Huty, DGS 004945131, snímek 43/282, zápis č. 8
+1 SOUR @SG5@
+2 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
+1 SOUR @SG6@
+2 PAGE Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869
+1 NOTE Anna Vahanová: Jozef Vahan: Doloženo v prameni; Johanna Shottová: Doloženo v prameni
+1 SOUR @SG5@
+2 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
+0 @F119A1371@ FAM
+1 HUSB @I119A1371@
+1 CHIL @I3DBCEC2C@
+1 NOTE Vilém Štěrba: Vincenc Štěrba: Rodinný doklad / údaj
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+0 @SH1@ SOUR
+1 TITL Rodný list Adolfa (1934)
+1 AUTH Rodinný archiv
+1 TEXT Uvádí narození otce Adolfa 11. 5. 1905 a jeho rodiče Adolfa a Františku. Soukromý sken není publikován.
+1 NOTE H1; Rodinný doklad, přepis v soupisu z 27. 12. 2026
+0 @SH2@ SOUR
+1 TITL Rodinný náhrobek Haškových
+1 AUTH Rodinný archiv
+1 TEXT Uvádí u mladšího Adolfa rok 1909, v rozporu s H1; dále data Adolfa staršího, Františky, Adolfa 1934 a Věry.
+1 NOTE H2; Fotografie náhrobku
+0 @SH3@ SOUR
+1 TITL Narození a křest Adolfa Haške
+1 AUTH FamilySearch
+1 TEXT 10. 12. 1872. Jan, pololáník, syn učitele Jana Haške ve Skleném č. 16 a Johany Válšové; matka Terezie Meisl.
+1 NOTE H3; Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-V94X?i=38
+0 @SH4@ SOUR
+1 TITL Sňatek Johanna Haschke a Theresie
+1 AUTH FamilySearch
+1 TEXT 12. 6. 1860. Ženich 41 let, vdovec. Totožnost s Janem Antonínem je silně pravděpodobná, otec nevěsty nejistý.
+1 NOTE H4; Křenov, snímek 107/138, str. 256, třetí řádek vlevo; https://www.familysearch.org/ark:/61903/3:1:33SQ-G51B-6BF
+0 @SH5@ SOUR
+1 TITL Křest Johanna Antona Haschke
+1 AUTH FamilySearch
+1 TEXT 25. 12. 1818. Otec Johann Haschke, učitel; matka Johanna, dcera Mathiase Walsche.
+1 NOTE H5; Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo; https://www.familysearch.org/ark:/61903/3:1:33SQ-G5DP-98SV?i=55
+0 @SH6@ SOUR
+1 TITL Rejstřík křtů Haschke – Staré Město
+1 AUTH FamilySearch
+1 TEXT Index uvádí Anna Haschke, 1723, otec Johann, odkaz 292; Maria Haschke, 1725, otec Johann, odkaz 307. Jde o výzkumné vodítko, příbuznost s učitelem ze Skleného neprokázána.
+1 NOTE H6; Staré Město, M13-1739D, snímek 35/203 (1632–1787); https://www.familysearch.org/ark:/61903/3:1:33SQ-GTPW-98Q?i=34
+0 @SH7@ SOUR
+1 TITL Křest Anny Haschke 1723
+1 AUTH FamilySearch
+1 TEXT 20. 7. 1723, Altenstad (Staré Město), Anna, otec Joannes Haschke, matka Anna. Rodné příjmení matky zde není uvedeno. Nelze zatím prokázat totožnost s párem Johann 1688 a Anna Hertl ani příbuznost s přímou větví.
+1 NOTE H7; Staré Město, M13-1725, snímek 292/488, pravá strana, předposlední zápis; https://www.familysearch.org/ark:/61903/3:1:33S7-9TP7-XRD?i=291
+0 @SH8@ SOUR
+1 TITL Křest Marie Haschke 1725
+1 AUTH FamilySearch
+1 TEXT 17. 8. 1725, Altenstad (Staré Město), Maria, otec Joannes Haschke, matka Maria. Může jít o jiného Johanna než v H7 či o další sňatek. Neprokázaná návaznost na přímou větev.
+1 NOTE H8; Staré Město, M13-1725, snímek 307/488, pravá strana; https://www.familysearch.org/ark:/61903/3:1:33SQ-GTP7-XXX?i=306
+0 @SW1@ SOUR
+1 TITL Křest Mathiase Walsche 1761
+1 AUTH FamilySearch
+1 TEXT 18. 2. 1761, Glaselsdorf (Sklené). Mathias, syn Josepha Walsche, sedláka, a Johanny. Rok 1761 je doložen na předchozím snímku.
+1 NOTE W1; Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo; https://www.familysearch.org/ark:/61903/3:1:33S7-95DP-5QD?i=104
+0 @SW2@ SOUR
+1 TITL Sňatek Mathese Walsche a Barbary 1789
+1 AUTH FamilySearch
+1 TEXT Mathes Walsch, 26 let, Barbara, 24 let, oba místní; dům č. 6. Věk ženicha se od křtu 1761 liší asi o dva roky, dům odpovídá úmrtnímu zápisu Josefa W6.
+1 NOTE W2; Sklené, snímek 5, zápis 19. 7. 1789; https://www.familysearch.org/ark:/61903/3:1:33SQ-G5D5-PS?i=4
+0 @SW3@ SOUR
+1 TITL Křest Apollonie Walsch 1803
+1 AUTH FamilySearch
+1 TEXT Dítě Mathese Walsche; jako dědeček z otcovy strany uveden Josef Walsch. Další spojovací doklad k W1–W2.
+1 NOTE W3; Sklené, snímek 29, zápis 13. 1. 1803; https://www.familysearch.org/ark:/61903/3:1:33S7-95DP-9D3T?i=28
+0 @SW4@ SOUR
+1 TITL Přepis oddavek: Josef Walsch a Johanna Fuchs (1750)
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT 11. 1. 1750. Ženich Josef Walsch, otec Mathes; nevěsta Johanna Fuchs z Greifendorfu (Hradec nad Svitavou), otec Barthl Fuchs. Svědci Martin Schlögel a Georg Neubauer, oba sedláci. Autorský přepis samostatné matriky z archivu Litomyš
+2 CONC l, nikoli snímek originálu.
+1 NOTE W4; Sklené (Glaselsdorf), soubor M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 121, č. zápisu 120; https://www.matriken.de/wiki/index.php?title=Datei:M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls
+0 @SW5@ SOUR
+1 TITL Přepis křtu Josefa Walsche (1725)
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT 19. 3. 1725. Josef, otec Mathes Walsch a matka Christina; kmotři Peter Sulke a Walburga Echele, žena Georga Echele. Přepis, originální snímek nenalezen.
+1 NOTE W5; Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 349, č. 348; https://www.matriken.de/wiki/index.php?title=Datei:M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls
+0 @SW6@ SOUR
+1 TITL Přepis úmrtí Josefa Walsche (1775)
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT 30. 1. 1775, Josef Walsch, sedlák, dům č. 6, 50 let. Věk se shoduje přibližně s křtem 19. 3. 1725 (49 let a 10 měsíců). Přepis, originální snímek nenalezen.
+1 NOTE W6; Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515; https://www.matriken.de/wiki/index.php?title=Datei:M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls
+0 @SW7@ SOUR
+1 TITL Přepis oddavek: Mathes Walsch a Christina Schlögel (1718)
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT 23. 11. 1718. Ženich Mathes Walsch, syn Andrease; nevěsta Christina Schlögel, dcera Valentina. Svědci Andreas Richter a Veith Wolf. Záznam dává oba rodiče Josefa 1725 (W5); identita otců stejného jména vyžaduje další ověření
+2 CONC . Přepis, nikoliv snímek originálu.
+1 NOTE W7; Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 56, č. 55; https://www.matriken.de/wiki/index.php?title=Datei:M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls
+0 @SW8@ SOUR
+1 TITL Přepis úmrtí – starší Walschovi a Schlögelovi
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT Kandidáti: Salomena Schlögl, manžel Valentin, 24. 9. 1707; Andreas Walsch 22. 4. 1715 (40 let) a jiný Andreas 23. 9. 1728 (59 let); Valentin Schlögl 10. 6. 1720 (69 let); Ludmilla Walsch 17. 3. 1746 (68 let); Christina Walsch 24. 3. 174
+2 CONC 9 (63 let). Totožnost s přímými předky není potvrzená; žádná tato životní data nepřebíráme jako jistá.
+1 NOTE W8; Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 114, 167, 223, 274, 398 a 419; https://www.matriken.de/wiki/index.php?title=Datei:M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls
+0 @SW9@ SOUR
+1 TITL Přepis oddavek – dva Andreasové Walschové
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT 25. 11. 1697 Andreas Walsch, syn zesnulého Mathese, a Ludmilla Schlögel, dcera Georga. Dne 21. 1. 1714 Andreas Walsch, vdovec, a Barbara Wolf, dcera zesnulého Hanse. Nelze bezpečně určit, který Andreas byl otcem Mathese ze sňatku 171
+2 CONC 8.
+1 NOTE W9; Sklené, M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 13 a 41; https://www.matriken.de/wiki/index.php?title=Datei:M23_2327_O_Hochzeiten_Glaselsdorf_1688-1784.xls
+0 @SW10@ SOUR
+1 TITL Přepis křtů – rodiny Walsch a Schlögel
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT 19. 10. 1690 Martin, syn Valentina Schlögla a Salomeny. 1717 Ludmilla uvedena jako vdova Andrease. Mathes a Christina mají děti Veroniku 15. 1. 1721, Martina a Andrease 7. 11. 1722, Josefa W5. Josef a Johanna mají Annu 18. 3. 1750, Katha
+2 CONC rinu 19. 2. 1752 a Martina 10. 10. 1754; 16. 9. 1775 Johanna uvedena jako manželka zesnulého Josefa Walsche, sedláka. Přepis má mezery 1754–1772, samotný křest Mathiase 1761 je doložen W1.
+1 NOTE W10; Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706; https://www.matriken.de/wiki/index.php?title=Datei:M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls
+0 @SD1@ SOUR
+1 TITL Sňatek Josefa Ducháčka a Leopoldiny Janků
+1 AUTH FamilySearch
+1 TEXT 17. 9. 1907. Josef narozen 20. 5. 1876, Leopoldina 16. 2. 1887.
+1 NOTE D1; Vítějeves, kniha 130-4326, snímek 68, spodní řádek; https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S1-VCDL?i=67
+0 @SD2@ SOUR
+1 TITL Křest Josefa Ducháčka
+1 AUTH FamilySearch
+1 TEXT Narozen 20. 5., křest 21. 5. 1876. Rodiče Josef Ducháček a Veronika Kovářová.
+1 NOTE D2; Vítějeves č. 82, snímek 61, druhý řádek; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-V9WD?i=60
+0 @SD3@ SOUR
+1 TITL Sňatek Josefa Ducháčka a Veroniky Kovářové
+1 AUTH FamilySearch
+1 TEXT 11. 2. 1873. Josef obuvník. Veronika narozená 7. 10. 1845.
+1 NOTE D3; Vítějeves (Heinzendorf), snímek 93, strana 90, první řádek; https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S1-JT3D?i=92
+0 @SD4@ SOUR
+1 TITL Křest Josefa Ducháčka
+1 AUTH FamilySearch
+1 TEXT 19. 3. 1847. Rodiče Jakub Ducháček a Kateřina Kovářová.
+1 NOTE D4; Vítějeves č. 86, snímek 73, první řádek; https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S1-JJYC?i=72
+0 @SD5@ SOUR
+1 TITL Sňatek Jakuba Ducháčka a Kateřiny Kovářové
+1 AUTH FamilySearch
+1 TEXT 4. 2. 1840. Jakub asi 35 let, domkář č. 86, syn Daniela a Anny.
+1 NOTE D5; Vítějeves (Heinzendorf), snímek 14, druhý řádek; https://www.familysearch.org/ark:/61903/3:1:3QS7-89S1-J5H9?i=13
+0 @SD6@ SOUR
+1 TITL Sňatek Daniela a Anny Ducháčkových
+1 AUTH FamilySearch
+1 TEXT 22. 7. 1799. Daniel asi 23 let, Anna asi 25 let, dcera Matěje domkáře č. 66.
+1 NOTE D6; Vítějeves, snímek 24, poslední řádek; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-J2V5?i=23
+0 @SD7@ SOUR
+1 TITL Křest Daniela Ducháčka
+1 AUTH FamilySearch
+1 TEXT 2. 1. 1776. Rodiče Jakub, domkář č. 86, a Marina (nejisté čtení).
+1 NOTE D7; Snímek 20, strana 35, první zápis 1776 vpravo; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-J46Q?i=19
+0 @SD8@ SOUR
+1 TITL Jmenný rejstřík křtů 1670–1834
+1 AUTH FamilySearch
+1 TEXT Pomocný pramen; vlastní matrika D7 má vyšší důkazní váhu.
+1 NOTE D8; M-20 5592, snímek 19; https://www.familysearch.org/ark:/61903/3:1:3QS7-99S1-JSKV?i=18
+0 @SS1@ SOUR
+1 TITL Sňatek Petra Salaje a Veroniky Kuraňové
+1 AUTH FamilySearch
+1 TEXT 30. 1. 1871. Petrus Szalay, 26 let, Huty č. 64; Veronica Kurany, 17 let, Malé Borové č. 24; oba svobodní a římskokatolického vyznání. Svědci Adamus Gajdos a Adamus Jurovcsin (čtení nejisté), trojí ohlášky, poznámka o pěš
+2 CONC ím pluku patrně č. 70 a 7. rotě. Jméno Paulus v jiném záznamu 1870 označuje svědka, nikoliv tohoto ženicha. Přesný odkaz na konkrétní snímek zatím není evidován; odkaz vede na celý film.
+1 NOTE S1; Huty, sv. 288, film 004945131, zápis č. 4; https://www.familysearch.org/search/film/004945131
+0 @SS2@ SOUR
+1 TITL Křest Pétera Szalaye
+1 AUTH FamilySearch
+1 TEXT 19. 3. 1845. Rodiče János Szalay a Mária Piszon, římskokatolíci. Kmotři pravděpodobně Tholt László a Mária Vakanová; farář Szurmay János. Totožnost s ženichem 1871 velmi pravděpodobná.
+1 NOTE S2; Huty, sv. 288, film 004945130; https://www.familysearch.org/search/film/004945130
+0 @SS3@ SOUR
+1 TITL Křest Tomáše Salaje
+1 AUTH FamilySearch
+1 TEXT Narozen 21. 12. 1894, křest 23. 12. 1894, Huty č. 59. Rodiče Petrus Szalay, sklenář, a Veronica Kuran, prostého stavu; římskokatolíci. Kmotři Petrus Mikula, sklenář v Hutech, a Catharina Szalay (patrně Novoť); jejich příbuzno
+2 CONC st nedoložena. Přípis: sňatek s vdovou Annou (patrně Fuzia, dříve čteno Jurina) 15. 5. 1923 v Hutech; rodné příjmení neuvádí.
+1 NOTE S3; Huty, sv. 289, film 004945131, zápis č. 51; https://www.familysearch.org/search/film/004945131
+0 @SS4@ SOUR
+1 TITL Rodinné matriční doklady Salajových a Kučerových
+1 AUTH Rodinný archiv
+1 TEXT Originály z rodinného archivu znovu přečteny 30. 12. 2026. Rodný list Marie, Slatinice, sv. V, 1930, str. 117, č. 4, vydán 24. 11. 1956: matka Anna Salajová, narozená 6. 2. 1894, v domácnosti; její rodiče v přepisu „Michal Jak
+2 CONC da a jeho manželka Anna Vakano… v Kutách na Slovensku“. Oddací list, Lutín, sv. 1, 1956, str. 69, č. 21, 29. 12. 1956: matka nevěsty „Anna roz. Gyzdová nar. 6.2.1894.“ Úmrtní listy Marie (13. 10. 2012), Františka (19. 4. 20
+2 CONC 04) a Tomáše (5. 7. 2001) znovu ověřeny, data odpovídají. Tomáš 1927 zemřel v Boskovicích č. 179, František 1932 v Letovicích č. 55, Marie v Rozhraní č. 51. Trvalé bydliště všech tří v Rozhraní č. 51. František při 
+2 CONC sňatku v Rozhraní č. 67, Marie ve Svitavách (Kolárova ul.; č. nejisté). Svědci Jaroslav Jílek a František Salaj (příbuznost neověřena). Soukromé skeny nejsou publikovány.
+1 NOTE S4; Rodné, oddací a úmrtní doklady; soupis z 26. 12. 2026
+0 @SG1@ SOUR
+1 TITL Narození a křest Anny Gazdové
+1 AUTH FamilySearch
+1 TEXT Narozena 6. 2. 1894, pokřtěna 7. 2. 1894, Huty. Rodiče Michael Gazda a Anna Vahan, římskokatolíci. Přesná shoda dne narození s rodinnými doklady S4 potvrzuje identitu a opravuje dřívější přepisy Jakda/Gyzda a Vakano. Originá
+2 CONC lní snímek ověřen 30. 12. 2026.
+1 NOTE G1; Huty, DGS 004945131, item 2, snímek 44/58, zápis č. 4 roku 1894; https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-BXH
+0 @SG2@ SOUR
+1 TITL Sňatek Michala Gazdy a Anny Vahanové
+1 AUTH FamilySearch
+1 TEXT 9. 5. 1892. Michael Gazda, 27 let, vdovec, Huty č. 87; Anna Vahan, 22 let, svobodná, Huty č. 91. Oba římskokatolíci. Shoda adres a věku s G3 a G4 podporuje jejich totožnost. Originální snímek ověřen 30. 12. 2026.
+1 NOTE G2; Huty, DGS 004945131, snímek 243/282 (celý film), str. 15–16, zápis č. 12; https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-BCC
+0 @SG3@ SOUR
+1 TITL Narození a křest Michala Gazdy 1864
+1 AUTH FamilySearch
+1 TEXT 2. 10. 1864 narozen i pokřtěn Michael, manželský syn Joannes Gazda a Susanna Hlavajcsik, Huty č. 87. Shoda čp., jména a věku se sňatkem G2 je silná; totožnost ověřit i prvním sňatkem a úmrtím první manželky.
+1 NOTE G3; Huty, DGS 004945131, item 1, snímek 32/175, zápis č. 38; https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQW-9MZM
+0 @SG4@ SOUR
+1 TITL Narození a křest Anny Vahanové 1870
+1 AUTH FamilySearch
+1 TEXT 31. 1. 1870 narozena i pokřtěna Anna, dcera Josepha Vahana a Johanny Shott (varianty Sholth/Schott), Huty č. 91. Adresa odpovídá nevěstě G2, věk 22 let souhlasí.
+1 NOTE G4; Huty, DGS 004945131, snímek 43/282, zápis č. 8; https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-1CS
+0 @SG5@ SOUR
+1 TITL Starší stejnojmenná dcera Vahanových 1868
+1 AUTH FamilySearch
+1 TEXT Anna roku 1868, rovněž dcera Josepha Vahana a Johanny Sholth, Huty č. 91. Obě dívky mají stejné rodiče. Úmrtí stejnojmenné Anny v témže domě 19. 2. 1869 (G6) silně podporuje rozlišení obou dcer.
+1 NOTE G5; Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18; https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-1C4
+0 @SG6@ SOUR
+1 TITL Úmrtí starší Anny Vahanové 1869
+1 AUTH FamilySearch
+1 TEXT Anna Vahan, Huty č. 91, zemřela 19. 2. 1869, pohřeb 22. 2. 1869. Originál ověřen; rodiče nejsou uvedeni, věk v rubrice není dostatečně čitelný. Shoda jména a domu s G5 podporuje ztotožnění se starší dcerou, a v návaznosti
+2 CONC  na G2 a G4 identifikaci mladší Anny.
+1 NOTE G6; Huty, DGS 004945131, snímek 141/282, zápis č. 10 roku 1869; https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-B2T?i=140
+0 @SS5@ SOUR
+1 TITL Sňatek Jána Szalaye a Márie Piszonyové
+1 AUTH FamilySearch
+1 TEXT 8. 2. 1824. Joan. Szallay 24 let, Mária Piszony 18 let, oba svobodní. Svědci Joannes Szivak a Michael Polešan (čtení nejisté). Dispenz pokrevní příbuznosti ve čtvrtém rovném stupni; společný předek není jmenován.
+1 NOTE S5; Huty, sv. 287, film 004945130; https://www.familysearch.org/search/film/004945130
+0 @SS6@ SOUR
+1 TITL Možný křest Jána Szalaye
+1 AUTH FamilySearch
+1 TEXT 26. 12. 1800. Joannes, rodiče Math. Szalay a Mar. Viparina, římskokatolíci. Kmotři pravděpodobně Josephus Kucsmik a Susanna Doru(y)ak. Při sňatku 1824 by mu bylo 23 let a měsíc, matrika uvádí 24 let. Totožnost není jistá.
+1 NOTE S6; Huty, sv. 287, film 004945130; https://www.familysearch.org/search/film/004945130
+0 @SS7@ SOUR
+1 TITL Sňatek Matyáše Szalaje a Márie Vipariny
+1 AUTH FamilySearch
+1 TEXT 30. 1. 1797. Mathias Szalaj 25 let, Maria Viperina / Viparina 21 let, katolíci, svobodní. Svědci patrně Mathias Figus a Joannes Figus, oddával kaplan, bez dispenzu (sine). Vazba na přímou větev čeká na ověření.
+1 NOTE S7; Huty, sv. 287, film 004945130; https://www.familysearch.org/search/film/004945130
+0 @SS8@ SOUR
+1 TITL Možný křest Matyáše Szalaje
+1 AUTH FamilySearch
+1 TEXT Rodiče Adam a Sofie; příjmení může být Sally nebo Pally, nelze bezpečně určit. Kmotři předběžně Joannes Adami a Maria Revelly; lokalita patrně Dlhá Lúka (Hosszúrét). Při sňatku 1797 by mu bylo 27 let a 8 měsíců, záp
+2 CONC is uvádí 25. Sousední křest Josefa 12. 5. uvádí kmotra Adama Viparinu; není to důkaz příbuznosti.
+1 NOTE S8; Kvačany, sv. 408, 16. 5. 1769; https://www.minv.sk/swift_data/source/verejna_sprava/sa_v_ziline/archiv_zilina/inventare/Zbierka%20cirkevnych%20matrik%201%20cast.pdf#page=178
+0 @SK1@ SOUR
+1 TITL Sňatek Františka Kučery a Josefy Peterkové
+1 AUTH Matrika oddaných
+1 TEXT Farní kostel ve Svojanově. Přepis rubriky Ženich a nevěsta a části poznámek: František Kučera, obuvnický pomocník v Sulkovci čp. 15, narozený v Sulkovci čp. 22, soudní okres Kunštát, politický okres Boskovice na Moravě, m
+2 CONC anželský syn katolických rodičů: Josefa Kučery, zemědělského dělníka v Sulkovci čp. 15, a Josefy, manželské dcery Ignáce Krčila, podruha v Sulkovci. Josefa Peterková, dělnice ve tkalcovské továrně, bytem v Hlásnici čp.
+2 CONC  22, narozená v Hlásnici čp. 22, soudní a politický okres Polička, manželská dcera katolických rodičů: Václava Peterky, domkáře v Hlásnici čp. 22, a Marie, rodem Peterkové z Hlásnice čp. 14. Ženich narozen v Sulkovci čp.
+2 CONC  22 dne: 2. března 1906. Rodný a křestní list z farního úřadu v Sulkovci ddto 9. IV. 1930, čís. 50. Nevěsta narozena v Hlásnici čp. 22 dne: 26. ledna 1907. /: Matr. L, fol. 108 :/
+1 NOTE K1; Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+0 @SK2@ SOUR
+1 TITL Sňatek Josefa Kučery a Josefy Krčilové
+1 AUTH Matrika oddaných
+1 TEXT 6. 10. 1896. Josef, 26 let, tkadlec ze Svitávky, syn zemřelého Václava Kučery, podruha z Damašku, a Františky rozené Kinclové. Josefa, 29 let, Sulkovec č. 13, dcera Ignáce Krčila a Josefy rozené Dvořákové. Přesný odkaz dosu
+2 CONC d nezachycen.
+1 NOTE K2; Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+0 @SK3@ SOUR
+1 TITL Sňatek Václava Kučery a Františky Kinclové
+1 AUTH Matrika oddaných
+1 TEXT Václav Kučera, podruh v Rybném č. 59, nar. 26. 2. 1842, manželský syn Václava Kučery, podruha tamtéž, a Kateřiny rozené pravděpodobně Soblasa (?) z Hlubokého. Františka Kinclová nar. 29. 11. 1832, evangelického vyznání, d
+2 CONC cera Jiřího Kincla, chalupníka z Damašku č. 14, a Kateřiny rozené Vít (?) z Kamence č. 72 (čtení k ověření). Ohlášky 13., 20. a 27. 9. 1868; kopulační akta jsou dle poznámky v telecím farním archivu, fasc. 11 pro rok 186
+2 CONC 8. Signaturu knihy i přesný odkaz nutno doplnit.
+1 NOTE K3; 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
+0 @SST1@ SOUR
+1 TITL Rodinná linie Štěrbových
+1 AUTH Rodinný výzkum
+1 TEXT Věra Štěrbová, Vilém (*11. 10. 1902, Prostřední Poříčí č. 41), Vincenc (*16. 11. 1871), Fabián Štěrba a Antonie Škrobová (pravopis nejistý). Přímá linie dle rodinného soupisu; přesné odkazy a každou rodičovskou vazb
+2 CONC u je třeba ještě doložit.
+1 NOTE ST1; Soupis a rodinné údaje z 28. 12. 2026
+0 @SST2@ SOUR
+1 TITL Starší sňatky Štěrbových – vodítka
+1 AUTH Matriční index
+1 TEXT Ondřej Štěrba – Růžena Kolářová (1708, Veselka, str. 102); Jan – Mariana Kolářová (1715, Veselka, str. 107); Tomáš – Růžena Škaroupková (1716, Veselka, str. 108); Jan – Veronika Tomášová (1734, Poříčí, str. 12
+2 CONC 2); Josef – Mariana Rektorová (1737, Veselka, str. 123). Neprokázaná návaznost na Fabiána.
+1 NOTE ST2; Křetín, kniha 392
+0 @SS9@ SOUR
+1 TITL WikiTree – vodítka Szalay
+1 AUTH WikiTree
+1 TEXT Možný Paul (*7. 1. 1827) jako starší syn Jána a Márie. Možní sourozenci Tomáše 1894: Eva (*13. 1. 1875), Maria (*3. 1. 1876), Anna (*13. 9. 1878), Josephzus a Josephus (možná dvě či duplicitní položky), Francisca Sziváková 
+2 CONC (*23. 1. 1886), Josephina, Agnes (*21. 3. 1890). Nepotvrzeno v matrikách; jde o výzkumné hypotézy.
+1 NOTE S9; Péter Szalay, profil Szalay-13, srovnání v soupisu z 26. 12. 2026; https://www.wikitree.com/wiki/Szalay-13
+0 @SR2@ SOUR
+1 TITL Rodinné vzpomínky na Adolfa a Věru Haškovy
+1 AUTH Rodinný archiv
+1 TEXT Rodinná vzpomínka: obě osoby pohřbeny ve Vítějevsi, možná zemřely v nemocnici ve Svitavách. Původní přibližná data úmrtí zpřesnil náhrobek H2; místo úmrtí dosud nedoloženo.
+1 NOTE R2; Rodokmen_po_mamince.drawio, Prameny a poznámky, soupis z 26. 12. 2026
+0 @SR3@ SOUR
+1 TITL Vítějevské družstvo – rejstříkové vodítko
+1 AUTH Veřejný rejstřík
+1 TEXT Adolf Haška z čp. 31 v představenstvu 1962–1973, Věra Hašková z čp. 66 v letech 1977–1980. Záznamy znovu neověřeny, identita stejných osob není jistá.
+1 NOTE R3; Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026; https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=530087&typ=UPLNY
+0 @SR4@ SOUR
+1 TITL Jednota Svitavy – rejstříkové vodítko
+1 AUTH Veřejný rejstřík
+1 TEXT Věra Hašková z čp. 66, uvedené datum narození 10. 9. 1940. Výpis neuvádí rodné příjmení ani místo narození; totožnost čeká na ověření. Datum shodné s H2.
+1 NOTE R4; Přepis výpisu v Rodokmen_po_mamince.drawio, 26. 12. 2026; https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=101265&typ=UPLNY
+0 @SK4@ SOUR
+1 TITL Peterka a Němcová 1905 – alternativní rejstříkové vodítko
+1 AUTH Matriční index
+1 TEXT Starší soupis uváděl Václava Peterku a Marii Němcovou, sňatek 1905; oddací originál dcery K1 však uvádí matku Marii rozenou Peterkovou. Bez ověření nepřiřazujeme alternativní pár k Josefě. Přesný odkaz na řádek indexu
+2 CONC  chybí.
+1 NOTE K4; Svojanov, kniha 7470, str. 135; dřívější soupis Rodokmen_po_mamince.drawio
+0 @SS10@ SOUR
+1 TITL Křest Agnes Szalay – vodítko z WikiTree
+1 AUTH FamilySearch
+1 TEXT Přesné matriční čtení a vztah Agnes k Tomášovi nejsou zatím ověřeny; odkaz zachován pro další výzkum.
+1 NOTE S10; Odkaz ze staršího soupisu Rodokmen_po_mamince.drawio, údaj 21. 3. 1890; https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-BGV?cc=1554443
+0 @SR1@ SOUR
+1 TITL Rodinný přehled – propojení obou stran
+1 AUTH Rodinný archiv
+1 TEXT Propojuje dědečky a babičky s výchozí osobou prostřednictvím anonymních uzlů matky a otce. Jména a data žijících příbuzných nejsou publikována.
+1 NOTE R1; Celý rodokmen, 26. 12. 2026
+0 @SM1@ SOUR
+1 TITL Vítějeves – originální mapa 1
+1 AUTH ČÚZK
+1 TEXT Územní kontext; není důkazem vlastnictví konkrétní parcely.
+1 NOTE M1; Stabilní katastr, 1839; https://ags.cuzk.cz/archiv/openmap.html?typ=orm&idrastru=B2_a_4C_8265_1
+0 @SM2@ SOUR
+1 TITL Vítějeves – originální mapa 2
+1 AUTH ČÚZK
+1 TEXT Územní kontext; není důkazem vlastnictví konkrétní parcely.
+1 NOTE M2; Stabilní katastr, 1839; https://ags.cuzk.cz/archiv/openmap.html?typ=orm&idrastru=B2_a_4C_8265_2
+0 @SM3@ SOUR
+1 TITL Vítějeves – originální mapa 3
+1 AUTH ČÚZK
+1 TEXT Územní kontext; není důkazem vlastnictví konkrétní parcely.
+1 NOTE M3; Stabilní katastr, 1839; https://ags.cuzk.cz/archiv/openmap.html?typ=orm&idrastru=B2_a_4C_8265_3
+0 @SM4@ SOUR
+1 TITL Vítějeves – císařský povinný otisk I + VI
+1 AUTH ČÚZK
+1 TEXT Územní kontext.
+1 NOTE M4; 1839; https://ags.cuzk.cz/archiv/openmap.html?typ=cioc&idrastru=B2_a_6C_8619-1_1
+0 @SM5@ SOUR
+1 TITL Vítějeves – císařský povinný otisk III
+1 AUTH ČÚZK
+1 TEXT Územní kontext.
+1 NOTE M5; 1839; https://ags.cuzk.cz/archiv/openmap.html?typ=cioc&idrastru=B2_a_6C_8619-1_3
+0 @SM6@ SOUR
+1 TITL Sklené – indikační skica, čp. 16
+1 AUTH Moravský zemský archiv
+1 TEXT Čp. 16, stavební parcela 42. Není prokázáno, že šlo o školu nebo vlastnictví Haškových.
+1 NOTE M6; MZA D9, 1835, sign. 0579, MOR057918350; https://www.mza.cz/indikacniskici/skica/detail/MOR057918350
+0 TRLR

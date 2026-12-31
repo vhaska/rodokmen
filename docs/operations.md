@@ -57,7 +57,8 @@ Po změně grafu nebo vzhledu ověř na počítači i mobilu:
 - [ ] Karta s úplným intervalem má správný poměr, neúplná karta je viditelně odlišena.
 - [ ] Detail osoby, zdroje, výřezy, ovládání světlého/tmavého režimu.
 - [ ] Historie zobrazuje poslední záznam a odkazy na existující commity.
-- [ ] GEDCOM a klasický SVG se stáhnou a lze otevřít.
+- [ ] GEDCOM a klasický SVG se stáhnou a lze otevřít; `npm run archive` před testy aktualizuje CSV i veřejný GEDCOM.
+- [ ] Sekce Osoby zobrazuje životní údaje, zdrojová ID a filtr mezer. Zkontroluj, že stažený GEDCOM obsahuje očekávané BIRT, DEAT, MARR, DATE, PLAC, SOUR.
 - [ ] Žádné žijící osoby nejsou identifikovány a žádné soukromé skeny nejsou veřejně vystaveny.
 
 Automatické testy nenahrazují kontrolu vzhledu v prohlížeči; při nedostupném prohlížeči zaznamenej omezení.

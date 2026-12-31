@@ -25,6 +25,8 @@ assert.equal(indi.length,people.length);assert.equal(roots[0].tag,'HEAD');assert
 assert.equal(get(get(roots[0],'GEDC')!,'VERS')?.value,'5.5.1');
 assert.equal(get(roots[0],'CHAR')?.value,'UTF-8');
 const personNode=(id:string)=>indi[people.findIndex(p=>p.id===id)];
+assert(sub(personNode('johann-ucitel'),'NOTE').some(n=>n.value.includes('Zdraví a příčina úmrtí')&&n.value.includes('Lungensucht')));
+assert(!sub(personNode('johanna-walsch'),'NOTE').some(n=>n.value.includes('Lungensucht')));
 const assertEvent=(id:string,tag:string,date:string,place?:string)=>{
  const ev=get(personNode(id),tag);assert(ev,id+' '+tag+' missing');assert.equal(get(ev,'DATE')?.value,date);
  assert.equal(get(ev,'PLAC')?.value,place);assert(get(ev,'SOUR'),'Event without citation '+id);

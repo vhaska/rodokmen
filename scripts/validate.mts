@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {existsSync,readdirSync} from 'node:fs';
 import { people, sources, relationships, unions, directPeople, directRelationships, collateralPeople, collateralIds } from '../src/data.ts';
+import { personNotes, personNotesFor, noteCategories } from '../src/archive/personNotes.ts';
 import { lifeDates, nameWithLifeDates } from '../src/model.ts';
 const personIds = new Set(people.map(p=>p.id));
 const sourceIds = new Set(sources.map(s=>s.id));
@@ -15,6 +16,18 @@ for(const p of people){
   validateSources(p.sources,p.id);
   for(const e of p.events||[])validateSources(e.sources,p.id+' '+e.label);
 }
+assert.equal(new Set(personNotes.map(n=>n.id)).size,personNotes.length,'Duplicate person note ID');
+for(const n of personNotes){
+  const p=people.find(p=>p.id===n.personId);
+  assert(p&&!p.placeholder,'Person note must belong to a historical person: '+n.id);
+  assert(n.text.trim()&&noteCategories.includes(n.category),'Missing note text or category '+n.id);
+  assert(['documented','probable','uncertain','family'].includes(n.status),'Invalid note confidence '+n.id);
+  validateSources(n.sources,n.id);
+  assert(n.sources.every(id=>p.sources.includes(id)||p.events?.some(e=>e.sources.includes(id))),'Note source must explicitly refer to the owner: '+n.id);
+}
+assert(personNotesFor('johann-ucitel').some(n=>n.id==='johann-ucitel-cause'));
+assert(!personNotesFor('johanna-walsch').some(n=>n.id==='johann-ucitel-cause'),'Spouse note leaked');
+assert(personNotesFor('public-root').length===0);
 const edgeKeys = new Set<string>();
 for(const r of relationships){
   assert(personIds.has(r.parent)&&personIds.has(r.child),'Invalid parent link');

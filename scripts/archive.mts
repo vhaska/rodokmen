@@ -3,6 +3,7 @@ import { people,relationships,unions,sources,collateralIds } from '../src/data.t
 import { confidence,branches } from '../src/model.ts';
 import { vitalCoverage } from '../src/facts.ts';
 import { gedcom } from '../src/gedcom.ts';
+import { personNotes } from '../src/archive/personNotes.ts';
 const publicPeople=people.filter(p=>!p.placeholder);
 const publicIds=new Set(publicPeople.map(p=>p.id));
 const csv=(rows:unknown[][])=>'\uFEFF'+rows.map(row=>row.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(';')).join('\r\n')+'\r\n';
@@ -14,6 +15,7 @@ export const archiveFiles:Record<string,string>={
  'public/rodokmen.ged':gedcom(true),
  'exports/persons.csv':csv([['ID','Jméno','Rodné jméno','Varianty','Větev','Vedlejší','Pohlaví','Životní roky / zmínka','Obecná lokalita','Povolání','Jistota osoby','Souhrn','Prameny'],...publicPeople.map(p=>[p.id,p.name,p.birthName,p.aliases?.join(' | '),branches[p.branch].name,collateralIds.has(p.id)?'ano':'ne',p.sex,p.years,p.place,p.occupation,confidence[p.status],p.summary,p.sources.join(', ')])]),
  'exports/events.csv':csv([['Osoba ID','Osoba','Partner ID','Partner','Typ','Událost','Datum','Místo','Stav','Prameny','Poznámka'],...publicPeople.flatMap(p=>(p.events||[]).map(e=>[p.id,p.name,'','',e.kind,e.label,e.date,e.place,confidence[e.status],e.sources.join(', '),e.note])),...unions.filter(u=>publicIds.has(u.a)&&publicIds.has(u.b)).map(u=>[u.a,people.find(p=>p.id===u.a)?.name,u.b,people.find(p=>p.id===u.b)?.name,'union','Sňatek / partnerství',u.date,u.place,confidence[u.status],u.sources.join(', '),u.note])]),
+ 'exports/person-notes.csv':csv([['Poznámka ID','Osoba ID','Kategorie','Poznámka','Doloženo k datu','Místo','Stav','Prameny'],...personNotes.filter(n=>publicIds.has(n.personId)).map(n=>[n.id,n.personId,n.category,n.text,n.attested,n.place,confidence[n.status],n.sources.join(', ')])]),
  'exports/relationships.csv':csv([['Rodič ID','Dítě ID','Stav','Prameny','Poznámka'],...relationships.filter(r=>publicIds.has(r.parent)&&publicIds.has(r.child)).map(r=>[r.parent,r.child,confidence[r.status],r.sources.join(', '),r.note])]),
  'exports/sources.csv':csv([['ID','Název','Archiv','Signatura / snímek','Přepis / popis','Typ','Odkaz','Veřejné výřezy'],...sources.map(s=>[s.id,s.title,s.archive,s.reference,s.description,s.type,s.url,s.excerpts?.map(e=>e.file).join(', ')])]),
  'research/coverage.md':[

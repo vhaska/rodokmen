@@ -1,6 +1,7 @@
 import { people, relationships, unions, sources, collateralIds } from './data.ts';
 import { confidence, type Event, type Person, type Union } from './model.ts';
 import { notesForPerson } from './researchNotes.ts';
+import { personNotesFor } from './archive/personNotes.ts';
 import { includesKind } from './facts.ts';
 
 const months=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
@@ -89,6 +90,7 @@ export function gedcom(includeCollateral=false,includeHypotheses=true,includeAno
     used.add(tag);event(tag,e);
    }
   }
+  if(!p.placeholder)for(const n of personNotesFor(p.id)){if(!includeHypotheses&&isHypothesis(n.status))continue;add(1,'NOTE',[n.category,n.attested?'Doloženo k datu: '+n.attested:'',n.place,confidence[n.status],n.text,'Prameny: '+n.sources.join(', ')].filter(Boolean).join('; '));}
   if(!p.placeholder)for(const n of notesForPerson(p.id)){add(1,'NOTE','Výzkum: '+n.title+'; '+n.reason+'; Další krok: '+n.next+'; prameny '+n.sources.join(', '));}
   for(const f of families.values()){
    if(f.parents.includes(p.id))pointer(1,'FAMS',f.id);

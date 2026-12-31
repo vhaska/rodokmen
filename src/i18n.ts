@@ -4,6 +4,19 @@ export type Translation = readonly [german:string,english:string];
 
 // Czech source labels are keys: changed/unknown source wording falls back to the original.
 const rows = `
+Osobní poznámky z pramenů|Persönliche Anmerkungen aus Quellen|Personal notes from sources
+Doloženo k datu|Belegt zum Zeitpunkt|Attested on
+Vyznání|Konfession|Religious affiliation
+Povolání a společenský stav|Beruf und sozialer Stand|Occupation and social status
+Bydliště a majetek|Wohnort und Besitz|Residence and property
+Vzdělání a gramotnost|Bildung und Alphabetisierung|Education and literacy
+Vojenská služba|Militärdienst|Military service
+Zdraví a příčina úmrtí|Gesundheit und Todesursache|Health and cause of death
+Rodinný stav|Familienstand|Marital status
+Kmotři a svědci|Paten und Zeugen|Godparents and witnesses
+Jméno a jazyk|Name und Sprache|Name and language
+Stěhování|Umzug und Migration|Migration
+Rodinná vzpomínka|Familienerinnerung|Family recollection
 Rodokmen|Stammbaum|Family tree
 Osoby|Personen|People
 Prameny|Quellen|Sources

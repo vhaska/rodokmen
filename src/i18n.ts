@@ -760,6 +760,7 @@ Object.assign(translations,{
     "Mitglied des Genossenschaftsvorstands; das Jednota-Register nennt dasselbe Geburtsdatum, Identität ungeprüft.",
     "Cooperative board member; the Jednota register gives the same birth date, identity unverified."
   ],
+  "Při sňatku dcery výslovně uveden jako již zemřelý; přesné datum a místo neznámé.": ["Bei der Heirat seiner Tochter ausdrücklich als bereits verstorben vermerkt; genaues Datum und Ort unbekannt.","Explicitly recorded as already deceased at his daughter’s marriage; exact date and place unknown."],
   "Při sňatku syna už byl zemřelý.": [
     "Bei der Heirat des Sohnes bereits verstorben.",
     "Already deceased when his son married."

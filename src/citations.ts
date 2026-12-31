@@ -13,6 +13,8 @@ const moravian=(record:string):CitationData=>({custodian:mza,collection:moravia,
 // Verified source details recorded during the 31 December 2026 examination of the originals.
 // H3's book number is a recorded locator, not a confirmed archival signatura.
 const archiveCitations:Record<string,CitationData>={
+ H19:moravian("Římskokatolická farnost Sulíkov, rejstřík oddaných č. 817 (1850–1949), 28. 6. 1897, snímek 32/42, pravá strana, odkaz s. 60 (strana rejstříku neověřena), Františka Svobodová a Adolf Haške"),
+ H20:moravian("Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), oddíl Rozsíčka, 28. 6. 1897, s. 60, snímek 81/169, první zápis vlevo, Adolf Haške a Františka Svobodová"),
  D9:eastern('Římskokatolická farnost Bělá nad Svitavou, matrika křtů 1771–1784, kniha 13-60 (archivní signaturu ověřit), Vítějeves č. 66, 12. 7. 1774, Anna Ducháčková, str. 24, snímek 15/83, první zápis vlevo'),
  D10:eastern('Římskokatolická farnost Bělá nad Svitavou, matrika N/O/Z 1738–1770, kniha 13-6 (archivní signaturu ověřit), Vítějeves, 7. 4. 1738, křest Jakuba, rejstříková str. 2, snímek 6/184, druhý viditelný zápis vlevo'),
  D11:eastern('Římskokatolická farnost Bělá nad Svitavou, matrika N/O/Z 1738–1770, kniha 13-6 (archivní signaturu ověřit), Vítějeves, 3. 2. 1740, křest Matěje, rejstříková str. 5, snímek 9/184, pravá strana, první únorový zápis'),

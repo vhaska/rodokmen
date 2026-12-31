@@ -1,8 +1,8 @@
 import type { Relationship, Union, Confidence } from '../model.ts';
 const r=(parent:string,child:string,status:Confidence,sources:string[],note?:string):Relationship=>({parent,child,status,sources,note});
 export const directRelationships:Relationship[]=[
-  r('josef-svoboda-rosicka-otec','frantiska-svobodova','documented',['H17']),
-  r('frantiska-bednarova','frantiska-svobodova','documented',['H17']),
+  r('josef-svoboda-rosicka-otec','frantiska-svobodova','documented',['H17','H20']),
+  r('frantiska-bednarova','frantiska-svobodova','documented',['H17','H20']),
   r('josef-svoboda-rosicka-vymenkar','josef-svoboda-rosicka-otec','documented',['H17']),
   r('marie-machackova','josef-svoboda-rosicka-otec','documented',['H17']),
   r('josef-bednar-petrov','frantiska-bednarova','documented',['H17']),
@@ -18,8 +18,8 @@ export const directRelationships:Relationship[]=[
   r('mathias-walsch','johanna-walsch','documented',['H5','W11']),
   r('barbara-walsch-1789','johanna-walsch','probable',['W2','W11'],'Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.'),
   r('johann-ucitel','jan-1818','documented',['H5']),r('johanna-walsch','jan-1818','documented',['H5']),
-  r('jan-1818','adolf-1872','probable',['H3','H5','H10','H11'],'Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.'),
-  r('terezie-meisl','adolf-1872','documented',['H3']),r('adolf-1872','adolf-1905','family',['H1']),r('frantiska-svobodova','adolf-1905','family',['H1']),
+  r('jan-1818','adolf-1872','probable',['H3','H5','H10','H11','H20'],'Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.'),
+  r('terezie-meisl','adolf-1872','documented',['H3','H20']),r('adolf-1872','adolf-1905','family',['H1']),r('frantiska-svobodova','adolf-1905','family',['H1']),
   r('adolf-1905','adolf-1934','family',['H1']),r('marie-1910','adolf-1934','family',['H1']),
   r('jakub-1700','daniel-1776','documented',['D7']),r('marina','daniel-1776','documented',['D7'],'Nejisté je čtení jména, nikoli existence matky.'),
   r('matej-duchacek','anna-duchackova','documented',['D6','D9']),r('marina-matej-1774','anna-duchackova','documented',['D9'],'Nejisté je čtení křestního jména matky, nikoliv mateřství.'),
@@ -63,7 +63,7 @@ export const collateralRelationships:Relationship[]=[
 export const relationships:Relationship[]=[...directRelationships,...collateralRelationships];
 const u=(a:string,b:string,status:Confidence,sources:string[],date?:string,note?:string,place?:string):Union=>({a,b,status,sources,date,note,place});
 export const unions:Union[]=[
- u('josef-svoboda-rosicka-otec','frantiska-bednarova','documented',['H17']),
+ u('josef-svoboda-rosicka-otec','frantiska-bednarova','documented',['H17','H20']),
  u('josef-svoboda-rosicka-vymenkar','marie-machackova','documented',['H17']),
  u('josef-bednar-petrov','terezie-vavruska','documented',['H17']),
 
@@ -71,7 +71,7 @@ export const unions:Union[]=[
  u('josef-walsch-1725','johanna-fuchs','documented',['W4'],'11. 1. 1750','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),
  u('mathias-walsch','barbara-walsch-1789','probable',['W2','W11'],'19. 7. 1789','Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.','Sklené č. 6'),
  u('johann-ucitel','johanna-walsch','documented',['H5']),u('jan-1818','terezie-meisl','probable',['H4'],'12. 6. 1860',undefined,'Křenov'),
- u('adolf-1872','frantiska-svobodova','documented',['H1','H2','H16']),u('adolf-1905','marie-1910','family',['H1']),u('adolf-1934','vera-1940','family',['H2']),
+ u('adolf-1872','frantiska-svobodova','documented',['H1','H2','H16','H19','H20'],'28. 6. 1897',undefined,'Rozsíčka, farnost Sulíkov'),u('adolf-1905','marie-1910','family',['H1']),u('adolf-1934','vera-1940','family',['H2']),
  u('jakub-1700','marina','documented',['D7']),u('matej-duchacek','marina-matej-1774','documented',['D9'],undefined,'Doloženi jako rodiče Anny; datum sňatku neznámé.','Vítějeves'),u('daniel-1776','anna-duchackova','documented',['D6'],'22. 7. 1799',undefined,'Vítějeves'),
  u('jakub-1805','katerina-kovarova','documented',['D5'],'4. 2. 1840',undefined,'Vítějeves'),u('josef-1847','veronika-kovarova','documented',['D3'],'11. 2. 1873',undefined,'Vítějeves'),
  u('josef-1876','leopoldina-janku','documented',['D1'],'17. 9. 1907',undefined,'Vítějeves'),

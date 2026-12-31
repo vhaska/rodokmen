@@ -3,3 +3,6 @@ dist/
 .env*
 *.local
 private/
+exports/*.sqlite3
+exports/*.sqlite3-*
+src/archive/findings.ts.tmp

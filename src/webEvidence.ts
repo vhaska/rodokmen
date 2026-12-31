@@ -1,5 +1,5 @@
 import type {Source,Relationship,Union} from './model.ts';
-import {sources} from './archive/sources.ts';
+import {sources} from './data.ts';
 import {evidence} from './evidence.ts';
 import {researchNotes,type ResearchNote} from './researchNotes.ts';
 

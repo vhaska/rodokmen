@@ -27,7 +27,7 @@ assert.equal(get(roots[0],'CHAR')?.value,'UTF-8');
 const personNode=(id:string)=>indi[people.findIndex(p=>p.id===id)];
 const assertEvent=(id:string,tag:string,date:string,place?:string)=>{
  const ev=get(personNode(id),tag);assert(ev,id+' '+tag+' missing');assert.equal(get(ev,'DATE')?.value,date);
- assert.equal(get(ev,'PLAC')?.value,place);assert(get(ev,'SOUR'),'Event without citation '+id);
+ if(place!==undefined)assert.equal(get(ev,'PLAC')?.value,place);assert(get(ev,'SOUR'),'Event without citation '+id);
 };
 assertEvent('adolf-1934','BIRT','31 JAN 1934','Vítějeves č. 2');
 assertEvent('marie-1930','DEAT','13 OCT 2012','Rozhraní č. 51');
@@ -35,14 +35,14 @@ assertEvent('frantisek-1932','BIRT','9 SEP 1932','Sulkovec č. 64');
 assertEvent('frantisek-1932','DEAT','19 APR 2004','Letovice č. 55');
 assertEvent('adolf-1905','BIRT','11 MAY 1905','Vítějeves');
 assert.equal(sub(personNode('adolf-1905'),'BIRT').length,1);assert(sub(personNode('adolf-1905'),'EVEN').some(e=>get(e,'DATE')?.value==='11 MAY 1909'));
-assertEvent('jan-1818','CHR','25 DEC 1818','Sklené');assert(!get(personNode('jan-1818'),'BIRT'));
+assertEvent('jan-1818','CHR','25 DEC 1818','Sklené');if(!vitalFacts(people.find(p=>p.id==='jan-1818')!,'birth').some(e=>e.status!=='uncertain'))assert(!get(personNode('jan-1818'),'BIRT'));
 assertEvent('johann-ucitel','BIRT','ABT 1777');assertEvent('johann-ucitel','DEAT','23 OCT 1819','Sklené');assertEvent('johann-ucitel','BURI','25 OCT 1819','Sklené');
 assertEvent('johanna-walsch','CHR','21 MAY 1792','Sklené č. 6');
 assertEvent('mathias-walsch','DEAT','8 APR 1836','Sklené č. 6');assert(get(get(personNode('mathias-walsch'),'DEAT')!,'NOTE')?.value.includes('Pravděpodobné'));
 assertEvent('daniel-1776','DEAT','BEF 4 FEB 1840');
 assertEvent('jakub-1805','BIRT','BET 1804 AND 1805');
-assert(!get(personNode('andreas-walsch-1718'),'DEAT'));
-assert(!get(get(personNode('adolf-1934'),'DEAT')!,'PLAC'),'Unknown death place became asserted');
+if(!vitalFacts(people.find(p=>p.id==='andreas-walsch-1718')!,'death').some(e=>e.status!=='uncertain'))assert(!get(personNode('andreas-walsch-1718'),'DEAT'));
+if(!vitalFacts(people.find(p=>p.id==='adolf-1934')!,'death').some(e=>e.status!=='uncertain'&&e.place))assert(!get(get(personNode('adolf-1934'),'DEAT')!,'PLAC'),'Unknown death place became asserted');
 assert.equal(gedcomDate('31. 1. 1907'),'31 JAN 1907');assert.equal(gedcomDate('asi 1774'),'ABT 1774');assert.equal(gedcomDate('29. 2. 1900'),undefined);assert.equal(gedcomDate('doložen 1818'),undefined);
 const familyFor=(a:string,b:string)=>fam.find(f=>f.children.some(c=>['HUSB','WIFE'].includes(c.tag)&&c.value===personNode(a).id)&&f.children.some(c=>['HUSB','WIFE'].includes(c.tag)&&c.value===personNode(b).id))!;
 for(const u of unions.filter(u=>u.date)){

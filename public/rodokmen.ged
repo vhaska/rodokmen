@@ -187,8 +187,8 @@
 1 NAME Matěj /Walsch/
 2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX M
-1 NOTE Mathias Walsch; křest 1761; Doloženo v prameni; Otec Johanny podle H5; silně pravděpodobně Mathias pokřtěný 18. 2. 1761, syn Josefa a Johanny. Sňatek 1789 a kandidátní křest Johanny 1792 spojuje dům č. 6 a jména Mathes a Barba
-2 CONC ra. Křest Apollonie 1803 uvádí dědečka Josefa. Možné úmrtí 8. 4. 1836 v č. 6 zůstává bez přesného snímku a potvrzení.
+1 NOTE Mathias Walsch; křest 1761–1836; Doloženo v prameni; Otec Johanny podle H5; silně pravděpodobně Mathias pokřtěný 18. 2. 1761, syn Josefa a Johanny. Sňatek 1789 a kandidátní křest Johanny 1792 spojuje dům č. 6 a jména Mathes 
+2 CONC a Barbara. Křest Apollonie 1803 uvádí dědečka Josefa. V matrice zemřelých W12 je doloženo úmrtí 8. 4. 1836 v č. 6, výměnkář Mathias Walsch, 75 let; shoda věku i domu činí totožnost velmi pravděpodobnou.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené č. 6
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
@@ -205,24 +205,24 @@
 1 SOUR @SW11@
 2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
 1 SOUR @SW12@
-2 PAGE Sklené č. 6; úmrtní matrika M29-2392 k prověření
+2 PAGE Sklené, matrika zemřelých M29-2392 (1784–1856), snímek 62/89, levá strana, třetí zápis v dubnu 1836
 1 CHR
 2 DATE 18 FEB 1761
 2 PLAC Sklené
 2 NOTE Pravděpodobné
 2 SOUR @SW1@
 3 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
-1 EVEN
-2 TYPE Možné úmrtí Mathiase Walsche
+1 DEAT
 2 DATE 8 APR 1836
 2 PLAC Sklené č. 6
-2 NOTE K ověření; Bez přesného snímku a přímého odkazu; střední jistota.
+2 NOTE Pravděpodobné; Originální zápis: 75 let, výměnkář; shoda věku s W1 a čp. s W2.
 2 SOUR @SW12@
-3 PAGE Sklené č. 6; úmrtní matrika M29-2392 k prověření
+3 PAGE Sklené, matrika zemřelých M29-2392 (1784–1856), snímek 62/89, levá strana, třetí zápis v dubnu 1836
 1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
 2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
-2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?), nízká jistota, a Mathiasovo možné úmrtí 8. 4. 1836 (W12) jsou jen vodítka. ; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W
-2 CONC 2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Doložit Mathiasovo úmrtí W12 v M29-2392; porovnat všechny stejnojmenné rodiny.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
+2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?) zůstává nejisté. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobn
+2 CONC á díky čp. a věku.; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat př
+2 CONC ípadné stejnojmenné rodiny; W12 je již doložen originálem.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
 1 FAMC @FC96B18FC@
 2 STAT challenged
 2 NOTE Josef Walsch: Pravděpodobné (Křest W1 dokládá rodiče Mathiase 1761; identitu s otcem Johanny podporují dům, křest Apollonie a kandidátní křest Johanny W11.); Johanna Fuchs: Pravděpodobné (Křest W1 jmenuje matku Johannu, sňate
@@ -245,8 +245,9 @@
 3 PAGE Sklené, snímek 5, zápis 19. 7. 1789
 1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
 2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
-2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?), nízká jistota, a Mathiasovo možné úmrtí 8. 4. 1836 (W12) jsou jen vodítka. ; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W
-2 CONC 2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Doložit Mathiasovo úmrtí W12 v M29-2392; porovnat všechny stejnojmenné rodiny.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
+2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?) zůstává nejisté. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobn
+2 CONC á díky čp. a věku.; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat př
+2 CONC ípadné stejnojmenné rodiny; W12 je již doložen originálem.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
 1 FAMS @F62F4E1B1@
 0 @IC47CE704@ INDI
 1 NAME Johann /Haschke/
@@ -325,8 +326,9 @@
 3 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
 1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
 2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
-2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?), nízká jistota, a Mathiasovo možné úmrtí 8. 4. 1836 (W12) jsou jen vodítka. ; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W
-2 CONC 2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Doložit Mathiasovo úmrtí W12 v M29-2392; porovnat všechny stejnojmenné rodiny.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
+2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?) zůstává nejisté. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobn
+2 CONC á díky čp. a věku.; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat př
+2 CONC ípadné stejnojmenné rodiny; W12 je již doložen originálem.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
 1 FAMC @F62F4E1B1@
 2 STAT challenged
 2 NOTE Mathias Walsch: Doloženo v prameni; Barbara: Pravděpodobné (Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.)
@@ -2448,10 +2450,11 @@
 2 CONC H5 je silně pravděpodobná, ne definitivní.
 1 NOTE W11; Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
 0 @SW12@ SOUR
-1 TITL Kandidátní úmrtí Mathiase Walsche 1836
-1 AUTH Badatelská poznámka z 30. 12. 2026
-1 TEXT Možné úmrtí 8. 4. 1836, věk nečitelný. Původní snímek, číslo zápisu a přímý odkaz chybí; střední jistota. Nejde o potvrzené životní datum.
-1 NOTE W12; Sklené č. 6; úmrtní matrika M29-2392 k prověření
+1 TITL Úmrtí Mathiase Walsche 1836
+1 AUTH FamilySearch
+1 TEXT 8. 4. 1836, Sklené č. 6, Mathias (Mathäus) Walsch, Bauernauszügler (výměnkář), 75 let. Originální zápis znovu přečten 31. 12. 2026. Věk přesně odpovídá křtu 18. 2. 1761 a dům odpovídá sňatku W2. Totožnost s přímým 
+2 CONC předkem je silně pravděpodobná; soukromě uložena strana i detail, bez veřejné reprodukce.
+1 NOTE W12; Sklené, matrika zemřelých M29-2392 (1784–1856), snímek 62/89, levá strana, třetí zápis v dubnu 1836; https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-SMT?i=61
 0 @SW13@ SOUR
 1 TITL Rozpor v přepisech Christiny Schlögel 1716
 1 AUTH Matriken.de – přepis Thomas Tast, 2014

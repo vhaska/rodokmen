@@ -81,7 +81,7 @@ assert(teacher.events?.some(e=>e.kind==='birth'&&e.date==='asi 1777'&&e.status==
 assert.equal(sources.find(s=>s.id==='H9')?.url,'https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-993?i=41');
 assert(people.find(p=>p.id==='johanna-walsch')?.events?.some(e=>e.date==='21. 5. 1792'&&e.sources.includes('W11')));
 assert(relationships.some(r=>r.parent==='barbara-walsch-1789'&&r.child==='johanna-walsch'&&r.status==='probable'));
-assert(people.find(p=>p.id==='mathias-walsch')?.events?.some(e=>e.date==='8. 4. 1836'&&e.status==='uncertain'),'Unconfirmed death must remain a candidate');
+assert(people.find(p=>p.id==='mathias-walsch')?.events?.some(e=>e.date==='8. 4. 1836'&&e.status==='probable'),'W12 identification must remain probable after checking the original');
 assert(people.find(p=>p.id==='christina-schlogel')?.sources.includes('W13'));
 assert.equal(lifeDates(people.find(p=>p.id==='anna-gazdova')!),'1894–?');
 assert.equal(lifeDates(people.find(p=>p.id==='adolf-1905')!),'1905 / 1909–1937');
@@ -348,6 +348,9 @@ for(const s of privateMeisel){
  assert(cited.exact&&cited.hasVerifiedArchiveDetails&&cited.accessed==='2026-12-31','Meisel source needs archive-first citation: '+s.id);
  assert(cited.text.includes('snímek')&&cited.text.includes('Sbírka matrik'),'Meisel citation missing book/image context: '+s.id);
 }
+const w12=webSources.find(s=>s.id==='W12')!;
+assert(hasExactImage(w12)&&sourceCitation(w12).hasVerifiedArchiveDetails&&w12.privateEvidence?.files.length===2&&!w12.excerpts?.length,'W12 must be linked, documented and preserved only in private evidence');
+assert(people.find(p=>p.id==='mathias-walsch')?.events?.some(e=>e.kind==='death'&&e.date==='8. 4. 1836'&&e.place==='Sklené č. 6'&&e.status==='probable'&&e.sources.includes('W12')),'W12 death must remain marked highly probable identity');
 assert(needsExactImage(webSources.find(s=>s.id==='S1')!));
 assert(!needsExactImage(webSources.find(s=>s.id==='ME1')!));
 assert(!hasExactImage(webSources.find(s=>s.id==='S10')!),'Unverified older lead must not be presented as verified');

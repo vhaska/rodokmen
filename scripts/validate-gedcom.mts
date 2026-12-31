@@ -38,7 +38,7 @@ assert.equal(sub(personNode('adolf-1905'),'BIRT').length,1);assert(sub(personNod
 assertEvent('jan-1818','CHR','25 DEC 1818','Sklené');assert(!get(personNode('jan-1818'),'BIRT'));
 assertEvent('johann-ucitel','BIRT','ABT 1777');assertEvent('johann-ucitel','DEAT','23 OCT 1819','Sklené');assertEvent('johann-ucitel','BURI','25 OCT 1819','Sklené');
 assertEvent('johanna-walsch','CHR','21 MAY 1792','Sklené č. 6');
-assert(!get(personNode('mathias-walsch'),'DEAT'));assert(sub(personNode('mathias-walsch'),'EVEN').some(e=>get(e,'DATE')?.value==='8 APR 1836'));
+assertEvent('mathias-walsch','DEAT','8 APR 1836','Sklené č. 6');assert(get(get(personNode('mathias-walsch'),'DEAT')!,'NOTE')?.value.includes('Pravděpodobné'));
 assertEvent('daniel-1776','DEAT','BEF 4 FEB 1840');
 assertEvent('jakub-1805','BIRT','BET 1804 AND 1805');
 assert(!get(personNode('andreas-walsch-1718'),'DEAT'));

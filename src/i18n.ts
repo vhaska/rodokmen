@@ -247,7 +247,8 @@ Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobn
 Křest W1 dokládá rodiče Mathiase 1761; identitu s otcem Johanny podporují dům, křest Apollonie a kandidátní křest Johanny W11.|Taufe W1 belegt die Eltern des Mathias 1761; Haus, Taufe Apollonias und mögliche Taufe Johannas W11 stützen die Identität mit Johannas Vater.|Baptism W1 documents the parents of Mathias in 1761; house, Apollonia’s baptism and candidate baptism W11 support identity with Johanna’s father.
 Úmrtí a pohřeb učitele Johanna Haschkeho|Tod und Bestattung des Lehrers Johann Haschke|Death and burial of schoolteacher Johann Haschke
 Kandidátní křest Johanny Walschové 1792|Mögliche Taufe der Johanna Walsch 1792|Candidate baptism of Johanna Walsch 1792
-Kandidátní úmrtí Mathiase Walsche 1836|Möglicher Tod des Mathias Walsch 1836|Candidate death of Mathias Walsch 1836
+Úmrtí Mathiase Walsche 1836|Tod des Mathias Walsch 1836|Death of Mathias Walsch 1836
+Úmrtí (silně pravděpodobná totožnost)|Tod (sehr wahrscheinliche Identität)|Death (highly probable identification)
 Rozpor v přepisech Christiny Schlögel 1716|Widerspruch in Abschriften zu Christina Schlögel 1716|Conflict in Christina Schlögel transcriptions 1716
 Nepřipojená rodina Walsch ze Skleného č. 31|Nicht verknüpfte Familie Walsch aus Sklené Nr. 31|Unconnected Walsch family from Sklené no. 31
 Věk v přepisu 50 let, podle křtu 49 let a 10 měsíců.|Alter laut Abschrift 50 Jahre, laut Taufe 49 Jahre und 10 Monate.|Age in transcription 50 years, according to baptism 49 years and 10 months.
@@ -924,6 +925,10 @@ Object.assign(translations,{
   "Možné úmrtí Mathiase Walsche": [
     "Möglicher Tod des Mathias Walsch",
     "Possible death of Mathias Walsch"
+  ],
+  "Originální zápis: 75 let, výměnkář; shoda věku s W1 a čp. s W2.": [
+    "Originaleintrag: 75 Jahre, Auszügler; Alter stimmt mit W1, Hausnummer mit W2 überein.",
+    "Original entry: aged 75, retired farmer; age matches W1 and house number matches W2."
   ],
   "Bez přesného snímku a přímého odkazu; střední jistota.": [
     "Ohne genaues Bild und direkten Link; mittlere Sicherheit.",

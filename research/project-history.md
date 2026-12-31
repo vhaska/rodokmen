@@ -140,3 +140,8 @@ Commit: 6964b68e
 - Ověřeny podmínky FamilySearch, Acta Publica a kontakty příslušných archivů. Stav žádostí o souhlas k publikaci dokumentuje samostatný [protokol](publication-permissions.md); žádný nový obrazový výřez zatím nepřidán na veřejný web.
 
 - Po kontrole nasazeného webu odpojeny také dva dříve zveřejněné výřezy H3/H4; jejich soukromé originály jsou zachovány, na webu zůstávají citace, přepisy a přesné adresy snímků. Historii Gitu nepřepisujeme. Starší výřezy ostatních větví vyžadují samostatný audit.
+
+## 31. 12. 2026 | Ověřené úmrtí Mathiase Walsche a systematický výzkum zemřelých
+- V připojeném lokálním Chromu otevřena matrika zemřelých Sklené M29-2392 (1784–1856), snímky 61 (1835), 62 (1836–1837), 85 (1856) a 88 (neúplný chronologický přehled). Snímek 62, levá strana, třetí dubnový zápis: Mathias Walsch, čp. 6, zemřel 8. 4. 1836, věk 75 let, výměnkář. Věk přesně odpovídá křtu W1, dům sňatku W2; datum v zápisu zřetelné, totožnost s přímým předkem silně pravděpodobná, proto značka pravděpodobnosti zůstává. [Originál W12](https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-SMT?i=61).
+- Soukromý detail a levá strana zobrazení uloženy do rodokmenových souborů Walsch, bez publikace reprodukcí; citace, přepis, výzkumné otázky a GEDCOM aktualizovány. Soukromý server dosud neurčen a bez ověřeného přístupu.
+- Vojtěch požádal o systematické dohledávání úmrtí, poté o další blízké příbuzné Štěrbových, Svobodových a dalších větví. Prioritní badatelská fronta v [výzkumu úmrtí](death-research.md). Pravidelná práce nastavená od 1. 1. 2027, mimo sobotu; nenahrazovat chybějící spojení lokálního Chrome cloudovým prohlížečem.

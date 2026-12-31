@@ -19,6 +19,7 @@ export const evidence:Record<string,Partial<Source>>={
  W1:record(),
  W2:record(),
  W3:record(),
+ W12:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Walsch',files:['W12_Mathias_Walsch_umrti_1836_detail.png','W12_Mathias_Walsch_umrti_1836_cela_strana.png']}},
  G1:record(),
  G2:record(),
  G3:record(),

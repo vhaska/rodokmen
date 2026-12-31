@@ -10,3 +10,5 @@
 - Nové podklady eviduj v src/archive/sources.ts, životní fakta v src/archive/people.ts, sňatky a rodinné vazby v src/archive/relationships.ts. Zachovej datum, místo, zdroj a jistotu každého údaje. Soukromé originály patří mimo Git do private/originals/.
 - Po změně genealogických dat spusť npm run archive a prohlédni research/coverage.md. Před publikací spusť npm test a npm run build; nikdy neupravuj generované GEDCOM/CSV ručně.
 - Při změně způsobu ovládání, datového modelu, exportu nebo nasazení aktualizuj odpovídající kapitolu v **docs/**; vstupní rozcestník je docs/README.md. Dokumentace musí popisovat skutečný stav kódu, včetně omezení.
+
+- Dlouhodobá badatelská priorita: dohledat dosud nedoložené úmrtí a místo úmrtí u nejbližších přímých předků. Poté postupně rozšiřuj blízké příbuzné (zejména Štěrba, Svoboda) a další větve; před každým pokračováním kontroluj `research/coverage.md`, `research/death-research.md` a historii. Nepublikuj soukromé skeny; po získání autorizovaného přístupu je ukládej i na uživatelův soukromý server, do té doby v soukromé rodokmenové složce.

@@ -4,7 +4,7 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 
 - Historické osoby: **75** (z toho vedlejší 8).
 - Údaj o narození: 34; včetně známého místa narození 16.
-- Údaj o úmrtí: 13; včetně známého místa úmrtí 6.
+- Údaj o úmrtí: 14; včetně známého místa úmrtí 7.
 - Křest: 20 osob.
 - Datované sňatky v relacích: 17 (včetně 1 sporného; místo: 17). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
 - Prameny: 62. Rodičovské vazby: 85 včetně anonymní části.
@@ -18,7 +18,7 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 | Barthl Fuchs (barthl-fuchs) | — | — | — | — | W4 |
 | Josef Walsch (josef-walsch-1725) | — | 19. 3. 1725 · Sklené · Doloženo v prameni · W5 | 30. 1. 1775 · Sklené č. 6 · Doloženo v prameni · W6 | 11. 1. 1750 · Sklené · Doloženo v prameni · W4 | W4, W5, W6, W1, W2, W3, W10 |
 | Johanna Fuchs (johanna-fuchs) | — | — | — | 11. 1. 1750 · Sklené · Doloženo v prameni · W4 | W4, W1, W10 |
-| Mathias Walsch (mathias-walsch) | — | 18. 2. 1761 · Sklené · Pravděpodobné · W1 | 8. 4. 1836 · Sklené č. 6 · K ověření · W12 | 19. 7. 1789 · Sklené č. 6 · Pravděpodobné · W2, W11 | H5, W1, W2, W3, W4, W6, W11, W12 |
+| Mathias Walsch (mathias-walsch) | — | 18. 2. 1761 · Sklené · Pravděpodobné · W1 | 8. 4. 1836 · Sklené č. 6 · Pravděpodobné · W12 | 19. 7. 1789 · Sklené č. 6 · Pravděpodobné · W2, W11 | H5, W1, W2, W3, W4, W6, W11, W12 |
 | Barbara (barbara-walsch-1789) | asi 1765 · místo neznámé · Pravděpodobné · W2 | — | — | 19. 7. 1789 · Sklené č. 6 · Pravděpodobné · W2, W11 | W2, W11 |
 | Johann Haschke (johann-ucitel) | asi 1777 · místo neznámé · Pravděpodobné · H9 | — | 23. 10. 1819 · Sklené · Doloženo v prameni · H9 | — | H3, H5, H9, M6 |
 | Johanna Walsch (johanna-walsch) | — | 21. 5. 1792 · Sklené č. 6 · Pravděpodobné · W11 | — | — | H3, H5, W2, W11 |

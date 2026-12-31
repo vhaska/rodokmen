@@ -13,6 +13,7 @@ const moravian=(record:string):CitationData=>({custodian:mza,collection:moravia,
 // Verified source details recorded during the 31 December 2026 examination of the originals.
 // H3's book number is a recorded locator, not a confirmed archival signatura.
 const archiveCitations:Record<string,CitationData>={
+ W12:eastern('Římskokatolická farnost Sklené, matrika zemřelých, sign. M29-2392 (1784–1856), 8. 4. 1836, Mathias Walsch, čp. 6, snímek 62/89, levá strana, třetí zápis v dubnu'),
  H3:eastern('Římskokatolická farnost Bělá nad Svitavou, Vítějeves, matrika narozených, 10. 12. 1872, Adolf Haške, kniha č. 40910 (archivní signaturu ještě ověřit), snímek 39/131, třetí zápis'),
  H4:eastern('Římskokatolická farnost Křenov, matrika oddaných, sign. M7-1616, 12. 6. 1860, Johann Haschke a Theresia Meisel, s. 256, snímek 107/138, třetí zápis vlevo'),
  ME1:eastern('Římskokatolická farnost Křenov, Březina čp. 54, matrika narozených, sign. M7-1613, 15. 11. 1838, Theresia Meisel, snímek 54/298, pravá strana, předposlední zápis'),

@@ -17,6 +17,8 @@ Kontakt: podatelna.osa@ahapa.cz. [Oficiální kontakt k matrikám](https://soahr
 - **ME4** — Státní oblastní archiv v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, Římskokatolická farnost Křenov, Březina, matrika narozených, oddaných a zemřelých, sign. M7-1610, narození 27. 3. a křest 28. 3. 1767, Gabriel Meisel, fol. 124a, snímek 181/365, druhý řádek vlevo. Digitalizát: FamilySearch [cit. 2026-12-31]. Přímý odkaz na snímek: https://www.familysearch.org/ark:/61903/3:1:33SQ-G51B-83C?i=180.
 - **ME5** — Státní oblastní archiv v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, Římskokatolická farnost Křenov, Březina čp. 54, rejstřík oddaných, sign. M7-1623, 18. 11. 1788, Gabriel Maysel a Elisabeth Weis, snímek 55/112, vlevo, odkaz na sv. III, s. 25 (jen rejstříkový zápis). Digitalizát: FamilySearch [cit. 2026-12-31]. Přímý odkaz na snímek: https://www.familysearch.org/ark:/61903/3:1:33S7-951B-FF3?i=54.
 
+- **W12** — Státní oblastní archiv v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, Římskokatolická farnost Sklené, matrika zemřelých, sign. M29-2392 (1784–1856), 8. 4. 1836, Mathias Walsch, čp. 6, snímek 62/89, levá strana, třetí zápis v dubnu. Digitalizát: FamilySearch [cit. 2026-12-31]. Přímý odkaz: https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-SMT?i=61. Dva obrazové podklady uloženy soukromě; zatím bez oprávnění k veřejnému sdílení.
+
 ## Moravský zemský archiv v Brně
 Kontakt: podatelna@mza.cz. [Oficiální kontakt](https://mv.gov.cz/informace-o-provozu-podatelny-a-prijimani-dokumentu-mza-brno). Stav: připraveno k žádosti.
 - **ME2** — Moravský zemský archiv v Brně, E 67, Sbírka matrik, Římskokatolická farnost Roubanina, oddíl Slatina, matrika oddaných, kniha č. 751, 14. 11. 1820, Johann Meißl a Theresia Weiß, snímek 75/120, poslední zápis vpravo. Digitalizát: Acta Publica [cit. 2026-12-31]. Přímý odkaz na snímek: https://www.mza.cz/actapublica/matrika/detail/3590?image=216000010-000253-003368-000000-000751-000000-00-B00961-00750.jp2.
@@ -24,8 +26,8 @@ Kontakt: podatelna@mza.cz. [Oficiální kontakt](https://mv.gov.cz/informace-o-p
 - **ME7** — Moravský zemský archiv v Brně, E 67, Sbírka matrik, Římskokatolická farnost Roubanina, oddíl Slatina čp. 38, matrika narozených, kniha č. 748, 14. 1. 1796 (pracovní čtení data), Anna Weiß, snímek 85/157, první zápis vpravo v roce 1796. Digitalizát: Acta Publica [cit. 2026-12-31]. Přímý odkaz na snímek: https://www.mza.cz/actapublica/matrika/detail/3588?image=216000010-000253-003368-000000-000748-000000-00-B08620-00850.jp2.
 
 ## Audit přímých odkazů
-Katalog: 69 pramenů, z toho 31 s přímo identifikovaným snímkem. 24 matričních/rejstříkových a sekundárních genealogických zdrojů má zatím jen pomůcku, film, neověřené vodítko nebo žádné URL k originálnímu snímku.
+Katalog: 69 pramenů, z toho 32 s přímo identifikovaným snímkem. 23 matričních/rejstříkových a sekundárních genealogických zdrojů má zatím jen pomůcku, film, neověřené vodítko nebo žádné URL k originálnímu snímku.
 
-ID k postupnému ověření: W4, W5, W6, W7, W8, W9, W10, W11, W12, W13, S1, S2, S3, S5, S6, S7, S8, K1, K2, K3, ST2, S9, K4, S10. V katalogu je filtr „Chybí přesný odkaz na snímek“, který zobrazí již evidované detaily.
+ID k postupnému ověření: W4, W5, W6, W7, W8, W9, W10, W11, W13, S1, S2, S3, S5, S6, S7, S8, K1, K2, K3, ST2, S9, K4, S10. V katalogu je filtr „Chybí přesný odkaz na snímek“, který zobrazí již evidované detaily.
 
 Nejde o seznam neověřených osob: chybějící přesný odkaz nevylučuje existenci uloženého obrazového dokladu. Doplňovat jen po kontrole originálu.

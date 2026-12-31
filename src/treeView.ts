@@ -11,7 +11,7 @@ export type TreeViewState = {
 
 export function groupView(group = 'all'): TreeViewState {
   const valid = groups.some(g => g.id === group) ? group : 'all';
-  return { group: valid, focusId: null, depth: valid === 'all' ? 3 : ALL_GENERATIONS };
+  return { group: valid, focusId: null, depth: ALL_GENERATIONS };
 }
 
 export function personView(current: TreeViewState, id: string): TreeViewState {

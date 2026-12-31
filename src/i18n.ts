@@ -895,6 +895,7 @@ Object.assign(translations,{
     "Tabelle1, Zeile / Eintragsnummer 321 / 320.",
     "Tabelle1, row / entry no. 321 / 320."
   ],
+  "Tabelle1, řádek / č. zápisu 472 / 471; věk 3 roky, otec Josef. Originál zatím nenalezen.": ["Tabelle1, Zeile / Eintrag 472 / 471; drei Jahre alt, Vater Josef. Original noch nicht gefunden.","Tabelle1, row / entry 472 / 471; aged 3, father Josef. Original not yet found."],
   "Tabelle1, řádek / č. zápisu 606 / 605.": [
     "Tabelle1, Zeile / Eintragsnummer 606 / 605.",
     "Tabelle1, row / entry no. 606 / 605."

@@ -1743,16 +1743,27 @@
 0 @IA5248152@ INDI
 1 NAME Anna /Walsch/
 1 SEX F
-1 NOTE Anna Walsch; křest 1750; Doloženo v prameni; Dítě uvedené v přepisu křtů Skleného; originální snímek zatím neověřen.
+1 NOTE Anna Walsch; křest 1750–1753?; Doloženo v prameni; Dcera Josefa a Johanny podle přepisu křtů. Přepis úmrtí uvádí 30. 1. 1753 Annu Walsch, dceru Josefa, ve věku tří let; jméno, otec i věk souhlasí. Totožnost silně pravděp
+2 CONC odobná, originální zápis dosud nenalezen.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
 1 SOUR @SW10@
 2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 SOUR @SW14@
+2 PAGE SOA v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, římskokatolická farnost Hradec nad Svitavou, Sklené (Glaselsdorf), matrika zemřelých M23-2330; M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.x
+3 CONC ls, Tabelle1, řádek 472, č. zápisu 471. Přepis nahlédnut 31. 12. 2026
 1 CHR
 2 DATE 18 MAR 1750
 2 PLAC Sklené
 2 NOTE Doloženo v prameni; Tabelle1, řádek / č. zápisu 606 / 605.
 2 SOUR @SW10@
 3 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
+1 DEAT
+2 DATE 30 JAN 1753
+2 PLAC Sklené
+2 NOTE Pravděpodobné; Tabelle1, řádek / č. zápisu 472 / 471; věk 3 roky, otec Josef. Originál zatím nenalezen.
+2 SOUR @SW14@
+3 PAGE SOA v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, římskokatolická farnost Hradec nad Svitavou, Sklené (Glaselsdorf), matrika zemřelých M23-2330; M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.x
+4 CONC ls, Tabelle1, řádek 472, č. zápisu 471. Přepis nahlédnut 31. 12. 2026
 1 FAMC @FC96B18FC@
 2 NOTE Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
 0 @IF94E42E3@ INDI
@@ -2462,6 +2473,13 @@
 2 CONC S; rozpor vyžaduje kontrolu originálů a rozlišení jmenovkyň.
 1 NOTE W13; Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, ř. 175, č. 174; M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, ř. 254, č. 253; https://www.matriken.de/wiki/index.php?title=Datei:M23_2330_Z_Verstorbene_
 2 CONC Glaselsdorf_1688-1784.xls
+0 @SW14@ SOUR
+1 TITL Přepis úmrtí Anny Walschové 1753
+1 AUTH Matriken.de – přepis Thomas Tast, 2014
+1 TEXT 30. 1. 1753 Anna Walsch, otec Josef, věk 3 roky. Shoda s křtem 18. 3. 1750, W10, je silná; W4 dokládá rodičovský pár a v dodaném přepisu jeho období nebyl zjištěn další sňatek Josefa Walsche. Přesná strana, snímek originá
+2 CONC lu a přímý odkaz na originál zatím nedoloženy.
+1 NOTE W14; SOA v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, římskokatolická farnost Hradec nad Svitavou, Sklené (Glaselsdorf), matrika zemřelých M23-2330; M23_2330_Z_Verstorbene_Glaselsdorf_1688-1
+2 CONC 784.xls, Tabelle1, řádek 472, č. zápisu 471. Přepis nahlédnut 31. 12. 2026; https://www.matriken.de/wiki/index.php?title=Datei:M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls
 0 @SD1@ SOUR
 1 TITL Sňatek Josefa Ducháčka a Leopoldiny Janků
 1 AUTH FamilySearch

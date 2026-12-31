@@ -4,10 +4,10 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 
 - Historické osoby: **75** (z toho vedlejší 8).
 - Údaj o narození: 34; včetně známého místa narození 16.
-- Údaj o úmrtí: 14; včetně známého místa úmrtí 7.
+- Údaj o úmrtí: 15; včetně známého místa úmrtí 8.
 - Křest: 20 osob.
 - Datované sňatky v relacích: 17 (včetně 1 sporného; místo: 17). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
-- Prameny: 62. Rodičovské vazby: 85 včetně anonymní části.
+- Prameny: 63. Rodičovské vazby: 85 včetně anonymní části.
 
 | Osoba (ID) | Narození | Křest | Úmrtí | Sňatek / partnerství | Prameny osoby |
 |---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 | Veronika Walsch (veronika-walsch-1721) | — | 15. 1. 1721 · Sklené · Doloženo v prameni · W10 | — | — | W10 |
 | Martin Walsch (martin-walsch-1722) | — | 7. 11. 1722 · Sklené · Doloženo v prameni · W10 | — | — | W10 |
 | Andreas Walsch (andreas-walsch-1722) | — | 7. 11. 1722 · Sklené · Doloženo v prameni · W10 | — | — | W10 |
-| Anna Walsch (anna-walsch-1750) | — | 18. 3. 1750 · Sklené · Doloženo v prameni · W10 | — | — | W10 |
+| Anna Walsch (anna-walsch-1750) | — | 18. 3. 1750 · Sklené · Doloženo v prameni · W10 | 30. 1. 1753 · Sklené · Pravděpodobné · W14 | — | W10, W14 |
 | Katharina Walsch (katharina-walsch-1752) | — | 19. 2. 1752 · Sklené · Doloženo v prameni · W10 | — | — | W10 |
 | Martin Walsch (martin-walsch-1754) | — | 10. 10. 1754 · Sklené · Doloženo v prameni · W10 | — | — | W10 |
 | Tomáš Salaj (tomas-1927) | 19. 2. 1927 · Huty · Rodinný doklad / údaj · S4 | — | 5. 7. 2001 · Boskovice č. 179 · Rodinný doklad / údaj · S4 | — | S4 |

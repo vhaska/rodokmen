@@ -11,7 +11,7 @@ export const directRelationships:Relationship[]=[
   r('mathias-walsch','johanna-walsch','documented',['H5','W11']),
   r('barbara-walsch-1789','johanna-walsch','probable',['W2','W11'],'Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.'),
   r('johann-ucitel','jan-1818','documented',['H5']),r('johanna-walsch','jan-1818','documented',['H5']),
-  r('jan-1818','adolf-1872','probable',['H3','H5'],'Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.'),
+  r('jan-1818','adolf-1872','probable',['H3','H5','H10','H11'],'Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.'),
   r('terezie-meisl','adolf-1872','documented',['H3']),r('adolf-1872','adolf-1905','family',['H1']),r('frantiska-svobodova','adolf-1905','family',['H1']),
   r('adolf-1905','adolf-1934','family',['H1']),r('marie-1910','adolf-1934','family',['H1']),
   r('jakub-1700','daniel-1776','documented',['D7']),r('marina','daniel-1776','documented',['D7'],'Nejisté je čtení jména, nikoli existence matky.'),

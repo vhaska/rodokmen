@@ -4,10 +4,10 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 
 - Historické osoby: **75** (z toho vedlejší 8).
 - Údaj o narození: 34; včetně známého místa narození 16.
-- Údaj o úmrtí: 15; včetně známého místa úmrtí 8.
+- Údaj o úmrtí: 16; včetně známého místa úmrtí 9.
 - Křest: 20 osob.
 - Datované sňatky v relacích: 17 (včetně 1 sporného; místo: 17). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
-- Prameny: 63. Rodičovské vazby: 85 včetně anonymní části.
+- Prameny: 65. Rodičovské vazby: 85 včetně anonymní části.
 
 | Osoba (ID) | Narození | Křest | Úmrtí | Sňatek / partnerství | Prameny osoby |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 | Barbara (barbara-walsch-1789) | asi 1765 · místo neznámé · Pravděpodobné · W2 | — | — | 19. 7. 1789 · Sklené č. 6 · Pravděpodobné · W2, W11 | W2, W11 |
 | Johann Haschke (johann-ucitel) | asi 1777 · místo neznámé · Pravděpodobné · H9 | — | 23. 10. 1819 · Sklené · Doloženo v prameni · H9 | — | H3, H5, H9, M6 |
 | Johanna Walsch (johanna-walsch) | — | 21. 5. 1792 · Sklené č. 6 · Pravděpodobné · W11 | — | — | H3, H5, W2, W11 |
-| Johann Anton Haschke (jan-1818) | — | 25. 12. 1818 · Sklené · Doloženo v prameni · H5 | — | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4, H5 |
+| Johann Anton Haschke (jan-1818) | — | 25. 12. 1818 · Sklené · Doloženo v prameni · H5 | 20. 11. 1889 · Vítějeves č. 44 · Pravděpodobné · H10, H11 | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4, H5, H10, H11 |
 | Terezie Meisl (terezie-meisl) | — | — | — | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4 |
 | Adolf Haške (adolf-1872) | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3 | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3 | 18. 5. 1941 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H3 |
 | Františka Svobodová (frantiska-svobodova) | 5. 11. 1878 · místo neznámé · Rodinný doklad / údaj · H2 | — | 26. 3. 1946 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2 |

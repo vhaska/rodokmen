@@ -31,3 +31,5 @@ Katalog: 69 pramenů, z toho 32 s přímo identifikovaným snímkem. 23 matričn
 ID k postupnému ověření: W4, W5, W6, W7, W8, W9, W10, W11, W13, S1, S2, S3, S5, S6, S7, S8, K1, K2, K3, ST2, S9, K4, S10. V katalogu je filtr „Chybí přesný odkaz na snímek“, který zobrazí již evidované detaily.
 
 Nejde o seznam neověřených osob: chybějící přesný odkaz nevylučuje existenci uloženého obrazového dokladu. Doplňovat jen po kontrole originálu.
+
+- H10 a H11: Jan Haschka/Haschke, Vítějeves čp. 44, úmrtí 20. 11. 1889; SOA Hradec Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, farnost Bělá nad Svitavou, matrika zemřelých 1846–1897, kniha 254942 (signatura k ověření), [snímek 67/102](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-VS13?i=66); rejstřík 130-4334, [snímek 40/104](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-V6KL?i=39). FamilySearch, nahlédnuto 31. 12. 2026. Soukromé snímky; bez souhlasu je veřejně nepublikujeme.

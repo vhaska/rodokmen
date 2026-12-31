@@ -72,7 +72,7 @@ for (const id of ['terezie-meisl','vaclav-peterka']) {
   assert.equal(lifeDates(p),'');
   assert(p.years.includes('doložen'),'Detailed archival mention must remain: '+id);
 }
-assert.equal(lifeDates(people.find(p=>p.id==='jan-1818')!),'křest 1818');
+assert.equal(lifeDates(people.find(p=>p.id==='jan-1818')!),'křest 1818–1889');
 const teacher=people.find(p=>p.id==='johann-ucitel')!;
 assert.equal(lifeDates(teacher),'zemřel 1819');
 assert(teacher.events?.some(e=>e.label==='Úmrtí'&&e.date==='23. 10. 1819'&&e.sources.includes('H9')));
@@ -355,3 +355,7 @@ assert(needsExactImage(webSources.find(s=>s.id==='S1')!));
 assert(!needsExactImage(webSources.find(s=>s.id==='ME1')!));
 assert(!hasExactImage(webSources.find(s=>s.id==='S10')!),'Unverified older lead must not be presented as verified');
 console.log('OK: standardized source citations, exact-record and missing-link categories validated.');
+
+assert(people.find(p=>p.id==='jan-1818')?.events?.some(e=>e.kind==='death'&&e.date==='20. 11. 1889'&&e.place==='Vítějeves č. 44'&&e.status==='probable'&&e.sources.includes('H10')));
+assert(people.find(p=>p.id==='jan-1818')?.events?.some(e=>e.kind==='burial'&&e.date==='22. 11. 1889'));
+assert(webSources.find(s=>s.id==='H10')?.privateEvidence?.files.length===3&&hasExactImage(webSources.find(s=>s.id==='H10')!));

@@ -149,3 +149,7 @@ Commit: 6964b68e
 ## 31. 12. 2026 | Další hledání úmrtí Walschových
 - V dodaném přepisu M23-2330, řádek 472, č. zápisu 471, zjištěno úmrtí Anny Walschové, 30. 1. 1753, věk tři roky, otec Josef. Shoda s křtem 18. 3. 1750 a rodinou Josef/Johanna je silná; přidán samostatný sekundární pramen W14 a pravděpodobné datum, nikoli potvrzený originál. Přesný snímek a soukromý výřez dosud chybí.
 - V lokálním Chromu prohlédnuty vybrané části matrik M23-2330 a M29-2392, včetně neúplného rejstříku; Anna, Josef, Barbara a Johanna zatím nespojeni s novým originálním úmrtním zápisem. Rozlišeny další možné záměny v přepisu. Rozsah a otevřené kroky v [protokolu výzkumu úmrtí](death-research.md).
+
+## 31. 12. 2026 | Dohledání úmrtí Jana Antonína Haschkeho
+- V jmenném rejstříku 130-4334, snímek 40, nalezen Jan Haschka/Haschke, rolník z Vítějevse č. 44, zemřel 20. 11. 1889. Vlastní matrika 254942, snímek 67/102, čtvrtý zápis vlevo, potvrzuje věk 71 let a pohřeb 22. 11. 1889. Dům přesně souhlasí s H3 (křest Adolfa roku 1872), věk s H5 (křest 1818). Originál a rejstřík připojeny jako H10 a H11. Identifikace je silně pravděpodobná. [Originál](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-VS13?i=66).
+- Čtyři obrazové doklady uloženy do soukromé rodokmenové složky Haschke, veřejný web obsahuje pouze citaci, přepis a přímý odkaz. Údaj o vyznání zůstává podnětem k ověření. Vojtěch upřesnil, že další hledání má směřovat výhradně k přímým předkům; již nalezení vedlejší příbuzní zůstanou v oddělené vrstvě, jejich sourozence cíleně dohledáme až později.

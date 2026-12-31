@@ -241,6 +241,9 @@ export function localPlace(lang:Language,value:string):string {
 }
 
 const relationshipRows = `
+Věk 71 let; rolník, příčina „záduch“. Shodný dům s H3.|71 Jahre; Landwirt, Ursache „záduch“ (Atemnot). Dasselbe Haus wie H3.|Aged 71; farmer, cause “záduch” (breathing difficulty). Same house as H3.
+Úmrtí a pohřeb Jana Haschkeho 1889|Tod und Bestattung von Jan Haschke 1889|Death and burial of Jan Haschke 1889
+Rejstřík úmrtí Jana Haschkeho 1889|Sterberegister-Index von Jan Haschke 1889|Death index of Jan Haschke 1889
 Věk 42 let; příčina Lungensucht.|Alter 42 Jahre; Ursache Lungensucht.|Aged 42; cause Lungensucht.
 Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.|Die mögliche Taufe 1792 nennt Barbara; Identität mit der Mutter aus H5 prüfen.|The candidate baptism in 1792 names Barbara; verify identity with the mother from H5.
 Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.|Identität des Paares mit den Eltern in der möglichen Taufe 1792 ist sehr wahrscheinlich.|Identity of the couple with the parents in the candidate baptism of 1792 is highly probable.

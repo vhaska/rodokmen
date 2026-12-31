@@ -14,7 +14,9 @@ const moravian=(record:string):CitationData=>({custodian:mza,collection:moravia,
 // H3's book number is a recorded locator, not a confirmed archival signatura.
 const archiveCitations:Record<string,CitationData>={
  W12:eastern('Římskokatolická farnost Sklené, matrika zemřelých, sign. M29-2392 (1784–1856), 8. 4. 1836, Mathias Walsch, čp. 6, snímek 62/89, levá strana, třetí zápis v dubnu'),
- H3:eastern('Římskokatolická farnost Bělá nad Svitavou, Vítějeves, matrika narozených, 10. 12. 1872, Adolf Haške, kniha č. 40910 (archivní signaturu ještě ověřit), snímek 39/131, třetí zápis'),
+ H10:eastern('Římskokatolická farnost Bělá nad Svitavou, Vítějeves, matrika zemřelých 1846–1897, kniha č. 254942 (archivní signaturu ještě ověřit), 20. 11. 1889, Jan Haschka/Haschke, čp. 44, snímek 67/102, čtvrtý zápis vlevo, rejstříkový odkaz A, s. 62'),
+ H11:eastern('Římskokatolická farnost Bělá nad Svitavou, rejstřík zemřelých 1835–1936, sign. 130-4334, 20. 11. 1889, Jan Haschka/Haschke, Vítějeves čp. 44, snímek 40/104, levá strana, řádek po 13. listopadu'),
+ H3:eastern('Římskokatolická farnost Bělá nad Svitavou, Vítějeves, matrika narozených, 10. 12. 1872, Adolf Haške, čp. 44, kniha č. 40910 (archivní signaturu ještě ověřit), snímek 39/131, třetí zápis'),
  H4:eastern('Římskokatolická farnost Křenov, matrika oddaných, sign. M7-1616, 12. 6. 1860, Johann Haschke a Theresia Meisel, s. 256, snímek 107/138, třetí zápis vlevo'),
  ME1:eastern('Římskokatolická farnost Křenov, Březina čp. 54, matrika narozených, sign. M7-1613, 15. 11. 1838, Theresia Meisel, snímek 54/298, pravá strana, předposlední zápis'),
  ME2:moravian('Římskokatolická farnost Roubanina, oddíl Slatina, matrika oddaných, kniha č. 751, 14. 11. 1820, Johann Meißl a Theresia Weiß, snímek 75/120, poslední zápis vpravo'),

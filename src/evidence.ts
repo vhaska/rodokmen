@@ -29,6 +29,8 @@ export const evidence:Record<string,Partial<Source>>={
  K1:{excerpts:[img('K1-par','Snoubenci, rodiče a původ obou rodin'),img('K1-data','Data narození a ohlášky')]},
  H3:privateMeisel('06_Adolf_Haske_narozeni_1872_cela_strana','07_Adolf_Haske_narozeni_1872_detail_rodicu'),
  H4:privateMeisel('08_Johann_Haschke_Terezie_Meisl_snatek_1860'),
+ H10:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Haschke',files:['H10_Jan_Haschke_umrti_1889_detail.jpg','H10_Jan_Haschke_umrti_1889_kontext.jpg','H3_Adolf_Haske_krest_1872_dum_44.jpg']}},
+ H11:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Haschke',files:['H11_Jan_Haschke_umrti_1889_rejstrik.jpg']}},
  H6:record(),
  H7:record(),
  H8:record(),

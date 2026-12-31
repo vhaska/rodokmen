@@ -261,7 +261,7 @@
 1 OCCU učitel
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
 1 SOUR @SH3@
-2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+2 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
 1 SOUR @SH9@
@@ -311,7 +311,7 @@
 2 CONC kem 1789, avšak přímý odkaz na křest a vlastní sňatek s učitelem chybí.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
 1 SOUR @SH3@
-2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+2 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
 1 SOUR @SW2@
@@ -340,24 +340,44 @@
 1 NAME Jan Antonín /Haške/
 2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX M
-1 NOTE Johann Anton Haschke; křest 1818; Pravděpodobné; Shoda s Janem Haške, pololáníkem roku 1872, je silná, nikoli definitivní. Pravděpodobně vdovec při sňatku 1860.
+1 NOTE Johann Anton Haschke; křest 1818–1889; Pravděpodobné; Otec Adolfa 1872, pololáník ve Vítějevsi č. 44. V originále H10 zemřel Jan Haschke, rolník ze stejného domu, 20. 11. 1889 ve věku 71 let; pohřeb 22. 11. 1889. Shoda domu, 
+2 CONC jména, povolání a věku s H3 a H5 činí totožnost silně pravděpodobnou. Křest H5 (25. 12. 1818) a sňatek H4 (1860) nadále evidujeme s dosavadní jistotou. V H3 označen katolík, v H10 patrně nekatolík; náboženský přechod a j
+2 CONC eho datum dosud neověřeny.
 1 OCCU pololáník
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené / Vítějeves
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené / Vítějeves č. 44
 1 SOUR @SH3@
-2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+2 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 SOUR @SH4@
 2 PAGE Křenov, snímek 107/138, str. 256, třetí řádek vlevo
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 SOUR @SH10@
+2 PAGE Bělá nad Svitavou, Vítějeves, matrika zemřelých 1846–1897, kniha č. 254942, snímek 67/102, čtvrtý zápis vlevo; rejstříkový odkaz A, s. 62
+1 SOUR @SH11@
+2 PAGE Bělá nad Svitavou, rejstřík zemřelých 1835–1936, sign. 130-4334, snímek 40/104, levá strana, řádek po 13. listopadu 1889
 1 CHR
 2 DATE 25 DEC 1818
 2 PLAC Sklené
 2 NOTE Doloženo v prameni
 2 SOUR @SH5@
 3 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
-1 NOTE Výzkum: Totožnost Johanna Antona Haschke a Jana Haške; Křest ve Skleném 25. 12. 1818 (H5), vdovec ve věku 41 let při sňatku 1860 (H4) a Jan, pololáník, v křtu Adolfa 1872 (H3) si odpovídají. Přímý doklad propojující všechn
-2 CONC y tři zápisy ale chybí.; Další krok: V oddacích matrikách Křenova a okolí najít první sňatek Jana a úmrtí první manželky před 12. 6. 1860; znovu přečíst sňatek 1860, porovnat rodiče, původ, věk a domovní čísla s H3
-2 CONC  a H5.; prameny H3, H4, H5
+1 DEAT
+2 DATE 20 NOV 1889
+2 PLAC Vítějeves č. 44
+2 NOTE Pravděpodobné; Věk 71 let; rolník, příčina „záduch“. Shodný dům s H3.
+2 SOUR @SH10@
+3 PAGE Bělá nad Svitavou, Vítějeves, matrika zemřelých 1846–1897, kniha č. 254942, snímek 67/102, čtvrtý zápis vlevo; rejstříkový odkaz A, s. 62
+2 SOUR @SH11@
+3 PAGE Bělá nad Svitavou, rejstřík zemřelých 1835–1936, sign. 130-4334, snímek 40/104, levá strana, řádek po 13. listopadu 1889
+1 BURI
+2 DATE 22 NOV 1889
+2 PLAC Vítějeves
+2 NOTE Pravděpodobné
+2 SOUR @SH10@
+3 PAGE Bělá nad Svitavou, Vítějeves, matrika zemřelých 1846–1897, kniha č. 254942, snímek 67/102, čtvrtý zápis vlevo; rejstříkový odkaz A, s. 62
+1 NOTE Výzkum: Totožnost Johanna Antona Haschke a Jana Haške; Křest ve Skleném 25. 12. 1818 (H5), vdovec ve věku 41 let při sňatku 1860 (H4) a Jan, pololáník, v křtu Adolfa 1872 (H3) si odpovídají. Nově H10 a H11 dokládají úmrtí J
+2 CONC ana Haschkeho 20. 11. 1889 ve věku 71 let, rolníka ze stejného čp. 44 jako v H3. Totožnost je velmi silně podpořena; přímý doklad rodičů v úmrtním zápisu chybí.; Další krok: V oddacích matrikách Křenova a okolí najít p
+2 CONC rvní sňatek Jana a úmrtí první manželky před 12. 6. 1860; znovu přečíst sňatek 1860, porovnat rodiče, původ, věk a domovní čísla s H3 a H5.; prameny H3, H4, H5, H10, H11
 1 FAMC @FD603A63C@
 2 NOTE Johann Haschke: Doloženo v prameni; Johanna Walsch: Doloženo v prameni
 1 FAMS @F15165C74@
@@ -371,7 +391,7 @@
 1 NOTE Terezie Meisl; doložena 1872; Pravděpodobné; Matka Adolfa 1872. Pravděpodobně nevěsta 1860. Otcovo jméno vyžaduje ověření: v indexu H4 Johann Meisel, v H3 možná Josef.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
 1 SOUR @SH3@
-2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+2 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 SOUR @SH4@
 2 PAGE Křenov, snímek 107/138, str. 256, třetí řádek vlevo
 1 NOTE Výzkum: Rodiče a původ Terezie Meislové; H3 uvádí Terezii jako matku Adolfa; identifikace nevěsty 1860 a čtení jména jejího otce nejsou definitivní.; Další krok: Přečíst jméno otce a místo původu přímo v H4; podle věku
@@ -388,19 +408,19 @@
 1 SOUR @SH2@
 2 PAGE Fotografie náhrobku
 1 SOUR @SH3@
-2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+2 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 BIRT
 2 DATE 10 DEC 1872
 2 PLAC Vítějeves
 2 NOTE Doloženo v prameni
 2 SOUR @SH3@
-3 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+3 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 CHR
 2 DATE 10 DEC 1872
 2 PLAC Vítějeves
 2 NOTE Doloženo v prameni
 2 SOUR @SH3@
-3 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+3 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 DEAT
 2 DATE 18 MAY 1941
 2 NOTE Rodinný doklad / údaj
@@ -1947,9 +1967,13 @@
 2 PAGE Křenov, snímek 107/138, str. 256, třetí řádek vlevo
 1 NOTE Adolf Haške: Johann Anton Haschke: Pravděpodobné (Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.); Terezie Meisl: Doloženo v prameni
 1 SOUR @SH3@
-2 PAGE Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek
+2 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
+1 SOUR @SH10@
+2 PAGE Bělá nad Svitavou, Vítějeves, matrika zemřelých 1846–1897, kniha č. 254942, snímek 67/102, čtvrtý zápis vlevo; rejstříkový odkaz A, s. 62
+1 SOUR @SH11@
+2 PAGE Bělá nad Svitavou, rejstřík zemřelých 1835–1936, sign. 130-4334, snímek 40/104, levá strana, řádek po 13. listopadu 1889
 0 @F8A03D003@ FAM
 1 HUSB @I6095E59E@
 1 WIFE @IAD9B514E@
@@ -2367,8 +2391,8 @@
 0 @SH3@ SOUR
 1 TITL Narození a křest Adolfa Haške
 1 AUTH FamilySearch
-1 TEXT 10. 12. 1872. Jan, pololáník, syn učitele Jana Haške ve Skleném č. 16 a Johany Válšové; matka Terezie Meisl.
-1 NOTE H3; Bělá nad Svitavou, kniha 40910, snímek 39/131, třetí řádek; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-V94X?i=38
+1 TEXT 10. 12. 1872. Jan, katolík, pololáník, syn učitele Jana Haške ve Skleném č. 16 a Johany Válšové; matka Terezie Meisl.
+1 NOTE H3; Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-V94X?i=38
 0 @SH4@ SOUR
 1 TITL Sňatek Johanna Haschke a Theresie
 1 AUTH FamilySearch
@@ -2384,6 +2408,17 @@
 1 AUTH FamilySearch
 1 TEXT 23. 10. 1819 úmrtí, 25. 10. 1819 pohřeb; 42 let, „Haschke Johann, Schullehrer von hier“, Lungensucht (dobové označení plicní choroby). Přepis z kontroly originálu 30. 12. 2026; rok narození kolem 1777 je pouze odhad z věku.
 1 NOTE H9; Sklené, M29-2392, snímek 42/89; https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-993?i=41
+0 @SH10@ SOUR
+1 TITL Úmrtí a pohřeb Jana Haschkeho 1889
+1 AUTH FamilySearch
+1 TEXT 20. 11. 1889 úmrtí, 22. 11. 1889 pohřeb, Vítějeves č. 44. „Haschka/Haschke Jan, rolník“, 71 let, příčina „záduch“. Vyznání čteno jako nekatolík; konkrétní konfese není potvrzena. H3 uvádí Jana, pololáníka, čp. 
+2 CONC 44 a katolíka roku 1872. Shoda jména, domu a povolání s H3, věku s H5 a H4 je silná. Příjmení v originálu čteno Haschka; rejstřík H11 uvádí Haschka/Haschke. Originál ověřen 31. 12. 2026.
+1 NOTE H10; Bělá nad Svitavou, Vítějeves, matrika zemřelých 1846–1897, kniha č. 254942, snímek 67/102, čtvrtý zápis vlevo; rejstříkový odkaz A, s. 62; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-VS13?i=66
+0 @SH11@ SOUR
+1 TITL Rejstřík úmrtí Jana Haschkeho 1889
+1 AUTH FamilySearch
+1 TEXT Jan Haschka/Haschke, rolník, Vítějeves č. 44, 20. 11. 1889; odkaz na knihu A, s. 62. Rejstříkový zápis ověřen a spárován s originálem H10.
+1 NOTE H11; Bělá nad Svitavou, rejstřík zemřelých 1835–1936, sign. 130-4334, snímek 40/104, levá strana, řádek po 13. listopadu 1889; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-V6KL?i=39
 0 @SH6@ SOUR
 1 TITL Rejstřík křtů Haschke – Staré Město
 1 AUTH FamilySearch

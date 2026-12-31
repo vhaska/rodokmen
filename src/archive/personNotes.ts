@@ -9,6 +9,20 @@ const n=(id:string,personId:string,category:PersonNote['category'],text:string,a
 // Extracted from already catalogued records. A secondary transcription or unidentified
 // candidate is not promoted to confirmed evidence. We do not infer religion from relatives.
 export const personNotes:PersonNote[]=[
+ n('adolf-1872-1900-house','adolf-1872','Bydliště a majetek','Majitel bytu, čp. 31.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('adolf-1872-1900-married','adolf-1872','Rodinný stav','Ženatý s Františkou; sňatek nejpozději k datu sčítání, vlastní oddací zápis ještě chybí.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('adolf-1872-1900-religion','adolf-1872','Vyznání','Katolík podle sčítacího archu.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('adolf-1872-1900-work','adolf-1872','Povolání a společenský stav','Polní hospodářství, postavení majitel.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('adolf-1872-1900-language','adolf-1872','Jméno a jazyk','Adolf Haschka, obcovací řeč česká. V rubrice narození patrně 11. 12. 1872; původní matrika H3 a H12 mají 10. 12. 1872, toto datum ponecháno.','31. 12. 1900','Vítějeves č. 31','probable',['H16','H3','H12']),
+ n('frantiska-1900-origin','frantiska-svobodova','Stěhování','Rodiště Rosíčka, politický okres Boskovice, Morava; narození 5. 11. 1878. Bydlí již v domě č. 31.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('frantiska-1900-married','frantiska-svobodova','Rodinný stav','Vdaná, manželka Adolfa. Manželství bylo uzavřeno nejpozději k datu sčítání.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('frantiska-1900-religion','frantiska-svobodova','Vyznání','Katolička podle sčítacího archu.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('frantiska-1900-work','frantiska-svobodova','Povolání a společenský stav','Polní hospodářství, hospodyně.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('frantiska-1900-language','frantiska-svobodova','Jméno a jazyk','Františka Haschkova, obcovací řeč česká.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
+ n('josef-1847-1907-farm','josef-1847','Povolání a společenský stav','V oddacím zápisu syna Josefa označen jako rolník ve Vítějevsi č. 2. Není označen za zemřelého, ale samotný zápis neprokazuje, že ještě žil.','17. 9. 1907','Vítějeves č. 2','documented',['D1']),
+ n('veronika-1907-origin','veronika-kovarova','Bydliště a majetek','V oddacím zápisu syna Josefa uvedena rozená Kovářová z Vítějevse č. 8; nejde o důkaz bydliště roku 1907.','17. 9. 1907','Vítějeves č. 8','documented',['D1']),
+ n('josef-1876-1907-religion','josef-1876','Vyznání','Katolík podle vlastního oddacího zápisu.','17. 9. 1907','Vítějeves','documented',['D1']),
+
  n('adolf-1872-census-religion','adolf-1872','Vyznání','Římskokatolické vyznání při sčítání, nikoli odhad podle příbuzných.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
  n('adolf-1872-census-farm','adolf-1872','Povolání a společenský stav','Rolnictví, postavení majitel; majitel bytu.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
  n('adolf-1872-census-house','adolf-1872','Bydliště a majetek','Majitel domu čp. 31, dva obývané byty, v jeho bytě 10 osob a ve druhém 3, celkem 13 přítomných.','16. 2. 1921','Vítějeves č. 31','documented',['H12','H14']),
@@ -17,7 +31,7 @@ export const personNotes:PersonNote[]=[
  n('adolf-1872-census-literacy','adolf-1872','Vzdělání a gramotnost','Uměl číst a psát.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
  n('frantiska-census-religion','frantiska-svobodova','Vyznání','Římskokatolické vyznání dle sčítání.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
  n('frantiska-census-job','frantiska-svobodova','Povolání a společenský stav','Rolnictví a domácí služby; vede domácnost.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
- n('frantiska-census-origin','frantiska-svobodova','Stěhování','Rodiště Rosíčka, soudní okres Kunštát, Morava (opravený zápis); v obci Vítějeves uveden patrně rok 1907. Rok ověřit, nejde o datum sňatku.','16. 2. 1921','Vítějeves č. 31','probable',['H12']),
+ n('frantiska-census-origin','frantiska-svobodova','Stěhování','Rodiště Rosíčka, soudní okres Kunštát, Morava (opravený zápis); v obci Vítějeves uveden patrně rok 1907. H16 však potvrzuje její bydliště v domě č. 31 a manželství k 31. 12. 1900. Čtení roku 1907 a význam rubriky ověřit; nejde o datum sňatku ani první příchod.','16. 2. 1921','Vítějeves č. 31','probable',['H12','H16']),
  n('frantiska-census-language','frantiska-svobodova','Jméno a jazyk','Zapsána jako Františka Hašková, národnost (mateřský jazyk) česká; domovská příslušnost Vítějeves.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
  n('frantiska-census-literacy','frantiska-svobodova','Vzdělání a gramotnost','Uměla číst a psát.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
  n('frantiska-census-married','frantiska-svobodova','Rodinný stav','Vdaná, manželka majitele bytu Adolfa Hašky. Nevlastní dcera majitele bytu má stejné rodné příjmení a rodiště jako Františka; možné mateřství vyžaduje samostatný důkaz.','16. 2. 1921','Vítějeves č. 31','documented',['H12','H13']),

@@ -3,6 +3,7 @@ import { people,relationships,unions,sources,collateralIds } from '../src/data.t
 import { confidence,branches } from '../src/model.ts';
 import { vitalCoverage } from '../src/facts.ts';
 import { gedcom } from '../src/gedcom.ts';
+import { chatDatabase } from './chat-db.mts';
 import { personNotes } from '../src/archive/personNotes.ts';
 const publicPeople=people.filter(p=>!p.placeholder);
 const publicIds=new Set(publicPeople.map(p=>p.id));
@@ -12,6 +13,7 @@ const fmt=(events:{date?:string;place?:string;status?:string;sources:string[]}[]
 const table=(s:string)=>s.replaceAll('|','&#124;').replaceAll('\n',' ');
 const registered=unions.filter(u=>u.date);
 export const archiveFiles:Record<string,string>={
+ 'exports/rodokmen-pro-chat.md':chatDatabase(),
  'public/rodokmen.ged':gedcom(true),
  'exports/persons.csv':csv([['ID','Jméno','Rodné jméno','Varianty','Větev','Vedlejší','Pohlaví','Životní roky / zmínka','Obecná lokalita','Povolání','Jistota osoby','Souhrn','Prameny'],...publicPeople.map(p=>[p.id,p.name,p.birthName,p.aliases?.join(' | '),branches[p.branch].name,collateralIds.has(p.id)?'ano':'ne',p.sex,p.years,p.place,p.occupation,confidence[p.status],p.summary,p.sources.join(', ')])]),
  'exports/events.csv':csv([['Osoba ID','Osoba','Partner ID','Partner','Typ','Událost','Datum','Místo','Stav','Prameny','Poznámka'],...publicPeople.flatMap(p=>(p.events||[]).map(e=>[p.id,p.name,'','',e.kind,e.label,e.date,e.place,confidence[e.status],e.sources.join(', '),e.note])),...unions.filter(u=>publicIds.has(u.a)&&publicIds.has(u.b)).map(u=>[u.a,people.find(p=>p.id===u.a)?.name,u.b,people.find(p=>p.id===u.b)?.name,'union','Sňatek / partnerství',u.date,u.place,confidence[u.status],u.sources.join(', '),u.note])]),

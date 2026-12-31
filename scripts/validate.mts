@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { vitalCoverage } from '../src/facts.ts';
 import {existsSync,readdirSync} from 'node:fs';
 import { people, sources, relationships, unions, directPeople, directRelationships, collateralPeople, collateralIds } from '../src/data.ts';
 import { personNotes, personNotesFor, noteCategories } from '../src/archive/personNotes.ts';
@@ -378,3 +379,9 @@ console.log('OK: standardized source citations, exact-record and missing-link ca
 assert(people.find(p=>p.id==='jan-1818')?.events?.some(e=>e.kind==='death'&&e.date==='20. 11. 1889'&&e.place==='Vítějeves č. 44'&&e.status==='probable'&&e.sources.includes('H10')));
 assert(people.find(p=>p.id==='jan-1818')?.events?.some(e=>e.kind==='burial'&&e.date==='22. 11. 1889'));
 assert(webSources.find(s=>s.id==='H10')?.privateEvidence?.files.length===3&&hasExactImage(webSources.find(s=>s.id==='H10')!));
+
+const privateRoot=new URL('../private/originals/',import.meta.url);
+const privateNames=new Set(readdirSync(privateRoot,{recursive:true}).map(f=>String(f).split('/').pop()));
+assert(!readdirSync(new URL('../public/',import.meta.url),{recursive:true}).some(f=>privateNames.has(String(f).split('/').pop())),'Private archival file found in public/');
+assert(!existsSync(new URL('../public/rodokmen-pro-chat.md',import.meta.url)));
+assert(!vitalCoverage(people.find(p=>p.id==='terezie-meisl')!,unions).deathKnown,'Unresolved H15 must not become confirmed death');

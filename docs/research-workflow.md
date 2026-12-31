@@ -124,3 +124,9 @@ Při každém čtení dokladu se zaznamenávají i podrobnosti, které nejsou da
 Sčítací arch je doklad stavu domácnosti k rozhodnému dni, ne matrika narození či úmrtí. U každého člena přepisujeme jméno, vztah k hlavě domácnosti, datum a místo narození, rodinný stav, bydliště, domovské právo, jazyk, vyznání, gramotnost, povolání a další čitelné rubriky. Zachováme celý arch i související přehled domu v soukromém archivu; neznámí členové zůstávají vodítky, nikoli automaticky biologickými příbuznými. Zjištění u doložených přímých předků patří do Ostatních poznámek a událostí; rozpory se samostatně evidují. U neověřených členů necháváme úplný přepis soukromě.
 
 Úkoly k pamětníkům mají příznak `assignee:'owner'` v `src/researchNotes.ts`. V sekci Výzkum lze zvolit filtr Moje úkoly / pamětníci; v detailu se zobrazí jen úkol k dané osobě. Vzpomínky dokumentujeme se souhlasem pamětníka: datum rozhovoru, vztah k předkovi, vlastní vzpomínka vs. doslech, fotky a zdroj. Kontaktní údaje a soukromé nahrávky nevkládáme do veřejného webu ani exportu.
+
+## Soukromý archiv a rychlá znalostní databáze
+
+Po potvrzení soukromé viditelnosti repozitáře lze ukládat originály a výřezy v `private/originals/`. Nejsou importovány frontendem a Pages publikuje pouze `dist/`. Pokud bude repozitář veřejný, soukromé originály do něj nevkládáme. Nové snímky nejsou veřejnými obrázky, ponechávají se pouze přesné citace a přepisy.
+
+`npm run archive` generuje také `exports/rodokmen-pro-chat.md`: souhrnný rejstřík, detail každé osoby a jejích pramenů, vazby, úkoly a protokoly, včetně soukromých textových přepisů. Soubor není ve veřejném buildu. Při každém významném nálezu obnovit i stejnojmenný soubor v soukromé Library; běžné otázky čerpat nejprve z něj. Není to náhrada originálů a automaticky neřeší identitu sporných osob.

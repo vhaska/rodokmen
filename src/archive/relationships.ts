@@ -60,7 +60,7 @@ export const unions:Union[]=[
  u('josef-walsch-1725','johanna-fuchs','documented',['W4'],'11. 1. 1750','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),
  u('mathias-walsch','barbara-walsch-1789','probable',['W2','W11'],'19. 7. 1789','Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.','Sklené č. 6'),
  u('johann-ucitel','johanna-walsch','documented',['H5']),u('jan-1818','terezie-meisl','probable',['H4'],'12. 6. 1860',undefined,'Křenov'),
- u('adolf-1872','frantiska-svobodova','family',['H1','H2']),u('adolf-1905','marie-1910','family',['H1']),u('adolf-1934','vera-1940','family',['H2']),
+ u('adolf-1872','frantiska-svobodova','documented',['H1','H2','H16']),u('adolf-1905','marie-1910','family',['H1']),u('adolf-1934','vera-1940','family',['H2']),
  u('jakub-1700','marina','documented',['D7']),u('daniel-1776','anna-duchackova','documented',['D6'],'22. 7. 1799',undefined,'Vítějeves'),
  u('jakub-1805','katerina-kovarova','documented',['D5'],'4. 2. 1840',undefined,'Vítějeves'),u('josef-1847','veronika-kovarova','documented',['D3'],'11. 2. 1873',undefined,'Vítějeves'),
  u('josef-1876','leopoldina-janku','documented',['D1'],'17. 9. 1907',undefined,'Vítějeves'),

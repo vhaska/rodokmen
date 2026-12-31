@@ -69,3 +69,7 @@ Výzkum 31. 12. 2026. Originální snímky a index byly kontrolovány na FamilyS
 - V Roubanina 748 sn. 86/157 je Anna Weiß čp. 39 (23. 6. 1797), ale s otcem Mathiasem Weißem, nikoli Martinem; rodiny nesměšovat.
 - Sňatek Martina s Margarethou a křest Terezie Weißové kolem 1799 dosud nenalezeny. Kontrolován oddací rejstřík 758 sn. 46, křestní rejstřík 758 sn. 73 a starší indexy 747 sn. 36, 38, 40; absence snadno čitelné shody není definitivní důkaz absence zápisu. Dále potřebujeme ověřit originální sňatek Gabriela s Elisabeth, Martinův sňatek (případně v jiné farnosti), Tereziin křest a případně úmrtní zápisy Březiny 54.
 - Nadále platí upozornění na rozpor Johann/Josef v H3. Tato etapa rozvíjí větev 1791–1838; původní návaznost na vývod zůstává silně pravděpodobná. Graf nezměněn, výzkumný protokol doplněn.
+
+## Soukromý obrazový archiv — 31. 12. 2026
+
+V soukromém archivu je `meisel-matriky-2026-12-31.zip`: 10 snímků z 9 pramenů, včetně originalů křtů Johanna 1791, Gabriela 1767, Terezie 1838, sňatku 1820, úmrtí Martina 1812, H3 (celá strana a detail), H4, sňatkového rejstříku 1788 a křtu Anny 1796. Přiloženy manifest názvů, signatur, čísel snímků a umístění, úplný výzkumný protokol a kontrolní součty SHA-256. Ostatní orientační rejstříky zůstávají doloženy odkazy; originál sňatku 1788 není nalezen. Obrazové doklady nebyly zveřejněny v GitHubu.

@@ -245,3 +245,19 @@
 
 /* Shared co-parent fork: not a person or a time event. */
 .family-junction{width:100%;height:100%;position:relative;border-radius:50%;background:var(--muted);border:1px solid var(--surface);pointer-events:none}
+
+
+/* Compact one-click language controls, independent of the current view and theme. */
+.language-switch{display:inline-flex;gap:2px;align-items:center;flex-shrink:0;border:1px solid var(--border);border-radius:7px;padding:2px;background:var(--surface-alt)}
+.language-btn{width:29px;height:26px;display:grid;place-items:center;padding:3px;border:1px solid transparent;border-radius:4px}
+.language-btn.active{background:var(--accent-soft);border-color:var(--accent)}
+.language-btn:hover{background:var(--surface)}
+.flag{display:block;width:20px;height:14px;border:1px solid #80808066;border-radius:2px;overflow:hidden;position:relative}
+.flag-cs{background:linear-gradient(to bottom,#fff 50%,#d7141a 50%)}
+.flag-cs:after{content:"";position:absolute;inset:0;background:#11457e;clip-path:polygon(0 0,58% 50%,0 100%)}
+.flag-de{background:linear-gradient(to bottom,#171717 33.333%,#df1b27 33.333%,#df1b27 66.667%,#ffce00 66.667%)}
+.flag-en{background:linear-gradient(90deg,transparent 42%,#c8102e 42%,#c8102e 58%,transparent 58%),linear-gradient(0deg,transparent 38%,#c8102e 38%,#c8102e 62%,transparent 62%),linear-gradient(90deg,transparent 35%,#fff 35%,#fff 65%,transparent 65%),linear-gradient(0deg,transparent 28%,#fff 28%,#fff 72%,transparent 72%),linear-gradient(34deg,transparent 43%,#fff 43%,#fff 57%,transparent 57%),linear-gradient(-34deg,transparent 43%,#fff 43%,#fff 57%,transparent 57%),#012169}
+.original-language{display:block;color:var(--muted);font-size:11px;margin:6px 0}
+@media(min-width:961px) and (max-width:1450px){.main-nav button{padding-inline:7px;gap:4px}.main-nav button svg{display:none}.topbar .search-wrap{width:clamp(120px,13vw,205px)}}
+@media(min-width:961px) and (max-width:1150px){.main-nav button{padding-inline:5px;font-size:11px}.topbar{gap:7px;padding-inline:8px}.topbar .collateral-toggle span{display:none}.topbar .collateral-toggle{padding:0;width:32px}}
+@media(max-width:680px){.language-btn{width:25px;height:25px;padding:2px}.flag{width:18px;height:12px}.language-switch{gap:0;padding:1px}.topbar .search-wrap{min-width:0}.topbar .search-wrap>svg{display:none}}

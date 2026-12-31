@@ -92,3 +92,10 @@ V ovládací liště grafu otevři **Export**:
 GEDCOM je přenosný soubor s údaji a poznámkami; část přesných dat je v poznámkách či obecných událostech, takže jiný genealogický program nemusí správně převzít všechny životní údaje a nejistoty. Import zkontroluj ručně.
 
 Web je veřejný, není soukromým editorem ani místem pro vkládání neveřejných listin. Vedlejší přepínač je pouze filtr pohledu, nikoli přístupová ochrana. Změny dat se provádějí v repozitáři podle [metodiky](research-workflow.md).
+
+
+## Jazyk zobrazení
+
+V horní liště jsou tři vlajky: Česko (čeština), Německo (němčina) a Spojené království (angličtina). Kliknutí přepne jazyk okamžitě, bez nového načtení stránky. Aktuální větev, detail, filtry a zvolený režim zůstanou zachovány. Výběr se pamatuje v prohlížeči.
+
+Přeložené jsou navigace, ovládání grafu, životní údaje osob, životopisné souhrny, rodinné vztahy, stupně jistoty, povolání, názvy životních událostí, pramenů a výzkumných úkolů. Historická jména a místní názvy, data, odkazy, archivní přepisy, signatury, delší výzkumné poznámky a projektový deník zůstávají v originálním znění. Překlady jsou pouze prezentační, nemění zdrojová data ani obsah exportů GEDCOM/SVG.

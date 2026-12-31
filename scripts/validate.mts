@@ -283,3 +283,27 @@ assert(journalEntries.every(e=>e.split('\n')[0].includes(' | ')&&/^\- /m.test(e)
 assert(journal.includes('591a5fd7'),'Initial temporal view not linked in journal');
 console.log('OK: project history has structured chronological entries.');
 
+
+
+// Language switching is a presentation-only operation; all current person
+// summaries, occupation and event labels must have both translations.
+const {translate,localYears,localPlace,localTimelineNote}=await import('../src/i18n.ts');
+const {localSummary}=await import('../src/personTranslations.ts');
+for(const lang of ['de','en'] as const){
+ for(const p of people){
+  assert.notEqual(localSummary(lang,p.summary),p.summary,'Missing summary translation: '+p.id+' '+lang);
+  assert.equal(localSummary('cs',p.summary),p.summary);
+  if(p.occupation)assert.notEqual(translate(lang,p.occupation),p.occupation);
+  for(const e of p.events||[]){assert.notEqual(translate(lang,e.label),e.label);if(e.note)assert.notEqual(translate(lang,e.note),e.note);}
+ }
+ for(const r of [...relationships,...unions])if(r.note)assert.notEqual(translate(lang,r.note),r.note);
+ for(const s of sources)assert(translate(lang,s.title).length>0);
+ assert.equal(translate(lang,'Nepřeložený nový text'),'Nepřeložený nový text');
+ assert.equal(localSummary(lang,'Nový nepřeložený text'),'Nový nepřeložený text');
+ assert.equal(localYears(lang,'1905 / 1909–1937'),'1905 / 1909–1937');
+}
+assert.equal(localYears('de','křest 1818'),'Taufe 1818');
+assert.equal(localYears('en','1842 – před 1896'),'1842 – before 1896');
+assert.equal(localPlace('en','Sklené č. 16'),'Sklené no. 16');
+assert.equal(localTimelineNote('en','≈ 54 let'),'≈ 54 years');
+console.log('OK: German and English biographies, occupations, events, relationship notes and original-data fallbacks.');

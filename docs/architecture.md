@@ -167,3 +167,8 @@ Historie čte `research/project-history.md` při sestavení. Formát je popsán 
 - Některá data jsou textová, obsluha nového tvaru years může vyžadovat rozšíření parseru a test.
 - Citace a archivní výřezy mají různou dostupnost a nejistotu; externí odkazy se nekontrolují živě při každém buildu.
 - CI kontroluje integritu, typy a sestavení, nenahrazuje nezávislé genealogické ověření ani vizuální test v prohlížeči.
+
+
+## Lokalizace
+
+`src/i18n.ts` obsahuje slovník českých výrazů a jejich německých a anglických ekvivalentů; `src/personTranslations.ts` překlady životopisných souhrnů klíčované přesným českým textem. `src/LanguageContext.tsx` poskytuje jazykový kontext pro React i uzly grafu, výchozí češtinu a volbu uloženou pod `rodokmen-language` v localStorage. Překlad je view-only: genealogické ID, prameny, výpočty a exportované datové hodnoty se nemění. Neznámé nebo změněné české texty bez překladu bezpečně zachovají původní znění. Přepisy pramenů a výzkumný deník se nepřekládají automaticky.

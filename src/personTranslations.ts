@@ -1,0 +1,286 @@
+import type { Language, Translation } from './i18n.ts';
+
+// Presentation-only translations keyed by exact Czech wording; edits fall back to the original.
+export const personTranslations: Record<string,Translation> = {
+  "Otec Mathese Walsche podle přepisu jeho sňatku 1718. Ve Skleném žili dva Andreasové; jeho konkrétní křest, manželku ani úmrtí nelze zatím určit.": [
+    "Vater von Mathes Walsch laut Abschrift seiner Heirat 1718. In Sklené lebten zwei Männer namens Andreas; seine Taufe, Ehefrau und sein Tod sind noch nicht eindeutig bestimmbar.",
+    "Father of Mathes Walsch according to the transcription of his 1718 marriage. Two men named Andreas lived in Sklené; his specific baptism, wife and death have not yet been identified."
+  ],
+  "Otec Christiny podle přepisu sňatku 1718. Možné úmrtí 10. 6. 1720 ve věku 69 let a možná manželka Salomena jsou zaznamenány pouze jako výzkumné hypotézy.": [
+    "Vater von Christina laut Heiratsabschrift von 1718. Ein möglicher Tod am 10.6.1720 im Alter von 69 Jahren und eine mögliche Ehefrau Salomena sind nur Forschungshypothesen.",
+    "Father of Christina according to the 1718 marriage transcription. A possible death on 10 June 1720 aged 69 and a possible wife Salomena are recorded only as research hypotheses."
+  ],
+  "Syn Andrease, ženich 1718; s Christinou měl mimo jiné Josefa (*1725). Vztah doložen přepisy sňatku a křtu; původ konkrétního Andrease se ještě ověřuje.": [
+    "Sohn von Andreas, Bräutigam 1718; mit Christina hatte er unter anderem Josef (*1725). Die Beziehung ist durch Heirats- und Taufabschriften belegt; die Identität des Andreas wird noch geprüft.",
+    "Son of Andreas, groom in 1718; with Christina he had, among others, Josef (born 1725). The relationship is documented by marriage and baptism transcriptions; the identity of Andreas remains under investigation."
+  ],
+  "Dcera Valentina, nevěsta 1718; matka Josefa Walsche. Přepis zachycuje možnou jmenovkyni zemřelou 24. 3. 1749 ve věku 63 let, totožnost dosud nepotvrzena.": [
+    "Tochter von Valentin, Braut 1718; Mutter von Josef Walsch. Die Abschrift nennt eine mögliche Namensvetterin, gestorben am 24.3.1749 mit 63 Jahren; Identität noch unbestätigt.",
+    "Daughter of Valentin, bride in 1718; mother of Josef Walsch. The transcription records a possible namesake who died on 24 March 1749 aged 63; identity not yet confirmed."
+  ],
+  "Bartholomäus (Bartoloměj), otec Johanny Fuchs podle přepisu jejího sňatku 1750. Její křest a sňatek rodičů zatím nenalezeny.": [
+    "Bartholomäus (Bartoloměj), Vater von Johanna Fuchs laut Abschrift ihrer Heirat 1750. Ihre Taufe und die Heirat ihrer Eltern wurden noch nicht gefunden.",
+    "Bartholomäus (Bartoloměj), father of Johanna Fuchs according to the transcription of her 1750 marriage. Her baptism and parents' marriage have not yet been found."
+  ],
+  "Sedlák, manžel Johanny Fuchs. Přepisy: křest 1725, sňatek 1750 a úmrtí 1775 (věk přibližně souhlasí). Dům č. 6 spojuje sňatek syna Mathese 1789; křest vnučky Apollonie 1803 jej uvádí jako dědečka.": [
+    "Bauer, Ehemann von Johanna Fuchs. Abschriften: Taufe 1725, Heirat 1750 und Tod 1775 (Alter stimmt ungefähr überein). Haus Nr. 6 verbindet die Heirat des Sohnes Mathes 1789; die Taufe der Enkelin Apollonie 1803 nennt ihn als Großvater.",
+    "Farmer, husband of Johanna Fuchs. Transcriptions: baptism 1725, marriage 1750 and death 1775 (age approximately matches). House no. 6 links the marriage of his son Mathes in 1789; granddaughter Apollonie's 1803 baptism names him as grandfather."
+  ],
+  "Nevěsta Josefa Walsche, dcera Barthla Fuchse z Greifendorfu. Přepis sňatku 1750 uvádí rodné příjmení Fuchs. Matka dětí Josefa, včetně Mathiase 1761; jako žena zesnulého Josefa uvedena ještě roku 1775. Narození a úmrtí nejsou doloženy.": [
+    "Braut von Josef Walsch, Tochter von Barthl Fuchs aus Greifendorf. Die Heiratsabschrift 1750 nennt den Geburtsnamen Fuchs. Mutter von Josefs Kindern, darunter Mathias 1761; 1775 noch als Ehefrau des verstorbenen Josef genannt. Geburt und Tod sind unbelegt.",
+    "Bride of Josef Walsch, daughter of Barthl Fuchs of Greifendorf. The 1750 marriage transcription gives her maiden name Fuchs. Mother of Josef's children, including Mathias in 1761; mentioned in 1775 as the wife of the late Josef. Birth and death are undocumented."
+  ],
+  "Otec Johanny podle H5; silně pravděpodobně Mathias pokřtěný 18. 2. 1761, syn Josefa a Johanny. Sňatek Mathese 1789 v domě č. 6 uvádí věk o dva roky odlišný; křest Apollonie 1803 uvádí dědečka Josefa. Přesná návaznost na Johannu 1818 a datum úmrtí ještě k ověření.": [
+    "Vater von Johanna laut H5; sehr wahrscheinlich der am 18.2.1761 getaufte Mathias, Sohn von Josef und Johanna. Die Heirat von Mathes 1789 in Haus Nr. 6 nennt ein um zwei Jahre abweichendes Alter; Apollonies Taufe 1803 nennt Großvater Josef. Die genaue Verbindung zu Johanna 1818 und der Tod sind noch zu prüfen.",
+    "Father of Johanna according to H5; highly likely Mathias baptized 18 February 1761, son of Josef and Johanna. Mathes's 1789 marriage at house no. 6 gives an age differing by two years; Apollonie's 1803 baptism names grandfather Josef. The exact link to Johanna in 1818 and the death date still require verification."
+  ],
+  "Učitel. V retrospektivním zápisu 1872 uvedeno Sklené č. 16. Jeho původ nebyl zatím zjištěn.": [
+    "Lehrer. Im rückblickenden Eintrag von 1872 ist Sklené Nr. 16 angegeben. Seine Herkunft ist noch unbekannt.",
+    "Teacher. The retrospective 1872 record gives Sklené no. 16. His origins have not yet been established."
+  ],
+  "Také Johana Válšová. Dcera Mathiase Walsche, matka Jana Antonína.": [
+    "Auch Johana Válšová. Tochter von Mathias Walsch, Mutter von Jan Antonín.",
+    "Also Johana Válšová. Daughter of Mathias Walsch, mother of Jan Antonín."
+  ],
+  "Shoda s Janem Haške, pololáníkem roku 1872, je silná, nikoli definitivní. Pravděpodobně vdovec při sňatku 1860.": [
+    "Die Übereinstimmung mit Jan Haške, Halbhüfner 1872, ist stark, aber nicht endgültig. Wahrscheinlich Witwer bei der Heirat 1860.",
+    "The match with Jan Haške, a half-hide farmer in 1872, is strong but not definitive. Probably a widower at the 1860 marriage."
+  ],
+  "Matka Adolfa 1872. Pravděpodobně nevěsta 1860. Otcovo jméno vyžaduje ověření.": [
+    "Mutter von Adolf 1872. Wahrscheinlich die Braut von 1860. Der Name ihres Vaters muss geprüft werden.",
+    "Mother of Adolf in 1872. Probably the bride of 1860. Her father's name needs verification."
+  ],
+  "Rolník ve Vítějevsi č. 31. Rodiče Jan a Terezie.": [
+    "Landwirt in Vítějeves Nr. 31. Eltern: Jan und Terezie.",
+    "Farmer in Vítějeves no. 31. Parents: Jan and Terezie."
+  ],
+  "Matka mladšího Adolfa. Sňatek je zatím nedoložen samostatnou matrikou.": [
+    "Mutter des jüngeren Adolf. Die Heirat ist noch nicht durch einen eigenen Matrikeleintrag belegt.",
+    "Mother of the younger Adolf. The marriage is not yet documented by a separate register entry."
+  ],
+  "Rodný list syna uvádí 11. 5. 1905, náhrobek 11. 5. 1909. Rozpor nelze rozhodnout bez matriky narození.": [
+    "Die Geburtsurkunde des Sohnes nennt den 11.5.1905, der Grabstein den 11.5.1909. Ohne Geburtsmatrikel ist der Widerspruch nicht auflösbar.",
+    "The son's birth certificate gives 11 May 1905, the gravestone 11 May 1909. The discrepancy cannot be resolved without the birth register."
+  ],
+  "Syn Adolfa a Marie. Dřívější přepis uvádí změnu příjmení 6. 9. 1974.": [
+    "Sohn von Adolf und Marie. Eine frühere Abschrift nennt die Namensänderung am 6.9.1974.",
+    "Son of Adolf and Marie. An earlier transcription gives a surname change on 6 September 1974."
+  ],
+  "Rodinný údaj o původu z Bohuňova. Linie Viléma, Vincence a Fabiána Štěrbových dle soupisu z 28. 12.; vazby čekají na přesné matriční doklady.": [
+    "Familienangabe zur Herkunft aus Bohuňov. Die Linie Vilém, Vincenc und Fabián Štěrba folgt der Zusammenstellung vom 28.12.; genaue Matrikelbelege für die Verbindungen fehlen noch.",
+    "Family information on origins in Bohuňov. The line of Vilém, Vincenc and Fabián Štěrba follows the 28 December compilation; exact register evidence for the links is still needed."
+  ],
+  "Domkář č. 86, otec Daniela, datum narození a sňatku zatím neznámé.": [
+    "Häusler Nr. 86, Vater von Daniel; Geburts- und Heiratsdatum noch unbekannt.",
+    "Cottager at no. 86, father of Daniel; birth and marriage dates still unknown."
+  ],
+  "Matka Daniela. Čtení křestního jména je nejisté.": [
+    "Mutter von Daniel. Die Lesung des Vornamens ist unsicher.",
+    "Mother of Daniel. The reading of her given name is uncertain."
+  ],
+  "Domkář č. 66, otec Anny.": [
+    "Häusler Nr. 66, Vater von Anna.",
+    "Cottager at no. 66, father of Anna."
+  ],
+  "Domkář č. 86. Zemřel před 4. 2. 1840.": [
+    "Häusler Nr. 86. Gestorben vor dem 4.2.1840.",
+    "Cottager at no. 86. Died before 4 February 1840."
+  ],
+  "Při sňatku asi 25 let, dcera Matěje. Rok narození je odhad.": [
+    "Bei der Heirat etwa 25 Jahre alt, Tochter von Matěj. Geburtsjahr geschätzt.",
+    "About 25 at marriage, daughter of Matěj. Birth year estimated."
+  ],
+  "Otec Kateřiny. Číslo domu 72 nebo 74 je nejisté.": [
+    "Vater von Kateřina. Hausnummer 72 oder 74 ist unsicher.",
+    "Father of Kateřina. House number 72 or 74 is uncertain."
+  ],
+  "Domkář č. 86. Věk asi 35 let při sňatku 1840; vlastní křest zatím nenalezen.": [
+    "Häusler Nr. 86. Bei der Heirat 1840 etwa 35 Jahre alt; eigene Taufe noch nicht gefunden.",
+    "Cottager at no. 86. About 35 at marriage in 1840; his own baptism not yet found."
+  ],
+  "Dcera Františka Kováře.": [
+    "Tochter von František Kovář.",
+    "Daughter of František Kovář."
+  ],
+  "Obuvník 1873, čtvrtláník 1876. Datum úmrtí 20. 10. 1938 se zatím nepotvrdilo.": [
+    "Schuhmacher 1873, Viertelhüfner 1876. Das Todesdatum 20.10.1938 ist noch unbestätigt.",
+    "Shoemaker in 1873, quarter-hide farmer in 1876. The death date 20 October 1938 is not yet confirmed."
+  ],
+  "V oddacím zápisu uvedena jako 28letá, podle data narození jí bylo 27 let.": [
+    "Im Heiratseintrag als 28-jährig angegeben; laut Geburtsdatum war sie 27.",
+    "Recorded as 28 in the marriage entry; her date of birth indicates she was 27."
+  ],
+  "Narozen v domě č. 82. Syn Josefa a Veroniky.": [
+    "Geboren in Haus Nr. 82. Sohn von Josef und Veronika.",
+    "Born at house no. 82. Son of Josef and Veronika."
+  ],
+  "Narození uvádí oddací zápis, vlastní křest zatím není dohledán v tomto soupisu.": [
+    "Das Geburtsdatum steht im Heiratseintrag; die eigene Taufe wurde in dieser Zusammenstellung noch nicht gefunden.",
+    "Birth is recorded in the marriage entry; her own baptism has not yet been located in this compilation."
+  ],
+  "Matka Adolfa narozeného 1934. Datum narození dle dřívějšího rodinného přepisu, vlastní křest dosud neověřen.": [
+    "Mutter des 1934 geborenen Adolf. Geburtsdatum laut früherer Familienabschrift, eigene Taufe noch nicht geprüft.",
+    "Mother of Adolf born in 1934. Birth date from an earlier family transcription; her own baptism is not yet verified."
+  ],
+  "Otec kandidáta Matyáše; příjmení nejisté. Není potvrzeným předkem.": [
+    "Vater des Kandidaten Matyáš; Nachname unsicher. Kein bestätigter Vorfahr.",
+    "Father of the candidate Matyáš; surname uncertain. Not a confirmed ancestor."
+  ],
+  "Matka kandidáta Matyáše, rodné příjmení neznámé.": [
+    "Mutter des Kandidaten Matyáš; Geburtsname unbekannt.",
+    "Mother of the candidate Matyáš; maiden name unknown."
+  ],
+  "Oddací zápis uvádí 25 let. Možný křest 16. 5. 1769, totožnost nejistá.": [
+    "Der Heiratseintrag nennt 25 Jahre. Mögliche Taufe am 16.5.1769, Identität unsicher.",
+    "The marriage entry gives age 25. Possible baptism 16 May 1769, identity uncertain."
+  ],
+  "Také Viperina. Sňatek doložen, příslušnost k přímé rodové větvi závisí na ověření Jána.": [
+    "Auch Viperina. Heirat belegt; Zugehörigkeit zur direkten Linie hängt von der Überprüfung von Ján ab.",
+    "Also Viperina. Marriage documented; connection to the direct line depends on verifying Ján."
+  ],
+  "Sňatek z roku 1824 je doložen; možný křest 26. 12. 1800 není definitivně přiřazen.": [
+    "Heirat 1824 belegt; mögliche Taufe am 26.12.1800 noch nicht endgültig zugeordnet.",
+    "Marriage in 1824 documented; possible baptism on 26 December 1800 not definitively assigned."
+  ],
+  "V křtu Petra jako Mária Piszon. Její sňatek je doložen.": [
+    "In Peters Taufe als Mária Piszon verzeichnet. Ihre Heirat ist belegt.",
+    "Recorded as Mária Piszon in Petr's baptism. Her marriage is documented."
+  ],
+  "Petrus / Péter Szalay. Sklenář, při sňatku bydlel v Hutech č. 64. Křest 1845 je velmi pravděpodobně jeho. Možní další potomci jsou uvedeni u pramene S9.": [
+    "Petrus / Péter Szalay. Glaser; wohnte bei der Heirat in Huty Nr. 64. Die Taufe 1845 ist sehr wahrscheinlich seine. Mögliche weitere Nachkommen sind bei Quelle S9 aufgeführt.",
+    "Petrus / Péter Szalay. Glazier; lived in Huty no. 64 at marriage. The 1845 baptism is very likely his. Possible additional descendants are listed in source S9."
+  ],
+  "Veronica Kurany / Kuran. Při sňatku 1871 jí bylo 17 let, bydliště Malé Borové č. 24. Vlastní křest hledáme ve sv. 288, str. 1–159.": [
+    "Veronica Kurany / Kuran. Bei der Heirat 1871 17 Jahre alt, wohnhaft in Malé Borové Nr. 24. Ihre Taufe wird in Bd. 288, S. 1–159 gesucht.",
+    "Veronica Kurany / Kuran. Aged 17 at her 1871 marriage, residing in Malé Borové no. 24. Her own baptism is being sought in vol. 288, pp. 1–159."
+  ],
+  "Joannes Gazda, otec Michala narozeného 2. 10. 1864. Shoda domu a věku v G2 a G3 silně podporuje návaznost na přímou větev. Narození a úmrtí neznámé.": [
+    "Joannes Gazda, Vater von Michal, geboren am 2.10.1864. Übereinstimmung von Haus und Alter in G2 und G3 stützt die Verbindung zur direkten Linie stark. Geburt und Tod unbekannt.",
+    "Joannes Gazda, father of Michal born 2 October 1864. Matching house and age in G2 and G3 strongly support the connection to the direct line. Birth and death unknown."
+  ],
+  "Susanna Hlavajcsik, matka Michala 1864. Příjmení uvedeno v originálu a indexu; přesná slovenská podoba a životní data zatím neověřeny.": [
+    "Susanna Hlavajcsik, Mutter von Michal 1864. Nachname im Original und Index; genaue slowakische Form und Lebensdaten noch ungeprüft.",
+    "Susanna Hlavajcsik, mother of Michal in 1864. Surname appears in the original and index; exact Slovak form and life dates not yet verified."
+  ],
+  "Josephus Vahan, otec Anny 1868 i Anny 1870, obě č. 91. Shoda domu a věku nevěsty G2 a úmrtí starší Anny v č. 91 roku 1869 (G6) silně podporují rodičovství. Narození a úmrtí neznámé.": [
+    "Josephus Vahan, Vater von Anna 1868 und Anna 1870, beide Haus Nr. 91. Übereinstimmung von Haus und Alter der Braut G2 sowie Tod der älteren Anna in Nr. 91 im Jahr 1869 (G6) stützen die Elternschaft stark. Geburt und Tod unbekannt.",
+    "Josephus Vahan, father of Anna in both 1868 and 1870, both at no. 91. Matching house and age of the bride in G2 and the elder Anna's death at no. 91 in 1869 (G6) strongly support parentage. Birth and death unknown."
+  ],
+  "Johanna Shott / Sholth, matka Anny 1868 i 1870, v obou zápisech manželka Josepha Vahana. Úmrtní záznam starší Anny v č. 91 (G6) podporuje rozlišení dcer. Rodný tvar jména a životní data ověřit.": [
+    "Johanna Shott / Sholth, Mutter von Anna 1868 und 1870, in beiden Einträgen Ehefrau von Joseph Vahan. Der Todeseintrag der älteren Anna in Nr. 91 (G6) stützt die Unterscheidung der Töchter. Geburtsname und Lebensdaten noch prüfen.",
+    "Johanna Shott / Sholth, mother of Anna in 1868 and 1870, wife of Joseph Vahan in both entries. The elder Anna's death record at no. 91 (G6) supports distinguishing the daughters. Birth name and life dates require verification."
+  ],
+  "Michael Gazda, při sňatku 1892 vdovec, 27 let, č. 87. Křest 2. 10. 1864 v témže domě a shodný věk představují silné potvrzení totožnosti. První sňatek a úmrtí zatím neověřeny.": [
+    "Michael Gazda, bei der Heirat 1892 Witwer, 27 Jahre, Nr. 87. Taufe am 2.10.1864 im selben Haus und übereinstimmendes Alter stützen die Identität stark. Erste Heirat und Tod noch ungeprüft.",
+    "Michael Gazda, widower at his 1892 marriage, aged 27, no. 87. Baptism on 2 October 1864 at the same house and matching age strongly support his identity. First marriage and death not yet verified."
+  ],
+  "Anna Vahan, při sňatku 22 let, č. 91. Křest 31. 1. 1870 v témže domě silně odpovídá věku a adrese. Starší stejnojmenná dcera z roku 1868 velmi pravděpodobně zemřela 19. 2. 1869 ve stejném domě (G6). Úmrtí nevěsty neznámé.": [
+    "Anna Vahan, bei der Heirat 22 Jahre alt, Nr. 91. Taufe am 31.1.1870 im selben Haus stimmt mit Alter und Adresse gut überein. Die ältere gleichnamige Tochter von 1868 starb sehr wahrscheinlich am 19.2.1869 im selben Haus (G6). Tod der Braut unbekannt.",
+    "Anna Vahan, aged 22 at marriage, no. 91. Baptism on 31 January 1870 at the same house matches age and address closely. The elder namesake daughter born in 1868 very likely died on 19 February 1869 at the same house (G6). The bride's death is unknown."
+  ],
+  "Sklenář ve Slatinicích, narozen v Hutech čp. 59. Křestní přípis uvádí sňatek s vdovou Annou 1923 (patrně Fuzia). Možné sourozence podle WikiTree je nutno ověřit v matrikách.": [
+    "Glaser in Slatinice, geboren in Huty Nr. 59. Der Taufnachtrag nennt die Heirat mit der Witwe Anna 1923 (vermutlich Fuzia). Mögliche Geschwister laut WikiTree müssen in den Matrikeln geprüft werden.",
+    "Glazier in Slatinice, born in Huty no. 59. The baptism annotation records marriage to the widow Anna in 1923 (probably Fuzia). Possible siblings according to WikiTree must be verified in the registers."
+  ],
+  "Narozena 6. 2. 1894, pokřtěna 7. 2. 1894 v Hutech; rodiče Michal Gazda a Anna Vahan. Přesné datum narození se shoduje s rodinnými doklady z roku 1956 (Gyzdová, Jakda, Vakano…); původní křestní zápis upřesňuje pravopis. Totožnost s vdovou z přípisu 1923 zbývá doložit. Úmrtí neznámé.": [
+    "Geboren am 6.2.1894, getauft am 7.2.1894 in Huty; Eltern Michal Gazda und Anna Vahan. Das genaue Geburtsdatum stimmt mit den Familiendokumenten von 1956 überein (Gyzdová, Jakda, Vakano…); der Originaltaufeintrag präzisiert die Schreibweise. Identität mit der Witwe des Nachtrags 1923 noch zu belegen. Tod unbekannt.",
+    "Born 6 February 1894, baptized 7 February 1894 in Huty; parents Michal Gazda and Anna Vahan. The exact birth date matches family documents from 1956 (Gyzdová, Jakda, Vakano…); the original baptism clarifies spelling. Identity with the widow in the 1923 annotation remains to be demonstrated. Death unknown."
+  ],
+  "Dcera Tomáše a Anny, zdravotní sestra. Rodný list: Slatinice, sv. V, roč. 1930, str. 117, č. 4, vydán 24. 11. 1956. Sňatek v Lutíně, sv. 1, roč. 1956, str. 69, č. 21. Úmrtní zápis Brněnec, sv. 1, roč. 2012, str. 21, č. 3.": [
+    "Tochter von Tomáš und Anna, Krankenschwester. Geburtsurkunde: Slatinice, Bd. V, Jg. 1930, S. 117, Nr. 4, ausgestellt am 24.11.1956. Heirat in Lutín, Bd. 1, Jg. 1956, S. 69, Nr. 21. Todeseintrag Brněnec, Bd. 1, Jg. 2012, S. 21, Nr. 3.",
+    "Daughter of Tomáš and Anna, nurse. Birth certificate: Slatinice, vol. V, year 1930, p. 117, no. 4, issued 24 November 1956. Marriage in Lutín, vol. 1, year 1956, p. 69, no. 21. Death record Brněnec, vol. 1, year 2012, p. 21, no. 3."
+  ],
+  "V roce 1930 uveden jako zemědělský dělník v Sulkovci čp. 15. Tkadlec ze Svitávky, 26 let při sňatku 1896. Syn Václava Kučery a Františky Kinclové, otec Františka 1906.": [
+    "1930 als Landarbeiter in Sulkovec Nr. 15 genannt. Weber aus Svitávka, 26 Jahre bei der Heirat 1896. Sohn von Václav Kučera und Františka Kinclová, Vater von František 1906.",
+    "Recorded in 1930 as an agricultural laborer in Sulkovec no. 15. Weaver from Svitávka, aged 26 at marriage in 1896. Son of Václav Kučera and Františka Kinclová, father of František in 1906."
+  ],
+  "V oddacím zápisu dcery Josefy uveden jako domkář v Hlásnici čp. 22.": [
+    "Im Heiratseintrag seiner Tochter Josefa als Häusler in Hlásnice Nr. 22 genannt.",
+    "Recorded in daughter Josefa's marriage entry as a cottager in Hlásnice no. 22."
+  ],
+  "Matka Josefy. Oddací zápis dcery přímo uvádí rodné příjmení Peterková a původ z Hlásnice čp. 14.": [
+    "Mutter von Josefa. Der Heiratseintrag der Tochter nennt ausdrücklich den Geburtsnamen Peterková und die Herkunft aus Hlásnice Nr. 14.",
+    "Mother of Josefa. Her daughter's marriage entry explicitly gives the maiden name Peterková and origins in Hlásnice no. 14."
+  ],
+  "Narozen v Sulkovci č. 22. Při sňatku 29. 4. 1930 obuvnický pomocník, bydliště Sulkovec č. 15; později dělník. Otec Františka narozeného 1932.": [
+    "Geboren in Sulkovec Nr. 22. Bei der Heirat am 29.4.1930 Schuhmachergehilfe, wohnhaft in Sulkovec Nr. 15; später Arbeiter. Vater des 1932 geborenen František.",
+    "Born in Sulkovec no. 22. Shoemaker's assistant at his marriage on 29 April 1930, living in Sulkovec no. 15; later a laborer. Father of František born in 1932."
+  ],
+  "Při sňatku bydlela v Hlásnici čp. 22. Poznámka k narození odkazuje na fol. 108. Matka Františka narozeného 1932.": [
+    "Bei der Heirat wohnhaft in Hlásnice Nr. 22. Geburtsvermerk verweist auf Fol. 108. Mutter des 1932 geborenen František.",
+    "Living in Hlásnice no. 22 at marriage. Birth note refers to folio 108. Mother of František born in 1932."
+  ],
+  "Úředník. Syn Františka a Josefy. Narozen v Sulkovci č. 64; matrika sv. IV, roč. 1932, str. 96, č. 2. Sňatek 1956 v Lutíně, sv. 1, str. 69, č. 21. Úmrtní zápis Letovice, sv. 2, roč. 2004, str. 76, č. 86.": [
+    "Angestellter. Sohn von František und Josefa. Geboren in Sulkovec Nr. 64; Matrikel Bd. IV, Jg. 1932, S. 96, Nr. 2. Heirat 1956 in Lutín, Bd. 1, S. 69, Nr. 21. Todeseintrag Letovice, Bd. 2, Jg. 2004, S. 76, Nr. 86.",
+    "Clerk. Son of František and Josefa. Born in Sulkovec no. 64; register vol. IV, year 1932, p. 96, no. 2. Marriage 1956 in Lutín, vol. 1, p. 69, no. 21. Death record Letovice, vol. 2, year 2004, p. 76, no. 86."
+  ],
+  "Při sňatku 1896 29 let, Sulkovec č. 13, dcera Ignáce Krčila a Josefy rozené Dvořákové. Matka Františka 1906.": [
+    "Bei der Heirat 1896 29 Jahre alt, Sulkovec Nr. 13, Tochter von Ignác Krčil und Josefa geb. Dvořáková. Mutter von František 1906.",
+    "Aged 29 at marriage in 1896, Sulkovec no. 13, daughter of Ignác Krčil and Josefa née Dvořáková. Mother of František in 1906."
+  ],
+  "Otec Josefy Krčilové. Při sňatku vnuka označen jako podruh v Sulkovci.": [
+    "Vater von Josefa Krčilová. Bei der Heirat des Enkels als Einlieger in Sulkovec bezeichnet.",
+    "Father of Josefa Krčilová. Described as a lodger in Sulkovec at his grandson's marriage."
+  ],
+  "Matka Josefy Krčilové podle jejího sňatku.": [
+    "Mutter von Josefa Krčilová laut deren Heirat.",
+    "Mother of Josefa Krčilová according to her marriage record."
+  ],
+  "Podruh v Rybném č. 59. Při sňatku uvedeno datum narození 26. 2. 1842. Josefův sňatek 1896 uvádí zemřelého otce stejného jména a stejnou matku Františku Kinclovou. Totožnost velmi pravděpodobná.": [
+    "Einlieger in Rybné Nr. 59. Bei der Heirat ist das Geburtsdatum 26.2.1842 angegeben. Josefs Heirat 1896 nennt einen verstorbenen Vater gleichen Namens und dieselbe Mutter Františka Kinclová. Identität sehr wahrscheinlich.",
+    "Lodger in Rybné no. 59. The marriage records birth on 26 February 1842. Josef's 1896 marriage names a deceased father of the same name and the same mother Františka Kinclová. Identity highly probable."
+  ],
+  "Františka Kincl, evangelického vyznání. V oddacím zápisu narozena 29. 11. 1832, dcera Jiřího Kincla a Kateřiny. V sňatku Josefa 1896 uvedena jako jeho matka.": [
+    "Františka Kincl, evangelisch. Im Heiratseintrag geboren am 29.11.1832, Tochter von Jiří Kincl und Kateřina. Bei Josefs Heirat 1896 als seine Mutter genannt.",
+    "Františka Kincl, Protestant. Marriage entry gives birth on 29 November 1832, daughter of Jiří Kincl and Kateřina. Named as Josef's mother in his 1896 marriage."
+  ],
+  "Podruh v Rybném č. 59, otec Václava narozeného 1842.": [
+    "Einlieger in Rybné Nr. 59, Vater des 1842 geborenen Václav.",
+    "Lodger at Rybné no. 59, father of Václav born 1842."
+  ],
+  "Matka Václava narozeného 1842; rodné příjmení je z výřezu nejistě čitelné jako Soblasa. Nutno ověřit.": [
+    "Mutter des 1842 geborenen Václav; der Geburtsname ist im Ausschnitt unsicher als Soblasa lesbar. Muss geprüft werden.",
+    "Mother of Václav born 1842; the maiden name in the excerpt is uncertainly read as Soblasa. Needs verification."
+  ],
+  "Chalupník z Damašku č. 14; otec Františky Kinclové.": [
+    "Kleinbauer aus Damašek Nr. 14; Vater von Františka Kinclová.",
+    "Smallholder from Damašek no. 14; father of Františka Kinclová."
+  ],
+  "Matka Františky Kinclové. V oddacím výřezu pravděpodobně rozená Vít z Kamence č. 72; čtení ověřit.": [
+    "Mutter von Františka Kinclová. Im Heiratsausschnitt vermutlich geb. Vít aus Kamenec Nr. 72; Lesung prüfen.",
+    "Mother of Františka Kinclová. In the marriage excerpt probably née Vít from Kamenec no. 72; reading requires verification."
+  ],
+  "Narozen 11. 10. 1902 v Prostředním Poříčí č. 41. Rodinná linie od Věry k Vincencovi podle soupisu 28. 12. 2026; ověřit originální doklady.": [
+    "Geboren am 11.10.1902 in Prostřední Poříčí Nr. 41. Familienlinie von Věra bis Vincenc laut Zusammenstellung vom 28.12.2026; Originaldokumente prüfen.",
+    "Born 11 October 1902 in Prostřední Poříčí no. 41. Family line from Věra to Vincenc according to the 28 December 2026 compilation; verify original documents."
+  ],
+  "Narozen 16. 11. 1871 dle rodinného soupisu. Otec Viléma, syn Fabiána a Antonie podle soupisu; ověřit jednotlivé vazby.": [
+    "Geboren am 16.11.1871 laut Familienzusammenstellung. Vater von Vilém, Sohn von Fabián und Antonie laut Zusammenstellung; einzelne Verbindungen prüfen.",
+    "Born 16 November 1871 according to family compilation. Father of Vilém, son of Fabián and Antonie according to the compilation; verify individual relationships."
+  ],
+  "V rodinné linii otec Vincence. Sňatek s Antonií, vlastní křest a rodiče dosud nedoloženi.": [
+    "In der Familienlinie Vater von Vincenc. Heirat mit Antonie, eigene Taufe und Eltern noch unbelegt.",
+    "Father of Vincenc in the family line. Marriage to Antonie, own baptism and parents not yet documented."
+  ],
+  "Uváděná matka Vincence. Pravopis rodného příjmení není ověřen.": [
+    "Angegebene Mutter von Vincenc. Schreibweise des Geburtsnamens nicht geprüft.",
+    "Reported mother of Vincenc. Spelling of maiden name not verified."
+  ],
+  "Oba rodové směry jsou spojeny přes anonymní výchozí osobu. Veřejná verze neukazuje osobní údaje žijících příbuzných.": [
+    "Beide Familienlinien sind über eine anonyme Ausgangsperson verbunden. Die öffentliche Version zeigt keine persönlichen Daten lebender Verwandter.",
+    "Both family lines are connected through an anonymous starting person. The public version does not show personal data of living relatives."
+  ],
+  "Dcera Františka Kučery a Marie Salajové. Veřejný anonymní uzel.": [
+    "Tochter von František Kučera und Marie Salajová. Öffentlicher anonymer Knoten.",
+    "Daughter of František Kučera and Marie Salajová. Public anonymous node."
+  ],
+  "Syn Adolfa Hašky a Věry Štěrbové. Veřejný anonymní uzel.": [
+    "Sohn von Adolf Haška und Věra Štěrbová. Öffentlicher anonymer Knoten.",
+    "Son of Adolf Haška and Věra Štěrbová. Public anonymous node."
+  ],
+  "Bratr Marie podle rodinné informace, svobodný, zemřel v Boskovicích. Úmrtní zápis Boskovice, sv. 1, roč. 2001, list 2, č. 3.": [
+    "Bruder von Marie laut Familienangabe, ledig, gestorben in Boskovice. Todeseintrag Boskovice, Bd. 1, Jg. 2001, Blatt 2, Nr. 3.",
+    "Brother of Marie according to family information, unmarried, died in Boskovice. Death record Boskovice, vol. 1, year 2001, sheet 2, no. 3."
+  ]
+};
+export function localSummary(lang:Language,value:string):string {return lang==='cs'?value:personTranslations[value]?.[lang==='de'?0:1]??value;}

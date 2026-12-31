@@ -6,7 +6,7 @@ Automaticky generovaný textový export všech aktuálně evidovaných osob a v�
 
 Vyhledej osobu podle jména, varianty nebo stabilního ID. V detailu jsou data, role, vazby a všechny prameny. Doložený záznam není automaticky doložená totožnost; respektuj jistotu konkrétní události a každé rodičovské vazby. Nepřeváděj rok pouhé zmínky na rok narození či úmrtí, sčítání na vlastní křest ani odhad na přesné datum. Kandidáty nezahrnuj do potvrzených faktů. Pokud údaj není uveden, řekni „neznámý“ a až poté zahaj nový výzkum. Uváděj ID pramene a citaci; nevymýšlej odkazy. Doplňuj nové informace kanonicky, nikoli ručním editováním tohoto exportu.
 
-Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vazeb včetně anonymní části, 28 partnerství, 51 osobních poznámek, 77 pramenů včetně výzkumných, 44 otevřených úkolů.
+Evidováno: 76 historických osob (z toho 8 vedlejších), 86 rodičovských vazeb včetně anonymní části, 29 partnerství, 54 osobních poznámek, 80 pramenů včetně výzkumných, 46 otevřených úkolů.
 
 ## Rychlý rejstřík osob
 
@@ -112,7 +112,7 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 
 - Adam (adam-kandidat) | doložen 1769 | Salajovi | kandidát | narození: nezjištěno | úmrtí: nezjištěno
 
-- Anna Ducháčková (anna-duchackova) | asi 1774 | Ducháčkovi | přímá větev (jistota vazeb viz detail) | narození: asi 1774 · Pravděpodobné · D6 | úmrtí: nezjištěno
+- Anna Ducháčková (anna-duchackova) | křest 1774 | Ducháčkovi | přímá větev (jistota vazeb viz detail) | narození: nezjištěno | úmrtí: nezjištěno
 
 - Barbara (barbara-walsch-1789) | asi 1765 | Haškovi | přímá větev (jistota vazeb viz detail) | narození: asi 1765 · Pravděpodobné · W2 | úmrtí: nezjištěno
 
@@ -132,7 +132,9 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 
 - Marina (?) (marina) | doložena 1776 | Ducháčkovi | kandidát | narození: nezjištěno | úmrtí: nezjištěno
 
-- Matěj Ducháček (matej-duchacek) | doložen 1799 | Ducháčkovi | přímá větev (jistota vazeb viz detail) | narození: nezjištěno | úmrtí: nezjištěno
+- Marina (?) (marina-matej-1774) | doložena 1774 | Ducháčkovi | přímá větev (jistota vazeb viz detail) | narození: nezjištěno | úmrtí: nezjištěno
+
+- Matěj Ducháček (matej-duchacek) | doložen 1774 a 1799 | Ducháčkovi | přímá větev (jistota vazeb viz detail) | narození: nezjištěno | úmrtí: nezjištěno
 
 - Barthl Fuchs (barthl-fuchs) | doložen 1750 | Haškovi | přímá větev (jistota vazeb viz detail) | narození: nezjištěno | úmrtí: nezjištěno
 
@@ -244,7 +246,7 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 
 - Adam (adam-kandidat) — doložen 1769; generace 7; jistota osoby K ověření; zdroje S8
 
-- Anna Ducháčková (anna-duchackova) — asi 1774; generace 7; jistota osoby Doloženo v prameni; zdroje D6, D5
+- Anna Ducháčková (anna-duchackova) — křest 1774; generace 7; jistota osoby Doloženo v prameni; zdroje D6, D5, D9
 
 - Barbara (barbara-walsch-1789) — asi 1765; generace 7; jistota osoby Pravděpodobné; zdroje W2, W11
 
@@ -258,7 +260,9 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 
 - Marina (?) (marina) — doložena 1776; generace 8; jistota osoby K ověření; zdroje D7
 
-- Matěj Ducháček (matej-duchacek) — doložen 1799; generace 8; jistota osoby Doloženo v prameni; zdroje D6
+- Marina (?) (marina-matej-1774) — doložena 1774; generace 8; jistota osoby Doloženo v prameni; zdroje D9
+
+- Matěj Ducháček (matej-duchacek) — doložen 1774 a 1799; generace 8; jistota osoby Doloženo v prameni; zdroje D6, D9
 
 - Barthl Fuchs (barthl-fuchs) — doložen 1750; generace 9; jistota osoby Doloženo v prameni; zdroje W4
 
@@ -1384,21 +1388,29 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 
 - Větev: Ducháčkovi; přímá větev (včetně kandidátů); generace 7; pohlaví F; jistota osoby: Doloženo v prameni.
 
-- Životní údaj: asi 1774; rodné jméno: neuvedeno; varianty: neuvedeny; obecná lokalita: Vítějeves; povolání: neznámé.
+- Životní údaj: křest 1774; rodné jméno: neuvedeno; varianty: neuvedeny; obecná lokalita: Vítějeves; povolání: neznámé.
 
-- Souhrn: Při sňatku asi 25 let, dcera Matěje. Rok narození je odhad. Prameny: D6, D5.
+- Souhrn: Pokřtěna 12. 7. 1774, dcera Matěje a matky čtené Marina. Shoda věku, otce i domu č. 66 s oddacím zápisem 1799. Úmrtí neznámé. Prameny: D6, D5, D9.
 
-- Událost [birth]: Odhad narození | asi 1774 | místo neznámé | Pravděpodobné | D6 | Věk při sňatku asi 25 let.
+- Událost [baptism]: Křest | 12. 7. 1774 | Vítějeves č. 66 | Doloženo v prameni | D9
 
 - Událost [residence]: Bydliště rodiny při sňatku | 1799 | Vítějeves č. 66 | Doloženo v prameni | D6
 
-- Rodič: Matěj Ducháček (matej-duchacek) | Doloženo v prameni | D6
+- Rodič: Matěj Ducháček (matej-duchacek) | Doloženo v prameni | D6, D9
+
+- Rodič: Marina (?) (marina-matej-1774) | Doloženo v prameni | D9 | Nejisté je čtení křestního jména matky, nikoliv mateřství.
 
 - Dítě: Jakub Ducháček (jakub-1805) | Doloženo v prameni | D5
 
 - Partner/sňatek: Daniel Ducháček (daniel-1776) | 22. 7. 1799 | Vítějeves | Doloženo v prameni | D6
 
-- Otevřený úkol: Přesné narození Anny Ducháčkové (anna-duchacek-birth); viz oddíl Úkoly.
+- Osobní poznámka [Vyznání; anna-duchackova-baptism-religion]: V křestním zápisu je ve sloupci Religio uvedeno Cathol. | doloženo 12. 7. 1774 | Vítějeves č. 66 | Doloženo v prameni | D9
+
+- Osobní poznámka [Kmotři a svědci; anna-duchackova-baptism-godmother]: Kmotra čtena jako Marina, dcera Daniela Ducháčka; čtení a vztah k rodině ověřit. Jde o možnou stopu, nikoli doklad společného předka. | doloženo 12. 7. 1774 | Vítějeves č. 66 | Pravděpodobné | D9
+
+- Otevřený úkol: Úmrtí Anny Ducháčkové (anna-duchacek-birth); viz oddíl Úkoly.
+
+- Otevřený úkol: Společný předek Daniela a Anny Ducháčkových (duchacek-common-ancestor); viz oddíl Úkoly.
 
 ### Barbara (barbara-walsch-1789)
 
@@ -1435,6 +1447,8 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 - Dítě: Jakub Ducháček (jakub-1805) | Doloženo v prameni | D5
 
 - Partner/sňatek: Anna Ducháčková (anna-duchackova) | 22. 7. 1799 | Vítějeves | Doloženo v prameni | D6
+
+- Otevřený úkol: Společný předek Daniela a Anny Ducháčkových (duchacek-common-ancestor); viz oddíl Úkoly.
 
 ### František Kovář (frantisek-kovar)
 
@@ -1501,6 +1515,8 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 - Dítě: Daniel Ducháček (daniel-1776) | Doloženo v prameni | D7
 
 - Partner/sňatek: Marina (?) (marina) | datum sňatku neznámé | místo sňatku neznámé | Doloženo v prameni | D7
+
+- Otevřený úkol: Společný předek Daniela a Anny Ducháčkových (duchacek-common-ancestor); viz oddíl Úkoly.
 
 ### Johanna Fuchs (johanna-fuchs)
 
@@ -1570,17 +1586,41 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 
 - Otevřený úkol: Jméno Danielovy matky (Marina?) (marina-name); viz oddíl Úkoly.
 
+### Marina (?) (marina-matej-1774)
+
+- Větev: Ducháčkovi; přímá větev (včetně kandidátů); generace 8; pohlaví F; jistota osoby: Doloženo v prameni.
+
+- Životní údaj: doložena 1774; rodné jméno: neuvedeno; varianty: neuvedeny; obecná lokalita: Vítějeves č. 66; povolání: neznámé.
+
+- Souhrn: Matka Anny dle jejího křtu; křestní jméno čteno Marina, čtení ověřit, rodné příjmení neznámé. Neztotožňovat s Danielovou matkou. Prameny: D9.
+
+- Žádné samostatné datované události.
+
+- Dítě: Anna Ducháčková (anna-duchackova) | Doloženo v prameni | D9 | Nejisté je čtení křestního jména matky, nikoliv mateřství.
+
+- Partner/sňatek: Matěj Ducháček (matej-duchacek) | datum sňatku neznámé | Vítějeves | Doloženo v prameni | D9 | Doloženi jako rodiče Anny; datum sňatku neznámé.
+
+- Otevřený úkol: Sňatek Matěje Ducháčka a Mariny (matej-marina-marriage); viz oddíl Úkoly.
+
 ### Matěj Ducháček (matej-duchacek)
 
 - Větev: Ducháčkovi; přímá větev (včetně kandidátů); generace 8; pohlaví M; jistota osoby: Doloženo v prameni.
 
-- Životní údaj: doložen 1799; rodné jméno: neuvedeno; varianty: neuvedeny; obecná lokalita: Vítějeves; povolání: domkář.
+- Životní údaj: doložen 1774 a 1799; rodné jméno: neuvedeno; varianty: neuvedeny; obecná lokalita: Vítějeves č. 66; povolání: domkář.
 
-- Souhrn: Domkář č. 66, otec Anny. Prameny: D6.
+- Souhrn: Domkář č. 66, otec Anny. Křest D9 potvrzuje rodinu již v roce 1774. Vlastní křest, sňatek a úmrtí neznámé. Prameny: D6, D9.
 
-- Žádné samostatné datované události.
+- Událost [residence]: Doložené bydliště | 12. 7. 1774 | Vítějeves č. 66 | Doloženo v prameni | D9
 
-- Dítě: Anna Ducháčková (anna-duchackova) | Doloženo v prameni | D6
+- Dítě: Anna Ducháčková (anna-duchackova) | Doloženo v prameni | D6, D9
+
+- Partner/sňatek: Marina (?) (marina-matej-1774) | datum sňatku neznámé | Vítějeves | Doloženo v prameni | D9 | Doloženi jako rodiče Anny; datum sňatku neznámé.
+
+- Osobní poznámka [Povolání a společenský stav; matej-duchacek-1774-job]: Gasarius, domkář, v křtu dcery Anny. | doloženo 12. 7. 1774 | Vítějeves č. 66 | Doloženo v prameni | D9
+
+- Otevřený úkol: Sňatek Matěje Ducháčka a Mariny (matej-marina-marriage); viz oddíl Úkoly.
+
+- Otevřený úkol: Společný předek Daniela a Anny Ducháčkových (duchacek-common-ancestor); viz oddíl Úkoly.
 
 ### Barthl Fuchs (barthl-fuchs)
 
@@ -2148,6 +2188,36 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 
 - Dříve publikované výřezy: D7-page.webp (Křestní matrika - první zápis roku 1776 vpravo)
 
+### D9 — Křest Anny Ducháčkové 1774
+
+- Státní oblastní archiv v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, Římskokatolická farnost Bělá nad Svitavou, matrika křtů 1771–1784, kniha 13-60 (archivní signaturu ověřit), Vítějeves č. 66, 12. 7. 1774, Anna Ducháčková, str. 24, snímek 15/83, první zápis vlevo. Digitalizát: FamilySearch [cit. 2026-12-31]. Přímý odkaz na snímek: https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-J469?i=14.
+
+- Typ: register; archiv: FamilySearch; referenční údaj: Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
+
+- Přepis/popisy: 12. 7. 1774, Anna; otec Mathias Duchaczek, gasarius (domkář), matka čtena Marina (nejisté čtení jména); Cathol. Kmotra Marina, dcera Daniela Ducháčka (čtení jména a vztahu k prověření). Shoda otce, domu a věku s D6.
+
+- Soukromé důkazy: Soukromý archiv rodokmenu – Ducháčkovi; D9_Anna_Duchackova_krest_1774-07-12.jpg
+
+### D10 — Křest kandidáta Jakuba Ducháčka 1738
+
+- Státní oblastní archiv v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, Římskokatolická farnost Bělá nad Svitavou, matrika N/O/Z 1738–1770, kniha 13-6 (archivní signaturu ověřit), Vítějeves, 7. 4. 1738, křest Jakuba, rejstříková str. 2, snímek 6/184, druhý viditelný zápis vlevo. Digitalizát: FamilySearch [cit. 2026-12-31]. Přímý odkaz na snímek: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S1-J4HP?i=5.
+
+- Typ: register; archiv: FamilySearch; referenční údaj: Bělá nad Svitavou, Vítějeves, kniha 13-6, rejstříková str. 2, snímek 6/184, druhý viditelný zápis vlevo
+
+- Přepis/popisy: 7. 4. 1738, Jacobus, rodiče Joseph Duchaczek a Marina. Totožnost s otcem Daniela z D7 NEPROKÁZÁNA.
+
+- Soukromé důkazy: Soukromý archiv rodokmenu – Ducháčkovi; D10_kandidat_Jakub_Duchacek_krest_1738-04-07.jpg
+
+### D11 — Křest kandidáta Matěje Ducháčka 1740
+
+- Státní oblastní archiv v Hradci Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, Římskokatolická farnost Bělá nad Svitavou, matrika N/O/Z 1738–1770, kniha 13-6 (archivní signaturu ověřit), Vítějeves, 3. 2. 1740, křest Matěje, rejstříková str. 5, snímek 9/184, pravá strana, první únorový zápis. Digitalizát: FamilySearch [cit. 2026-12-31]. Přímý odkaz na snímek: https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-JWH3?i=8.
+
+- Typ: register; archiv: FamilySearch; referenční údaj: Bělá nad Svitavou, Vítějeves, kniha 13-6, rejstříková str. 5, snímek 9/184, pravá strana, první únorový zápis
+
+- Přepis/popisy: 3. 2. 1740, Matthias, rodiče Pawel Duchaczek a Catharina. Totožnost s otcem Anny z D6/D9 NEPROKÁZÁNA; existuje další jmenovec v roce 1748.
+
+- Soukromé důkazy: Soukromý archiv rodokmenu – Ducháčkovi; D11_kandidat_Matej_Duchacek_krest_1740-02-03.jpg
+
 ### D8 — Jmenný rejstřík křtů 1670–1834
 
 - FamilySearch. Jmenný rejstřík křtů 1670–1834. M-20 5592, snímek 19. Přímý odkaz na snímek: https://www.familysearch.org/ark:/61903/3:1:3QS7-99S1-JSKV?i=18.
@@ -2700,13 +2770,29 @@ Evidováno: 75 historických osob (z toho 8 vedlejších), 85 rodičovských vaz
 
 - Další krok: Projít křty ve Vítějevsi přibližně 1803–1806, hledat dítě Daniela a Anny z domu č. 86; ověřit datum a shodu s pozdějším oddacím zápisem.
 
-### anna-duchacek-birth — Přesné narození Anny Ducháčkové
+### anna-duchacek-birth — Úmrtí Anny Ducháčkové
 
-- Osoby: Anna Ducháčková (anna-duchackova); typ: extend; řeší: badatel; prameny: D5, D6
+- Osoby: Anna Ducháčková (anna-duchackova); typ: extend; řeší: badatel; prameny: D5, D6, D9
 
-- Důvod: Přibližný rok kolem 1774 je vypočtený z věku 25 let při sňatku 1799. Otec Matěj je v oddacím zápisu D6 uveden.
+- Důvod: Křest 12. 7. 1774, dům č. 66, otec Matěj, matka čtena Marina, doložen v D9. Úmrtí Anny a vlastní sňatek rodičů chybí.
 
-- Další krok: Hledat Annin křest kolem 1774 ve Vítějevsi, zejména rodinu Matěje z domu č. 66; z křtu zjistit matku a následně sňatek rodičů.
+- Další krok: Hledat úmrtí Anny po 1799, zejména dům č. 86; ověřovat věk, manžela a případný další sňatek.
+
+### matej-marina-marriage — Sňatek Matěje Ducháčka a Mariny
+
+- Osoby: Matěj Ducháček (matej-duchacek); Marina (?) (marina-matej-1774); typ: extend; řeší: badatel; prameny: D9
+
+- Důvod: D9 uvádí oba rodiče Anny v č. 66; datum sňatku a rodné příjmení matky chybí.
+
+- Další krok: Hledat sňatek před 12. 7. 1774 v knize 13-7530 (sign. M-17 2264) a před rokem 1771 v 13-6, rodiče, případná rodná příjmení a úmrtí.
+
+### duchacek-common-ancestor — Společný předek Daniela a Anny Ducháčkových
+
+- Osoby: Jakub Ducháček (jakub-1700); Matěj Ducháček (matej-duchacek); Daniel Ducháček (daniel-1776); Anna Ducháčková (anna-duchackova); typ: verify; řeší: badatel; prameny: D6, D7, D8, D9, D10, D11
+
+- Důvod: D10 uvádí Jakuba 1738, syna Josefa a Mariny, D11 Matěje 1740, syna Pavla a Kateřiny. Jde o kandidáty, nikoli potvrzené předky; D8 má také Matěje z roku 1748. Odlišní rodiče prvních dvou kandidátů neprokazují ani nevylučují vzdálenější příbuznost.
+
+- Další krok: Ověřit sňatky a úmrtí Jakuba z č. 86 a Matěje z č. 66, prohlédnout Matěje 1748 (rejstřík str. 18), dohledat rodiče až po propojení kandidátů. Znovu zkontrolovat případnou dispens v D6.
 
 ### kovar-house — Číslo domu Františka Kováře
 
@@ -3132,6 +3218,17 @@ FamilySearch: [křest Anny 1894](https://www.familysearch.org/ark:/61903/3:1:33S
 
 ### Navazující kontrola originálů 30. 12. 2026
 G2 sňatek, snímek 243/282, str. 15–16, č. 12: vdovec Michael, 27 let, Huty 87; svobodná Anna, 22 let, Huty 91. G3 [Michal 1864](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQW-9MZM), item 1, snímek 32/175, č. 38: narození i křest 2. 10. 1864, rovněž č. 87, rodiče Joannes Gazda a Susanna Hlavajcsik. G4 Anna 1870, č. 91; G5 [Anna 1868](https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-1C4), item 1, snímek 40/175, č. 18, rovněž č. 91 a stejní rodiče Josephus Vahan a Johanna Sholth. Věk a čp. podporují oba křty; rodičovské vazby jsou označeny jako velmi pravděpodobné, ne jako definitivní.
+
+### research/duchacek-1799.md
+
+# Ducháčkovi z Vítějevsi – příbuznost manželů oddaných 1799
+Datum nahlédnutí: 31. 12. 2026. Poskytovatel FamilySearch, SOA Hradec Králové, Archivní oddělení Zámrsk, Sbírka matrik Východočeského kraje, římskokatolická farnost Bělá nad Svitavou. Archivní signatury knih 13-60 a 13-6 ještě ověřit z titulních listů.
+- D6: [sňatek Daniela a Anny 22. 7. 1799](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-J2V5?i=23), snímek 24. Daniel cca 23 let, Anna cca 25 let, otec Matěj domkář č. 66. D7 [křest Daniela 2. 1. 1776](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-J46Q?i=19), snímek 20, s. 35, Jakub a Marina (nejisté čtení), č. 86. Již evidované zdroje, nikoli nové nálezy.
+- D9: [křest Anny 12. 7. 1774](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-J469?i=14), 13-60, s. 24, snímek 15/83, první zápis vlevo. Částečný přepis: „Anna ... Duchaczek Mathias gasarius et Ma-rina [čtení nejisté] ... Cathol. Heinzen-dorff 66“. Kmotra čtena „Marina filia Danielis Duchaczek“ (prověřit čtení). Souhlas s D6: jméno, otec Matěj, č. 66, 25 let a 10 dní při oddavkách. Soukromý snímek D9_Anna_Duchackova_krest_1774-07-12.jpg. 
+- D10: [křest Jakuba 7. 4. 1738](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S1-J4HP?i=5), 13-6, rejstříková s. 2, snímek 6/184, vlevo druhý viditelný zápis. „Heinzendorff ... 7 April Jacobus Joseph Duchaczek & Marina“. Křest doložen, ale spojení s Jakubem č. 86 není prokázáno. Soukromý snímek D10_kandidat_Jakub_Duchacek_krest_1738-04-07.jpg.
+- D11: [křest Matěje 3. 2. 1740](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-JWH3?i=8), 13-6, rejstříková s. 5, snímek 9/184, vpravo první únorový zápis. „Heinzendorff ... 3 Februar Matthias Pawel Duchaczek & Catharina“. Křest doložen, ale spojení s Matějem č. 66 není prokázáno. Soukromý snímek D11_kandidat_Matej_Duchacek_krest_1740-02-03.jpg.
+- Rejstřík M-20 5592, [snímek 17/95](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S1-J9M1-K?i=16): Jakub 1738 s. 2, Matěj 1740 s. 5, Matěj 1748 s. 18. Poslední originál dosud neprohlédnut. [Snímek 18/95](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-JB88?i=17) dvě Anny 1774; první kandidátka s jiným otcem a domem (s. 22) není shodná s D6. Obrazové výřezy rejstříku a vyloučené kandidátky dosud v soukromém archivu chybí.
+- Další krok: sňatky před 1774 v knize 13-7530 (sign. M-17 2264, 1771–1784) a 13-6 (1738–1770). Začít křtem Matěje 1748 a ověřit úmrtí jmenovců; poté hledat svatby s uvedenými otci. Neztotožňovat lidi jen podle jmen, nepovažovat kmotrovství za biologickou vazbu.
 
 ### research/gazda-1892-1894.md
 
@@ -3617,6 +3714,11 @@ Commit: 6964b68e
 - H15: v rejstříku Vítějevse nalezena Terezie Hašková, výměnkářka, č. 34, 8. 8. 1902. Původní zápis (E, s. 12) a totožnost s Terezií Meislovou zatím neověřeny; životní roky neměníme.
 - H16: sčítání 1900 potvrzuje, že Adolf Haške a Františka Svobodová byli manželé v č. 31 již 31. 12. 1900; dřívější hypotézu svatby kolem 1907 jsme vyloučili. D1 znovu přečten, doplněny údaje o rodičích Josefa Ducháčka; neztotožnění jmenovci v úmrtních matrikách evidováni v badatelském protokolu.
 - Jednotný soukromý textový export pro rychlé odpovědi a opakované bádání doplňuje dosavadní GEDCOM/CSV. Obrazové výřezy odděleny od veřejného nasazení.
+
+## 31. 12. 2026 | Křest Anny Ducháčkové a původ obou Ducháčkových větví
+- Ve FamilySearch nalezen křest Anny 12. 7. 1774 ve Vítějevsi č. 66 (D9), otec Matěj, domkář, matka čtena Marina (nejisté čtení). Shoda domu, otce i věku s D6 umožňuje připojení ke známé Anně. Doplněna mateřská vazba, nikoli datum sňatku jejích rodičů. Kmotra čtena Marina, dcera Daniela Ducháčka; konkrétní příbuzenský vztah neprokázán.
+- Kandidátní křty Jakuba 7. 4. 1738 (D10, Josef a Marina) a Matěje 3. 2. 1740 (D11, Pavel a Kateřina) uvádějí různé rodiče. Totožnost s otci ženicha a nevěsty není doložena, takže rodiče kandidátů nebyli do vývodu přidáni. Alternativní Matěj z roku 1748 zůstává k ověření. Společný předek, sňatky a úmrtí otců zatím neprokázány.
+- Tři čitelné soukromé obrazové výřezy D9–D11 archivovány mimo Git. Přímé odkazy, přepisy, nejistoty a podrobnosti v [protokolu výzkumu](duchacek-1799.md). Žádný nový obrazový doklad není publikován.
 
 ### research/publication-permissions.md
 

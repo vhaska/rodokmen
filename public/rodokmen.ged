@@ -737,6 +737,9 @@
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
 1 SOUR @SD7@
 2 PAGE Snímek 20, strana 35, první zápis 1776 vpravo
+1 NOTE Výzkum: Společný předek Daniela a Anny Ducháčkových; D10 uvádí Jakuba 1738, syna Josefa a Mariny, D11 Matěje 1740, syna Pavla a Kateřiny. Jde o kandidáty, nikoli potvrzené předky; D8 má také Matěje z roku 1748. Odlišní rod
+2 CONC iče prvních dvou kandidátů neprokazují ani nevylučují vzdálenější příbuznost.; Další krok: Ověřit sňatky a úmrtí Jakuba z č. 86 a Matěje z č. 66, prohlédnout Matěje 1748 (rejstřík str. 18), dohledat rodiče až po 
+2 CONC propojení kandidátů. Znovu zkontrolovat případnou dispens v D6.; prameny D6, D7, D8, D9, D10, D11
 1 FAMS @FB3441999@
 0 @I961E7E5B@ INDI
 1 NAME Marina
@@ -751,12 +754,36 @@
 0 @IB662BD51@ INDI
 1 NAME Matěj /Ducháček/
 1 SEX M
-1 NOTE Matěj Ducháček; doložen 1799; Doloženo v prameni; Domkář č. 66, otec Anny.
+1 NOTE Matěj Ducháček; doložen 1774 a 1799; Doloženo v prameni; Domkář č. 66, otec Anny. Křest D9 potvrzuje rodinu již v roce 1774. Vlastní křest, sňatek a úmrtí neznámé.
 1 OCCU domkář
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves č. 66
 1 SOUR @SD6@
 2 PAGE Vítějeves, snímek 24, poslední řádek
-1 FAMS @FB662BD51@
+1 SOUR @SD9@
+2 PAGE Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
+1 RESI
+2 DATE 12 JUL 1774
+2 PLAC Vítějeves č. 66
+2 NOTE Doloženo v prameni
+2 SOUR @SD9@
+3 PAGE Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
+1 NOTE Povolání a společenský stav; Doloženo k datu: 12. 7. 1774; Vítějeves č. 66; Doloženo v prameni; Gasarius, domkář, v křtu dcery Anny.; Prameny: D9
+1 NOTE Výzkum: Sňatek Matěje Ducháčka a Mariny; D9 uvádí oba rodiče Anny v č. 66; datum sňatku a rodné příjmení matky chybí.; Další krok: Hledat sňatek před 12. 7. 1774 v knize 13-7530 (sign. M-17 2264) a před rokem 1771 v 13-6,
+2 CONC  rodiče, případná rodná příjmení a úmrtí.; prameny D9
+1 NOTE Výzkum: Společný předek Daniela a Anny Ducháčkových; D10 uvádí Jakuba 1738, syna Josefa a Mariny, D11 Matěje 1740, syna Pavla a Kateřiny. Jde o kandidáty, nikoli potvrzené předky; D8 má také Matěje z roku 1748. Odlišní rod
+2 CONC iče prvních dvou kandidátů neprokazují ani nevylučují vzdálenější příbuznost.; Další krok: Ověřit sňatky a úmrtí Jakuba z č. 86 a Matěje z č. 66, prohlédnout Matěje 1748 (rejstřík str. 18), dohledat rodiče až po 
+2 CONC propojení kandidátů. Znovu zkontrolovat případnou dispens v D6.; prameny D6, D7, D8, D9, D10, D11
+1 FAMS @F32358EF7@
+0 @I3FDE8A55@ INDI
+1 NAME Marina
+1 SEX F
+1 NOTE Marina (?); doložena 1774; Doloženo v prameni; Matka Anny dle jejího křtu; křestní jméno čteno Marina, čtení ověřit, rodné příjmení neznámé. Neztotožňovat s Danielovou matkou.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves č. 66
+1 SOUR @SD9@
+2 PAGE Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
+1 NOTE Výzkum: Sňatek Matěje Ducháčka a Mariny; D9 uvádí oba rodiče Anny v č. 66; datum sňatku a rodné příjmení matky chybí.; Další krok: Hledat sňatek před 12. 7. 1774 v knize 13-7530 (sign. M-17 2264) a před rokem 1771 v 13-6,
+2 CONC  rodiče, případná rodná příjmení a úmrtí.; prameny D9
+1 FAMS @F32358EF7@
 0 @I94B1D9CC@ INDI
 1 NAME Daniel /Ducháček/
 1 SEX M
@@ -782,34 +809,46 @@
 2 NOTE Doloženo v prameni; Při sňatku syna už byl zemřelý.
 2 SOUR @SD5@
 3 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
+1 NOTE Výzkum: Společný předek Daniela a Anny Ducháčkových; D10 uvádí Jakuba 1738, syna Josefa a Mariny, D11 Matěje 1740, syna Pavla a Kateřiny. Jde o kandidáty, nikoli potvrzené předky; D8 má také Matěje z roku 1748. Odlišní rod
+2 CONC iče prvních dvou kandidátů neprokazují ani nevylučují vzdálenější příbuznost.; Další krok: Ověřit sňatky a úmrtí Jakuba z č. 86 a Matěje z č. 66, prohlédnout Matěje 1748 (rejstřík str. 18), dohledat rodiče až po 
+2 CONC propojení kandidátů. Znovu zkontrolovat případnou dispens v D6.; prameny D6, D7, D8, D9, D10, D11
 1 FAMC @FB3441999@
 2 NOTE Jakub Ducháček: Doloženo v prameni; Marina (?): Doloženo v prameni (Nejisté je čtení jména, nikoli existence matky.)
 1 FAMS @FFE5FCCF6@
 0 @I1A86AC75@ INDI
 1 NAME Anna /Ducháčková/
 1 SEX F
-1 NOTE Anna Ducháčková; asi 1774; Doloženo v prameni; Při sňatku asi 25 let, dcera Matěje. Rok narození je odhad.
+1 NOTE Anna Ducháčková; křest 1774; Doloženo v prameni; Pokřtěna 12. 7. 1774, dcera Matěje a matky čtené Marina. Shoda věku, otce i domu č. 66 s oddacím zápisem 1799. Úmrtí neznámé.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
 1 SOUR @SD6@
 2 PAGE Vítějeves, snímek 24, poslední řádek
 1 SOUR @SD5@
 2 PAGE Vítějeves (Heinzendorf), snímek 14, druhý řádek
-1 BIRT
-2 DATE ABT 1774
-2 NOTE Pravděpodobné; Věk při sňatku asi 25 let.
-2 SOUR @SD6@
-3 PAGE Vítějeves, snímek 24, poslední řádek
+1 SOUR @SD9@
+2 PAGE Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
+1 CHR
+2 DATE 12 JUL 1774
+2 PLAC Vítějeves č. 66
+2 NOTE Doloženo v prameni
+2 SOUR @SD9@
+3 PAGE Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
 1 RESI
 2 DATE 1799
 2 PLAC Vítějeves č. 66
 2 NOTE Doloženo v prameni
 2 SOUR @SD6@
 3 PAGE Vítějeves, snímek 24, poslední řádek
-1 NOTE Výzkum: Přesné narození Anny Ducháčkové; Přibližný rok kolem 1774 je vypočtený z věku 25 let při sňatku 1799. Otec Matěj je v oddacím zápisu D6 uveden.; Další krok: Hledat Annin křest kolem 1774 ve Vítějevsi, zejména 
-2 CONC rodinu Matěje z domu č. 66; z křtu zjistit matku a následně sňatek rodičů.; prameny D5, D6
+1 NOTE Vyznání; Doloženo k datu: 12. 7. 1774; Vítějeves č. 66; Doloženo v prameni; V křestním zápisu je ve sloupci Religio uvedeno Cathol.; Prameny: D9
+1 NOTE Kmotři a svědci; Doloženo k datu: 12. 7. 1774; Vítějeves č. 66; Pravděpodobné; Kmotra čtena jako Marina, dcera Daniela Ducháčka; čtení a vztah k rodině ověřit. Jde o možnou stopu, nikoli doklad společného předka.; Prameny
+2 CONC : D9
+1 NOTE Výzkum: Úmrtí Anny Ducháčkové; Křest 12. 7. 1774, dům č. 66, otec Matěj, matka čtena Marina, doložen v D9. Úmrtí Anny a vlastní sňatek rodičů chybí.; Další krok: Hledat úmrtí Anny po 1799, zejména dům č. 86; ověřo
+2 CONC vat věk, manžela a případný další sňatek.; prameny D5, D6, D9
+1 NOTE Výzkum: Společný předek Daniela a Anny Ducháčkových; D10 uvádí Jakuba 1738, syna Josefa a Mariny, D11 Matěje 1740, syna Pavla a Kateřiny. Jde o kandidáty, nikoli potvrzené předky; D8 má také Matěje z roku 1748. Odlišní rod
+2 CONC iče prvních dvou kandidátů neprokazují ani nevylučují vzdálenější příbuznost.; Další krok: Ověřit sňatky a úmrtí Jakuba z č. 86 a Matěje z č. 66, prohlédnout Matěje 1748 (rejstřík str. 18), dohledat rodiče až po 
+2 CONC propojení kandidátů. Znovu zkontrolovat případnou dispens v D6.; prameny D6, D7, D8, D9, D10, D11
+1 FAMC @F32358EF7@
+2 NOTE Matěj Ducháček: Doloženo v prameni; Marina (?): Doloženo v prameni (Nejisté je čtení křestního jména matky, nikoliv mateřství.)
 1 FAMS @FFE5FCCF6@
-1 FAMC @FB662BD51@
-2 NOTE Matěj Ducháček: Doloženo v prameni
 0 @I78018000@ INDI
 1 NAME František /Kovář/
 1 SEX M
@@ -2173,6 +2212,23 @@
 1 NOTE Daniel Ducháček: Jakub Ducháček: Doloženo v prameni; Marina (?): Doloženo v prameni (Nejisté je čtení jména, nikoli existence matky.)
 1 SOUR @SD7@
 2 PAGE Snímek 20, strana 35, první zápis 1776 vpravo
+0 @F32358EF7@ FAM
+1 HUSB @IB662BD51@
+1 WIFE @I3FDE8A55@
+1 CHIL @I1A86AC75@
+1 MARR
+2 PLAC Vítějeves
+2 NOTE Doloženo v prameni; Doloženi jako rodiče Anny; datum sňatku neznámé.
+2 SOUR @SD9@
+3 PAGE Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
+1 NOTE Doloženo v prameni; Doloženi jako rodiče Anny; datum sňatku neznámé.
+1 SOUR @SD9@
+2 PAGE Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
+1 NOTE Anna Ducháčková: Matěj Ducháček: Doloženo v prameni; Marina (?): Doloženo v prameni (Nejisté je čtení křestního jména matky, nikoliv mateřství.)
+1 SOUR @SD6@
+2 PAGE Vítějeves, snímek 24, poslední řádek
+1 SOUR @SD9@
+2 PAGE Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo
 0 @FFE5FCCF6@ FAM
 1 HUSB @I94B1D9CC@
 1 WIFE @I1A86AC75@
@@ -2484,12 +2540,6 @@
 1 NOTE Věra Štěrbová / Hašková: Vilém Štěrba: Rodinný doklad / údaj
 1 SOUR @SST1@
 2 PAGE Soupis a rodinné údaje z 28. 12. 2026
-0 @FB662BD51@ FAM
-1 HUSB @IB662BD51@
-1 CHIL @I1A86AC75@
-1 NOTE Anna Ducháčková: Matěj Ducháček: Doloženo v prameni
-1 SOUR @SD6@
-2 PAGE Vítějeves, snímek 24, poslední řádek
 0 @F78018000@ FAM
 1 HUSB @I78018000@
 1 CHIL @I8C9604F0@
@@ -2739,6 +2789,21 @@
 1 AUTH FamilySearch
 1 TEXT 2. 1. 1776. Rodiče Jakub, domkář č. 86, a Marina (nejisté čtení).
 1 NOTE D7; Snímek 20, strana 35, první zápis 1776 vpravo; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-J46Q?i=19
+0 @SD9@ SOUR
+1 TITL Křest Anny Ducháčkové 1774
+1 AUTH FamilySearch
+1 TEXT 12. 7. 1774, Anna; otec Mathias Duchaczek, gasarius (domkář), matka čtena Marina (nejisté čtení jména); Cathol. Kmotra Marina, dcera Daniela Ducháčka (čtení jména a vztahu k prověření). Shoda otce, domu a věku s D6.
+1 NOTE D9; Bělá nad Svitavou, Vítějeves (Heinzendorf) č. 66, kniha 13-60, str. 24, snímek 15/83, první řádek vlevo; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-J469?i=14
+0 @SD10@ SOUR
+1 TITL Křest kandidáta Jakuba Ducháčka 1738
+1 AUTH FamilySearch
+1 TEXT 7. 4. 1738, Jacobus, rodiče Joseph Duchaczek a Marina. Totožnost s otcem Daniela z D7 NEPROKÁZÁNA.
+1 NOTE D10; Bělá nad Svitavou, Vítějeves, kniha 13-6, rejstříková str. 2, snímek 6/184, druhý viditelný zápis vlevo; https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S1-J4HP?i=5
+0 @SD11@ SOUR
+1 TITL Křest kandidáta Matěje Ducháčka 1740
+1 AUTH FamilySearch
+1 TEXT 3. 2. 1740, Matthias, rodiče Pawel Duchaczek a Catharina. Totožnost s otcem Anny z D6/D9 NEPROKÁZÁNA; existuje další jmenovec v roce 1748.
+1 NOTE D11; Bělá nad Svitavou, Vítějeves, kniha 13-6, rejstříková str. 5, snímek 9/184, pravá strana, první únorový zápis; https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-JWH3?i=8
 0 @SD8@ SOUR
 1 TITL Jmenný rejstřík křtů 1670–1834
 1 AUTH FamilySearch

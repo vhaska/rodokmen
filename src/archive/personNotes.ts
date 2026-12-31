@@ -22,7 +22,9 @@ export const personNotes:PersonNote[]=[
  n('josef-1847-1907-farm','josef-1847','Povolání a společenský stav','V oddacím zápisu syna Josefa označen jako rolník ve Vítějevsi č. 2. Není označen za zemřelého, ale samotný zápis neprokazuje, že ještě žil.','17. 9. 1907','Vítějeves č. 2','documented',['D1']),
  n('veronika-1907-origin','veronika-kovarova','Bydliště a majetek','V oddacím zápisu syna Josefa uvedena rozená Kovářová z Vítějevse č. 8; nejde o důkaz bydliště roku 1907.','17. 9. 1907','Vítějeves č. 8','documented',['D1']),
  n('josef-1876-1907-religion','josef-1876','Vyznání','Katolík podle vlastního oddacího zápisu.','17. 9. 1907','Vítějeves','documented',['D1']),
-
+ n('anna-duchackova-baptism-religion','anna-duchackova','Vyznání','V křestním zápisu je ve sloupci Religio uvedeno Cathol.','12. 7. 1774','Vítějeves č. 66','documented',['D9']),
+ n('anna-duchackova-baptism-godmother','anna-duchackova','Kmotři a svědci','Kmotra čtena jako Marina, dcera Daniela Ducháčka; čtení a vztah k rodině ověřit. Jde o možnou stopu, nikoli doklad společného předka.','12. 7. 1774','Vítějeves č. 66','probable',['D9']),
+ n('matej-duchacek-1774-job','matej-duchacek','Povolání a společenský stav','Gasarius, domkář, v křtu dcery Anny.','12. 7. 1774','Vítějeves č. 66','documented',['D9']),
  n('adolf-1872-census-religion','adolf-1872','Vyznání','Římskokatolické vyznání při sčítání, nikoli odhad podle příbuzných.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
  n('adolf-1872-census-farm','adolf-1872','Povolání a společenský stav','Rolnictví, postavení majitel; majitel bytu.','16. 2. 1921','Vítějeves č. 31','documented',['H12']),
  n('adolf-1872-census-house','adolf-1872','Bydliště a majetek','Majitel domu čp. 31, dva obývané byty, v jeho bytě 10 osob a ve druhém 3, celkem 13 přítomných.','16. 2. 1921','Vítějeves č. 31','documented',['H12','H14']),

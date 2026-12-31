@@ -9,6 +9,9 @@ const map=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'map',excerp
 // The JPEGs remain in the private research archive; this metadata does not expose a download URL.
 const privateMeisel=(...files:string[]):Partial<Source>=>({linkKind:'record',privateEvidence:{archive:'meisel-matriky-2026-12-31.zip',files:files.map(file=>file+'.jpg')}});
 export const evidence:Record<string,Partial<Source>>={
+ D9:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Ducháčkovi',files:['D9_Anna_Duchackova_krest_1774-07-12.jpg']}},
+ D10:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Ducháčkovi',files:['D10_kandidat_Jakub_Duchacek_krest_1738-04-07.jpg']}},
+ D11:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Ducháčkovi',files:['D11_kandidat_Matej_Duchacek_krest_1740-02-03.jpg']}}, 
  ME1:privateMeisel('03_Terezie_Meisl_narozeni_1838'),
  ME2:privateMeisel('04_Johann_Meisl_Terezie_Weiss_snatek_1820'),
  ME3:privateMeisel('01_Johann_Meisl_narozeni_1791'),

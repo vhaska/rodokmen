@@ -167,3 +167,8 @@ Commit: 6964b68e
 - H15: v rejstříku Vítějevse nalezena Terezie Hašková, výměnkářka, č. 34, 8. 8. 1902. Původní zápis (E, s. 12) a totožnost s Terezií Meislovou zatím neověřeny; životní roky neměníme.
 - H16: sčítání 1900 potvrzuje, že Adolf Haške a Františka Svobodová byli manželé v č. 31 již 31. 12. 1900; dřívější hypotézu svatby kolem 1907 jsme vyloučili. D1 znovu přečten, doplněny údaje o rodičích Josefa Ducháčka; neztotožnění jmenovci v úmrtních matrikách evidováni v badatelském protokolu.
 - Jednotný soukromý textový export pro rychlé odpovědi a opakované bádání doplňuje dosavadní GEDCOM/CSV. Obrazové výřezy odděleny od veřejného nasazení.
+
+## 31. 12. 2026 | Křest Anny Ducháčkové a původ obou Ducháčkových větví
+- Ve FamilySearch nalezen křest Anny 12. 7. 1774 ve Vítějevsi č. 66 (D9), otec Matěj, domkář, matka čtena Marina (nejisté čtení). Shoda domu, otce i věku s D6 umožňuje připojení ke známé Anně. Doplněna mateřská vazba, nikoli datum sňatku jejích rodičů. Kmotra čtena Marina, dcera Daniela Ducháčka; konkrétní příbuzenský vztah neprokázán.
+- Kandidátní křty Jakuba 7. 4. 1738 (D10, Josef a Marina) a Matěje 3. 2. 1740 (D11, Pavel a Kateřina) uvádějí různé rodiče. Totožnost s otci ženicha a nevěsty není doložena, takže rodiče kandidátů nebyli do vývodu přidáni. Alternativní Matěj z roku 1748 zůstává k ověření. Společný předek, sňatky a úmrtí otců zatím neprokázány.
+- Tři čitelné soukromé obrazové výřezy D9–D11 archivovány mimo Git. Přímé odkazy, přepisy, nejistoty a podrobnosti v [protokolu výzkumu](duchacek-1799.md). Žádný nový obrazový doklad není publikován.

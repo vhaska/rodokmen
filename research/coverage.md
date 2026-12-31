@@ -2,12 +2,12 @@
 
 Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně spusťte `npm run archive`. Anonymní spojovací uzly nejsou v přehledu. Počet zahrnuje odhady a pravděpodobné údaje, nikoli samostatné nejisté kandidáty; tabulka zachovává všechny varianty.
 
-- Historické osoby: **75** (z toho vedlejší 8).
-- Údaj o narození: 35; včetně známého místa narození 18.
+- Historické osoby: **76** (z toho vedlejší 8).
+- Údaj o narození: 34; včetně známého místa narození 18.
 - Údaj o úmrtí: 16; včetně známého místa úmrtí 9.
-- Křest: 20 osob.
+- Křest: 21 osob.
 - Datované sňatky v relacích: 17 (včetně 1 sporného; místo: 17). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
-- Prameny: 70. Rodičovské vazby: 85 včetně anonymní části.
+- Prameny: 73. Rodičovské vazby: 86 včetně anonymní části.
 
 | Osoba (ID) | Narození | Křest | Úmrtí | Sňatek / partnerství | Prameny osoby |
 |---|---|---|---|---|---|
@@ -31,9 +31,10 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 | Věra Štěrbová / Hašková (vera-1940) | 10. 9. 1940 · místo neznámé · Rodinný doklad / údaj · H2 | — | 23. 7. 1993 · místo neznámé · Rodinný doklad / údaj · H2<br>23. 7. 1993 · Svitavy (nemocnice) · K ověření · H2, R2 | — | H2, ST1, R2, R3, R4 |
 | Jakub Ducháček (jakub-1700) | — | — | — | — | D7 |
 | Marina (?) (marina) | — | — | — | — | D7 |
-| Matěj Ducháček (matej-duchacek) | — | — | — | — | D6 |
+| Matěj Ducháček (matej-duchacek) | — | — | — | datum neznámé · Vítějeves · Doloženo v prameni · D9 | D6, D9 |
+| Marina (?) (marina-matej-1774) | — | — | — | datum neznámé · Vítějeves · Doloženo v prameni · D9 | D9 |
 | Daniel Ducháček (daniel-1776) | — | 2. 1. 1776 · Vítějeves č. 86 · Doloženo v prameni · D7 | před 4. 2. 1840 · místo neznámé · Doloženo v prameni · D5 | 22. 7. 1799 · Vítějeves · Doloženo v prameni · D6 | D5, D6, D7, D8 |
-| Anna Ducháčková (anna-duchackova) | asi 1774 · místo neznámé · Pravděpodobné · D6 | — | — | 22. 7. 1799 · Vítějeves · Doloženo v prameni · D6 | D6, D5 |
+| Anna Ducháčková (anna-duchackova) | — | 12. 7. 1774 · Vítějeves č. 66 · Doloženo v prameni · D9 | — | 22. 7. 1799 · Vítějeves · Doloženo v prameni · D6 | D6, D5, D9 |
 | František Kovář (frantisek-kovar) | — | — | — | — | D4, D5 |
 | Jakub Ducháček (jakub-1805) | asi 1804–1805 · místo neznámé · Pravděpodobné · D5 | — | — | 4. 2. 1840 · Vítějeves · Doloženo v prameni · D5 | D4, D5 |
 | Kateřina Kovářová (katerina-kovarova) | — | — | — | 4. 2. 1840 · Vítějeves · Doloženo v prameni · D5 | D4, D5 |

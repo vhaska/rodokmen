@@ -4,6 +4,9 @@ export type Translation = readonly [german:string,english:string];
 
 // Czech source labels are keys: changed/unknown source wording falls back to the original.
 const rows = `
+Doložené bydliště|Belegter Wohnort|Documented residence
+Nejisté je čtení křestního jména matky, nikoliv mateřství.|Unsicher ist die Lesung des Vornamens der Mutter, nicht die Mutterschaft.|The reading of the mother’s given name is uncertain, not her maternity.
+Doloženi jako rodiče Anny; datum sňatku neznámé.|Als Eltern Annas belegt; Heiratsdatum unbekannt.|Documented as Anna’s parents; marriage date unknown.
 Ostatní poznámky|Weitere Anmerkungen|Other notes
 Úkol pro mě|Meine Aufgabe|My task
 Moje úkoly / pamětníci|Meine Aufgaben / Zeitzeugen|My tasks / oral history

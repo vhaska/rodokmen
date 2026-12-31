@@ -2,12 +2,12 @@
 
 Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně spusťte `npm run archive`. Anonymní spojovací uzly nejsou v přehledu. Počet zahrnuje odhady a pravděpodobné údaje, nikoli samostatné nejisté kandidáty; tabulka zachovává všechny varianty.
 
-- Historické osoby: **76** (z toho vedlejší 8).
+- Historické osoby: **82** (z toho vedlejší 8).
 - Údaj o narození: 34; včetně známého místa narození 18.
 - Údaj o úmrtí: 16; včetně známého místa úmrtí 9.
-- Křest: 21 osob.
+- Křest: 22 osob.
 - Datované sňatky v relacích: 17 (včetně 1 sporného; místo: 17). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
-- Prameny: 73. Rodičovské vazby: 86 včetně anonymní části.
+- Prameny: 75. Rodičovské vazby: 92 včetně anonymní části.
 
 | Osoba (ID) | Narození | Křest | Úmrtí | Sňatek / partnerství | Prameny osoby |
 |---|---|---|---|---|---|
@@ -25,7 +25,13 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 | Johann Anton Haschke (jan-1818) | — | 25. 12. 1818 · Sklené · Doloženo v prameni · H5 | 20. 11. 1889 · Vítějeves č. 44 · Pravděpodobné · H10, H11 | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4, H5, H10, H11 |
 | Terezie Meisl (terezie-meisl) | — | — | 8. 8. 1902 · Vítějeves č. 34 · K ověření · H15 | 12. 6. 1860 · Křenov · Pravděpodobné · H4 | H3, H4, H15 |
 | Adolf Haške (adolf-1872) | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3, H12 | 10. 12. 1872 · Vítějeves · Doloženo v prameni · H3, H12 | 18. 5. 1941 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H3, H12, H13, H14, H16 |
-| Františka Svobodová (frantiska-svobodova) | 5. 11. 1878 · Rosíčka (soudní okres Kunštát, Morava) · Pravděpodobné · H2, H12, H16 | — | 26. 3. 1946 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H12, H13, H16 |
+| Josef Svoboda (josef-svoboda-rosicka-otec) | — | — | — | — | H17 |
+| Františka Bednářová (frantiska-bednarova) | — | — | — | — | H17, H18 |
+| Josef Svoboda (josef-svoboda-rosicka-vymenkar) | — | — | — | — | H17, H18 |
+| Marie Macháčková (marie-machackova) | — | — | — | — | H17, H18 |
+| Josef Bednář (josef-bednar-petrov) | — | — | — | — | H17 |
+| Terezie (Vavrušková?) (terezie-vavruska) | — | — | — | — | H17 |
+| Františka Svobodová (frantiska-svobodova) | 5. 11. 1878 · Rozsíčka č. 2 · Doloženo v prameni · H2, H12, H16, H17 | 7. 11. 1878 · Rozsíčka č. 2 · Doloženo v prameni · H17 | 26. 3. 1946 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H12, H13, H16, H17 |
 | Adolf Haške (adolf-1905) | 11. 5. 1909 · Vítějeves · Pravděpodobné · H12, H2<br>11. 5. 1905 · Vítějeves · K ověření · H1 | — | 20. 12. 1937 · místo neznámé · Rodinný doklad / údaj · H2 | — | H1, H2, H12 |
 | Adolf Haške / Haška (adolf-1934) | 31. 1. 1934 · Vítějeves č. 2 · Rodinný doklad / údaj · H1, H2 | — | 29. 6. 1988 · místo neznámé · Rodinný doklad / údaj · H2<br>29. 6. 1988 · Svitavy (nemocnice) · K ověření · H2, R2 | — | H1, H2, R2, R3 |
 | Věra Štěrbová / Hašková (vera-1940) | 10. 9. 1940 · místo neznámé · Rodinný doklad / údaj · H2 | — | 23. 7. 1993 · místo neznámé · Rodinný doklad / údaj · H2<br>23. 7. 1993 · Svitavy (nemocnice) · K ověření · H2, R2 | — | H2, ST1, R2, R3, R4 |

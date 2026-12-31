@@ -16,6 +16,9 @@ const archiveCitations:Record<string,CitationData>={
  D9:eastern('Římskokatolická farnost Bělá nad Svitavou, matrika křtů 1771–1784, kniha 13-60 (archivní signaturu ověřit), Vítějeves č. 66, 12. 7. 1774, Anna Ducháčková, str. 24, snímek 15/83, první zápis vlevo'),
  D10:eastern('Římskokatolická farnost Bělá nad Svitavou, matrika N/O/Z 1738–1770, kniha 13-6 (archivní signaturu ověřit), Vítějeves, 7. 4. 1738, křest Jakuba, rejstříková str. 2, snímek 6/184, druhý viditelný zápis vlevo'),
  D11:eastern('Římskokatolická farnost Bělá nad Svitavou, matrika N/O/Z 1738–1770, kniha 13-6 (archivní signaturu ověřit), Vítějeves, 3. 2. 1740, křest Matěje, rejstříková str. 5, snímek 9/184, pravá strana, první únorový zápis'),
+
+ H17:moravian("Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno), Františka Svobodová, Rozsíčka č. 2"),
+ H18:moravian("Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), 12. 2. 1871, s. 36, snímek 69/169, první zápis vlevo, Ferdinand Svoboda a Františka Bednářová"),
  W12:eastern('Římskokatolická farnost Sklené, matrika zemřelých, sign. M29-2392 (1784–1856), 8. 4. 1836, Mathias Walsch, čp. 6, snímek 62/89, levá strana, třetí zápis v dubnu'),
  H10:eastern('Římskokatolická farnost Bělá nad Svitavou, Vítějeves, matrika zemřelých 1846–1897, kniha č. 254942 (archivní signaturu ještě ověřit), 20. 11. 1889, Jan Haschka/Haschke, čp. 44, snímek 67/102, čtvrtý zápis vlevo, rejstříkový odkaz A, s. 62'),
  H11:eastern('Římskokatolická farnost Bělá nad Svitavou, rejstřík zemřelých 1835–1936, sign. 130-4334, 20. 11. 1889, Jan Haschka/Haschke, Vítějeves čp. 44, snímek 40/104, levá strana, řádek po 13. listopadu'),

@@ -38,6 +38,8 @@ export const evidence:Record<string,Partial<Source>>={
  H13:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Haschke',files:['1921-Vitejeves-31-H13-raw.jpg','1921-Vitejeves-31-H13-detail.jpg','1921-Vitejeves-31-H13-kinship.jpg']}},
  H15:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Haschke',files:['H15_Terezie_Haskova_1902_rejstrik.jpg']}},
  H16:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Haschke',files:['H16_1900_Vitejeves_31_arch.jpg','H16_1900_Vitejeves_31_detail.jpg']}},
+ H17:{linkKind:"record",privateEvidence:{archive:"svobodovi-matriky-2026-12-31.zip (soukromá Library)",files:["H17_Frantiska_Svobodova_1878_detail.jpg","H17_Frantiska_Svobodova_1878_sloupce.jpg"]}},
+ H18:{linkKind:"record",privateEvidence:{archive:"svobodovi-matriky-2026-12-31.zip (soukromá Library)",files:["H18_Ferdinand_Svoboda_1871_detail.jpg"]}},
  H14:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Haschke',files:['1921-Vitejeves-31-H14-house.jpg','1921-Vitejeves-31-H14-cover.jpg']}},
  H6:record(),
  H7:record(),

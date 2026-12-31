@@ -40,6 +40,8 @@ export const archiveFiles:Record<string,string>={
 };
 if(process.argv.includes('--check')){
  for(const [path,value] of Object.entries(archiveFiles)){
+  // The full private knowledge base is generated locally and saved in Library, not committed to public Git.
+  if(path==='exports/rodokmen-pro-chat.md')continue;
   if(readFileSync(new URL('../'+path,import.meta.url),'utf8')!==value)throw new Error('Zastaralý výstup '+path+' – spusť npm run archive');
  }
  console.log('OK: all generated public archive files match canonical data.');

@@ -98,7 +98,7 @@ assert(relationships.some(r=>r.parent==='barbara-walsch-1789'&&r.child==='johann
 assert(people.find(p=>p.id==='mathias-walsch')?.events?.some(e=>e.date==='8. 4. 1836'&&e.status==='probable'),'W12 identification must remain probable after checking the original');
 assert(people.find(p=>p.id==='christina-schlogel')?.sources.includes('W13'));
 assert.equal(lifeDates(people.find(p=>p.id==='anna-gazdova')!),'1894–?');
-assert.equal(lifeDates(people.find(p=>p.id==='adolf-1905')!),'1905 / 1909–1937');
+assert.equal(lifeDates(people.find(p=>p.id==='adolf-1905')!),'1909–1937');
 assert.equal(lifeDates(people.find(p=>p.id==='jan-szalay')!),'asi 1799–1800');
 assert.equal(lifeDates(people.find(p=>p.id==='vaclav-kucera-1842')!),'1842 – před 1896');
 console.log('OK: compact life-date labels exclude archival evidence dates; detailed notes preserved.');
@@ -253,7 +253,8 @@ assert.deepEqual(researchNotes.filter(n=>n.assignee==='owner').map(n=>n.people[0
 assert(researchNotes.filter(n=>n.assignee==='owner').every(n=>n.people.length===1));
 assert(personNotesFor('adolf-1905').some(n=>n.category==='Vyznání'&&n.sources.includes('H12')));
 assert(people.find(p=>p.id==='adolf-1905')?.events?.find(e=>e.kind==='birth')?.date==='11. 5. 1909');
-assert(people.find(p=>p.id==='frantiska-svobodova')?.events?.some(e=>e.place?.includes('Rosíčka')));
+assert(people.find(p=>p.id==='frantiska-svobodova')?.events?.some(e=>e.kind==='birth'&&e.date==='5. 11. 1878'&&e.place?.includes('Rozsíčka')&&e.status==='documented'&&e.sources.includes('H17')));
+assert(relationships.filter(r=>r.sources.includes('H17')).length===6);
 for(const id of ['H12','H13','H14']){const source=sources.find(s=>s.id===id);assert(source?.linkKind==='record'&&source.privateEvidence?.files.length&&!source.excerpts?.length);}
 console.log('OK: personal research task scope is explicit; relatives and relationship endpoints do not inherit tasks.');
 assert.equal(new Set(confidenceOrder.map(c=>confidenceVisual[c].color)).size,4,'Evidence colors must differ');
@@ -264,7 +265,7 @@ console.log('OK: '+researchNotes.length+' specific source-linked research tasks;
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1872')), 'Adolf Haške (1872–1941)');
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='johann-ucitel')), 'Johann Haschke (zemřel 1819)');
 assert.equal(nameWithLifeDates(people.find(p=>p.id==='josef-1847')), 'Josef Ducháček (1847–?)');
-assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1905')), 'Adolf Haške (1905 / 1909–1937)');
+assert.equal(nameWithLifeDates(people.find(p=>p.id==='adolf-1905')), 'Adolf Haške (1909–1937)');
 assert.equal(nameWithLifeDates(undefined), '');
 
 
@@ -381,7 +382,7 @@ assert(people.find(p=>p.id==='jan-1818')?.events?.some(e=>e.kind==='burial'&&e.d
 assert(webSources.find(s=>s.id==='H10')?.privateEvidence?.files.length===3&&hasExactImage(webSources.find(s=>s.id==='H10')!));
 
 const privateRoot=new URL('../private/originals/',import.meta.url);
-const privateNames=new Set(readdirSync(privateRoot,{recursive:true}).map(f=>String(f).split('/').pop()));
+const privateNames=new Set([...sources.flatMap(s=>s.privateEvidence?.files??[]),...(existsSync(privateRoot)?readdirSync(privateRoot,{recursive:true}).map(f=>String(f).split('/').pop()):[])]);
 assert(!readdirSync(new URL('../public/',import.meta.url),{recursive:true}).some(f=>privateNames.has(String(f).split('/').pop())),'Private archival file found in public/');
 assert(!existsSync(new URL('../public/rodokmen-pro-chat.md',import.meta.url)));
 assert(!vitalCoverage(people.find(p=>p.id==='terezie-meisl')!,unions).deathKnown,'Unresolved H15 must not become confirmed death');

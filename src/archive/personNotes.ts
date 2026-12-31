@@ -9,6 +9,17 @@ const n=(id:string,personId:string,category:PersonNote['category'],text:string,a
 // Extracted from already catalogued records. A secondary transcription or unidentified
 // candidate is not promoted to confirmed evidence. We do not infer religion from relatives.
 export const personNotes:PersonNote[]=[
+ n("frantiska-1878-religion","frantiska-svobodova","Vyznání","Katolická, manželská dcera podle H17.","5. 11. 1878","Rozsíčka č. 2","documented",["H17"]),
+ n("frantiska-1878-godparents","frantiska-svobodova","Kmotři a svědci","Josef Lačnovský (nejisté čtení), gruntovník v Petrově, a Marie Svoboda, svobodná dcera Josefa Svobody, gruntovníka v Rosíčce. Příbuznost neověřena.","5. 11. 1878","Rozsíčka č. 2","probable",["H17"]),
+ n("frantiska-1878-midwife","frantiska-svobodova","Jiné","Porodní bába patrně Františka Janča z Rosíčky č. 9; čtení jména nejisté.","5. 11. 1878","Rozsíčka č. 2","uncertain",["H17"]),
+ n("josef-svoboda-otec-1878-farm","josef-svoboda-rosicka-otec","Povolání a společenský stav","Gruntovník v Rosíčce, syn výměnkáře Josefa Svobody.","5. 11. 1878","Rozsíčka č. 2","documented",["H17"]),
+ n("josef-svoboda-otec-1878-religion","josef-svoboda-rosicka-otec","Vyznání","Katolík podle záznamu dcery.","5. 11. 1878","Rozsíčka č. 2","documented",["H17"]),
+ n("frantiska-bednarova-1878-religion","frantiska-bednarova","Vyznání","Katolička podle záznamu dcery.","5. 11. 1878","Rozsíčka č. 2","documented",["H17"]),
+ n("josef-svoboda-vymenkar-1878-occupation","josef-svoboda-rosicka-vymenkar","Povolání a společenský stav","Výměnkář v Rosíčce. Vlastnictví či datum předání gruntu dosud neověřeno.","5. 11. 1878","Rozsíčka","documented",["H17"]),
+ n("josef-bednar-1878-occupation","josef-bednar-petrov","Povolání a společenský stav","Gruntovník v Petrově.","5. 11. 1878","Petrov","documented",["H17"]),
+ n("terezie-1878-surname","terezie-vavruska","Jméno a jazyk","Rodné příjmení patrně Vavruška; nejisté čtení.","5. 11. 1878","Petrov","uncertain",["H17"]),
+ n("josef-svoboda-vymenkar-1871-identity","josef-svoboda-rosicka-vymenkar","Povolání a společenský stav","Pravděpodobně stejný Josef, živý gruntovník v Rosíčce č. 2 z oddacího zápisu Ferdinanda. Shoda domu a manželky, ale totožnost ještě ověřit.","12. 2. 1871","Rozsíčka č. 2","probable",["H17", "H18"]),
+ n("marie-machackova-1871-name","marie-machackova","Jméno a jazyk","H18 uvádí Marianu rozenou Macháček, živou manželku Josefa; pravděpodobně tatáž Marie jako H17. Shoda domu a jmen, totožnost ověřit.","12. 2. 1871","Rozsíčka č. 2","probable",["H17", "H18"]),
  n('adolf-1872-1900-house','adolf-1872','Bydliště a majetek','Majitel bytu, čp. 31.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
  n('adolf-1872-1900-married','adolf-1872','Rodinný stav','Ženatý s Františkou; sňatek nejpozději k datu sčítání, vlastní oddací zápis ještě chybí.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),
  n('adolf-1872-1900-religion','adolf-1872','Vyznání','Katolík podle sčítacího archu.','31. 12. 1900','Vítějeves č. 31','documented',['H16']),

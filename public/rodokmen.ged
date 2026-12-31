@@ -498,10 +498,100 @@
 2 STAT challenged
 2 NOTE Johann Anton Haschke: Pravděpodobné (Totožnost Jana z roku 1872 s Janem Antonínem 1818 je silně pravděpodobná.); Terezie Meisl: Doloženo v prameni
 1 FAMS @F8A03D003@
+0 @IAC7E3386@ INDI
+1 NAME Josef /Svoboda/
+1 SEX M
+1 NOTE Josef Svoboda; doložen 1878; Doloženo v prameni; Gruntovník v Rozsíčce, otec Františky narozené roku 1878; syn Josefa Svobody a Marie rozené Macháček.
+1 OCCU gruntovník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rozsíčka č. 2
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 NOTE Povolání a společenský stav; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; Doloženo v prameni; Gruntovník v Rosíčce, syn výměnkáře Josefa Svobody.; Prameny: H17
+1 NOTE Vyznání; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; Doloženo v prameni; Katolík podle záznamu dcery.; Prameny: H17
+1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
+2 CONC odporuje ztotožnění prarodičů.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 a navazujíc
+2 CONC ích knihách hledat úmrtí obou Josefů, Marie a Františky; ověřit věk a dům. Dohledat rodiče a vlastní životní data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18
+1 FAMS @F2332A256@
+1 FAMC @F452134E5@
+2 NOTE Josef Svoboda: Doloženo v prameni; Marie Macháčková: Doloženo v prameni
+0 @IB13ABB0B@ INDI
+1 NAME Františka /Bednářová/
+1 SEX F
+1 NOTE Františka Bednářová; doložena 1878; Doloženo v prameni; Matka Františky narozené roku 1878, manželská dcera Josefa Bednáře a Terezie. Nezaměňovat s nevěstou Ferdinanda Svobody z H18.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rozsíčka č. 2 / Petrov
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 SOUR @SH18@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), 12. 2. 1871, s. 36, snímek 69/169, první zápis vlevo
+1 NOTE Vyznání; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; Doloženo v prameni; Katolička podle záznamu dcery.; Prameny: H17
+1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
+2 CONC odporuje ztotožnění prarodičů.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 a navazujíc
+2 CONC ích knihách hledat úmrtí obou Josefů, Marie a Františky; ověřit věk a dům. Dohledat rodiče a vlastní životní data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18
+1 FAMS @F2332A256@
+1 FAMC @FB66BE952@
+2 NOTE Josef Bednář: Doloženo v prameni; Terezie (Vavrušková?): Doloženo v prameni
+0 @IEB2AEBFE@ INDI
+1 NAME Josef /Svoboda/
+1 SEX M
+1 NOTE Josef Svoboda; doložen 1878; Doloženo v prameni; Dědeček Františky, v H17 uveden jako výměnkář. Pravděpodobně totožný s Josefem, gruntovníkem v Rozsíčce č. 2, z H18 (1871).
+1 OCCU výměnkář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rozsíčka
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 SOUR @SH18@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), 12. 2. 1871, s. 36, snímek 69/169, první zápis vlevo
+1 NOTE Povolání a společenský stav; Doloženo k datu: 5. 11. 1878; Rozsíčka; Doloženo v prameni; Výměnkář v Rosíčce. Vlastnictví či datum předání gruntu dosud neověřeno.; Prameny: H17
+1 NOTE Povolání a společenský stav; Doloženo k datu: 12. 2. 1871; Rozsíčka č. 2; Pravděpodobné; Pravděpodobně stejný Josef, živý gruntovník v Rosíčce č. 2 z oddacího zápisu Ferdinanda. Shoda domu a manželky, ale totožnost je
+2 CONC ště ověřit.; Prameny: H17, H18
+1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
+2 CONC odporuje ztotožnění prarodičů.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 a navazujíc
+2 CONC ích knihách hledat úmrtí obou Josefů, Marie a Františky; ověřit věk a dům. Dohledat rodiče a vlastní životní data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18
+1 FAMS @F452134E5@
+0 @IB80B75C6@ INDI
+1 NAME Marie /Macháčková/
+1 SEX F
+1 NOTE Marie Macháčková; doložena 1878; Doloženo v prameni; Babička Františky, manželka Josefa Svobody. H17 uvádí Marie rozená Macháček; H18 pravděpodobně stejnou ženu jako Marianu.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rozsíčka
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 SOUR @SH18@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), 12. 2. 1871, s. 36, snímek 69/169, první zápis vlevo
+1 NOTE Jméno a jazyk; Doloženo k datu: 12. 2. 1871; Rozsíčka č. 2; Pravděpodobné; H18 uvádí Marianu rozenou Macháček, živou manželku Josefa; pravděpodobně tatáž Marie jako H17. Shoda domu a jmen, totožnost ověřit.; Prameny: H17,
+2 CONC  H18
+1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
+2 CONC odporuje ztotožnění prarodičů.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 a navazujíc
+2 CONC ích knihách hledat úmrtí obou Josefů, Marie a Františky; ověřit věk a dům. Dohledat rodiče a vlastní životní data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18
+1 FAMS @F452134E5@
+0 @I6862FD02@ INDI
+1 NAME Josef /Bednář/
+1 SEX M
+1 NOTE Josef Bednář; doložen 1878; Doloženo v prameni; Dědeček Františky z matčiny strany, gruntovník v Petrově podle H17.
+1 OCCU gruntovník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Petrov
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 NOTE Povolání a společenský stav; Doloženo k datu: 5. 11. 1878; Petrov; Doloženo v prameni; Gruntovník v Petrově.; Prameny: H17
+1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
+2 CONC odporuje ztotožnění prarodičů.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 a navazujíc
+2 CONC ích knihách hledat úmrtí obou Josefů, Marie a Františky; ověřit věk a dům. Dohledat rodiče a vlastní životní data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18
+1 FAMS @FB66BE952@
+0 @I1CD4C125@ INDI
+1 NAME Terezie
+1 SEX F
+1 NOTE Terezie (Vavrušková?); doložena 1878; Doloženo v prameni; Babička Františky z matčiny strany. V H17 je rodné příjmení pracovně čteno Vavruška; ověřit ve vlastním sňatku nebo jiném zápisu.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Petrov
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 NOTE Jméno a jazyk; Doloženo k datu: 5. 11. 1878; Petrov; K ověření; Rodné příjmení patrně Vavruška; nejisté čtení.; Prameny: H17
+1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
+2 CONC odporuje ztotožnění prarodičů.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 a navazujíc
+2 CONC ích knihách hledat úmrtí obou Josefů, Marie a Františky; ověřit věk a dům. Dohledat rodiče a vlastní životní data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18
+1 FAMS @FB66BE952@
 0 @IAD9B514E@ INDI
 1 NAME Františka /Svobodová/
 1 SEX F
-1 NOTE Františka Svobodová; 1878–1946; Rodinný doklad / údaj; Matka mladšího Adolfa. Sčítací arch z roku 1921 uvádí rodiště Rosíčka, soudní okres Kunštát, Morava. Sňatek je zatím nedoložen samostatnou matrikou.
+1 NOTE Františka Svobodová; 1878–1946; Doloženo v prameni; Matka mladšího Adolfa. Matrika H17 dokládá narození 5. 11. 1878 v Rozsíčce č. 2, rodiče i čtyři prarodiče. Vlastní sňatek dosud nenalezen; datum narození se shoduje s n
+2 CONC áhrobkem a sčítáními.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
 1 SOUR @SH1@
 2 PAGE Rodinný doklad, přepis v soupisu z 27. 12. 2026
@@ -513,16 +603,26 @@
 2 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 116/515, řádky 9–10
 1 SOUR @SH16@
 2 PAGE Vítějeves (Polička), 157-kar97, DGS 100528201, snímek 92/364, 31. 12. 1900
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
 1 BIRT
 2 DATE 5 NOV 1878
-2 PLAC Rosíčka (soudní okres Kunštát, Morava)
-2 NOTE Pravděpodobné; Datum souhlasí s náhrobkem; rodiště z opravené rubriky sčítání 1921, vlastní křest dosud nenalezen.
+2 PLAC Rozsíčka č. 2
+2 NOTE Doloženo v prameni
 2 SOUR @SH2@
 3 PAGE Fotografie náhrobku
 2 SOUR @SH12@
 3 PAGE Vítějeves (Polička) čp. 31, 232-kar162, DGS 100471109, snímek 115/515, řádky 1–8
 2 SOUR @SH16@
 3 PAGE Vítějeves (Polička), 157-kar97, DGS 100528201, snímek 92/364, 31. 12. 1900
+2 SOUR @SH17@
+3 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 CHR
+2 DATE 7 NOV 1878
+2 PLAC Rozsíčka č. 2
+2 NOTE Doloženo v prameni
+2 SOUR @SH17@
+3 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
 1 RESI
 2 DATE 31 DEC 1900
 2 PLAC Vítějeves č. 31
@@ -540,6 +640,10 @@
 2 NOTE Rodinný doklad / údaj
 2 SOUR @SH2@
 3 PAGE Fotografie náhrobku
+1 NOTE Vyznání; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; Doloženo v prameni; Katolická, manželská dcera podle H17.; Prameny: H17
+1 NOTE Kmotři a svědci; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; Pravděpodobné; Josef Lačnovský (nejisté čtení), gruntovník v Petrově, a Marie Svoboda, svobodná dcera Josefa Svobody, gruntovníka v Rosíčce. Příbuznost neově
+2 CONC řena.; Prameny: H17
+1 NOTE Jiné; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; K ověření; Porodní bába patrně Františka Janča z Rosíčky č. 9; čtení jména nejisté.; Prameny: H17
 1 NOTE Stěhování; Doloženo k datu: 31. 12. 1900; Vítějeves č. 31; Doloženo v prameni; Rodiště Rosíčka, politický okres Boskovice, Morava; narození 5. 11. 1878. Bydlí již v domě č. 31.; Prameny: H16
 1 NOTE Rodinný stav; Doloženo k datu: 31. 12. 1900; Vítějeves č. 31; Doloženo v prameni; Vdaná, manželka Adolfa. Manželství bylo uzavřeno nejpozději k datu sčítání.; Prameny: H16
 1 NOTE Vyznání; Doloženo k datu: 31. 12. 1900; Vítějeves č. 31; Doloženo v prameni; Katolička podle sčítacího archu.; Prameny: H16
@@ -557,14 +661,14 @@
 2 CONC  je v rozporu s prvním příchodem či sňatkem. H13 uvádí nevlastní dceru majitele bytu, příjmení Svobodová, ze stejné Rosíčky. Biologické vztahy dětí a dřívější manželství neověřeny.; Další krok: Hledat oddací mat
 2 CONC riku nejpozději do 31. 12. 1900, přednostně přibližně 1895–1900 ve Vítějevsi a příslušné farnosti Rosíčky. Ověřit předchozí rodinný stav obou a rodiče nevěsty; další členy domácnosti ponechat jako vodítka.; pramen
 2 CONC y H1, H2, H12, H13, H16
-1 NOTE Výzkum: Křest Františky Svobodové v Rosíčce; H12 uvádí datum 5. 11. 1878 a opravené rodiště Rosíčka, soudní okres Kunštát, Morava. H13 dává další stopu k rodině Svobodových; příbuznost neověřena.; Další krok: Z ur
-2 CONC čitých archivních inventářů zjistit tehdejší příslušnou farnost Rosíčky, najít vlastní křest 5. 11. 1878 a zdokumentovat rodiče, čp. a vyznání. Poté sňatek a úmrtí.; prameny H1, H2, H12, H13
+1 FAMC @F2332A256@
+2 NOTE Josef Svoboda: Doloženo v prameni; Františka Bednářová: Doloženo v prameni
 1 FAMS @F8A03D003@
 0 @IE70FD073@ INDI
 1 NAME Adolf /Haške/
 1 SEX M
-1 NOTE Adolf Haške; 1905 / 1909–1937; Pravděpodobné; Sčítací arch 1921 uvádí narození 11. 5. 1909 ve Vítějevsi, stejně jako náhrobek. Rodný list syna uvádí 11. 5. 1905; tato možnost zůstává evidována, vlastní matrika narozen
-2 CONC í dosud nenalezena.
+1 NOTE Adolf Haške; 1909–1937; Pravděpodobné; Sčítací arch 1921 uvádí narození 11. 5. 1909 ve Vítějevsi, stejně jako náhrobek. Rodný list syna uvádí 11. 5. 1905; tato možnost zůstává evidována, vlastní matrika narození dosu
+2 CONC d nenalezena.
 1 OCCU rolník
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Vítějeves
 1 SOUR @SH1@
@@ -606,9 +710,8 @@
 1 NOTE Rodinný stav; Doloženo k datu: 16. 2. 1921; Vítějeves č. 31; Doloženo v prameni; Zapsán jako svobodný syn majitele bytu Adolfa; datum narození 11. 5. 1909 (preferovaná varianta proti 1905). V archu není uvedeno povolání.; Pramen
 2 CONC y: H12
 1 NOTE Výzkum: Rozpor v datu narození Adolfa Haške; H12, sčítání 1921, uvádí narození 11. 5. 1909 ve Vítějevsi, syn majitele bytu Adolfa; shoduje se s náhrobkem H2. Rodný list syna H1 uvádí 11. 5. 1905. Preferujeme 1909, rozpor zach
-2 CONC ováváme; H12 uvádí římskokatolické vyznání roku 1921. Kniha narozených M-17 7550 končí rokem 1908.; Další krok: Najít následující matriku narozených katolické farnosti Bělá nad Svitavou pro Vítějeves, ověřit 11. 5. 
-2 CONC 1909 a rodiče. Pokud zápis chybí, prověřit evangelické matriky a případný přestup vyznání. Dohledat originál úmrtí 20. 12. 1937. Nezaměňovat pozdější sčítací zápis za vlastním narozením vzniklou matriku.; prameny H1
-2 CONC , H2, H12
+2 CONC ováváme; H12 uvádí římskokatolické vyznání roku 1921. Kniha narozených M-17 7550 končí rokem 1908.; Další krok: Rok 1909 je hlavním údajem, 1905 zůstává jako rozporná alternativa. Prioritně dohledat originál úmrtí 20.
+2 CONC  12. 1937 a další přímé předky bez životních dat. Vlastní matriku narození ověřit při vhodné příležitosti, samostatný křest není podmínkou.; prameny H1, H2, H12
 1 FAMC @F8A03D003@
 2 NOTE Adolf Haške: Rodinný doklad / údaj; Františka Svobodová: Rodinný doklad / údaj
 1 FAMS @F4E5690FB@
@@ -2039,6 +2142,36 @@
 2 CONC bydliště; zohlednit nevyjasněnou totožnost Anny.; prameny S4, S3
 1 FAMC @F269F939F@
 2 NOTE Tomáš Salaj: Rodinný doklad / údaj; Anna Gazdová: Rodinný doklad / údaj
+0 @F2332A256@ FAM
+1 HUSB @IAC7E3386@
+1 WIFE @IB13ABB0B@
+1 CHIL @IAD9B514E@
+1 NOTE Doloženo v prameni
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 NOTE Františka Svobodová: Josef Svoboda: Doloženo v prameni; Františka Bednářová: Doloženo v prameni
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+0 @F452134E5@ FAM
+1 HUSB @IEB2AEBFE@
+1 WIFE @IB80B75C6@
+1 CHIL @IAC7E3386@
+1 NOTE Doloženo v prameni
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 NOTE Josef Svoboda: Josef Svoboda: Doloženo v prameni; Marie Macháčková: Doloženo v prameni
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+0 @FB66BE952@ FAM
+1 HUSB @I6862FD02@
+1 WIFE @I1CD4C125@
+1 CHIL @IB13ABB0B@
+1 NOTE Doloženo v prameni
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 NOTE Františka Bednářová: Josef Bednář: Doloženo v prameni; Terezie (Vavrušková?): Doloženo v prameni
+1 SOUR @SH17@
+2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
 0 @FCE56BAD7@ FAM
 1 HUSB @I94C76CF2@
 1 WIFE @IDD8E5BE4@
@@ -2585,6 +2718,21 @@
 1 NOTE Vilém Štěrba: Vincenc Štěrba: Rodinný doklad / údaj
 1 SOUR @SST1@
 2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+0 @SH17@ SOUR
+1 TITL Narození Františky Svobodové 1878
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT 5. 11. 1878 narození, 7. 11. křest, Františka, Rozsíčka č. 2 (v zápise Rosíčka), manželská, katolická. Otec Josef Svoboda, gruntovník, manželský syn Josefa Svobody, výměnkáře v Rozsíčce, a Marie rozené Macháček. Matka
+2 CONC  Františka, manželská dcera Josefa Bednáře, gruntovníka v Petrově, a Terezie rozené Vavruška (nejisté čtení). Oba rodiče katolíci. Kmotři Josef Lačnovský (nejisté čtení), gruntovník v Petrově, a Marie Svoboda, svobodná
+2 CONC  dcera Josefa Svobody; příbuznost neověřena. Porodní bába patrně Františka Janča z Rosíčky č. 9. Shoda data a rodiště s H2, H12, H16.
+1 NOTE H17; Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno); https://www.mza.cz/actapublica/matrika/detail/10456?imag
+2 CONC e=216000010-000253-003368-000000-000807-000000-00-B01094-01130.jp2
+0 @SH18@ SOUR
+1 TITL Sňatek Ferdinanda Svobody 1871 – pomocný doklad
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT 12. 2. 1871, Ferdinand Svoboda, 23 let, Rozsíčka č. 2, pomocník v otcovském domě, c. k. zemský obranec, syn živých manželů Josefa Svobody, gruntovníka v Rozsíčce, a Mariany rozené Macháček, oba katolíci. Nevěsta Františka
+2 CONC  Bednářová, 22 let, nemanželská dcera Antonie Bednářové; není matkou z H17. Shoda čp. a rodičů ženicha podporuje čtení Macháček a pravděpodobnou identitu prarodičů. Ferdinand nepřipojen; nejde o sňatek předků.
+1 NOTE H18; Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), 12. 2. 1871, s. 36, snímek 69/169, první zápis vlevo; https://www.mza.cz/actapublica/matrika/detail/3659?image=216000010-000253-003368-000000-000810-000000
+2 CONC -00-B08624-00690.jp2
 0 @SH1@ SOUR
 1 TITL Rodný list Adolfa (1934)
 1 AUTH Rodinný archiv

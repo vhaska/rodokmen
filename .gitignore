@@ -3,3 +3,4 @@ dist/
 .env*
 *.local
 private/
+/exports/rodokmen-pro-chat.md

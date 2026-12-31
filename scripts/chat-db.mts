@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { people, relationships, unions, collateralIds, research } from '../src/data.ts';
 import { personNotes } from '../src/archive/personNotes.ts';
 import { webSources, webResearchNotes } from '../src/webEvidence.ts';
@@ -78,7 +78,7 @@ export function chatDatabase(){
  }
  const privateBase=new URL('../private/originals/',import.meta.url);
  sections.push('## Soukromé archivní textové přepisy (pracovní, nepřipojené osoby nejsou potvrzené vztahy)');
- for(const folder of readdirSync(privateBase,{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>x.name).sort()){
+ for(const folder of (existsSync(privateBase)?readdirSync(privateBase,{withFileTypes:true}):[]).filter(x=>x.isDirectory()).map(x=>x.name).sort()){
   const dir=new URL(folder+'/',privateBase);
   for(const f of readdirSync(dir).filter(f=>f.endsWith('.md')).sort())sections.push('### private/originals/'+folder+'/'+f,readFileSync(new URL(f,dir),'utf8').trim());
  }

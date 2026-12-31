@@ -1,6 +1,13 @@
 import type { Relationship, Union, Confidence } from '../model.ts';
 const r=(parent:string,child:string,status:Confidence,sources:string[],note?:string):Relationship=>({parent,child,status,sources,note});
 export const directRelationships:Relationship[]=[
+  r('josef-svoboda-rosicka-otec','frantiska-svobodova','documented',['H17']),
+  r('frantiska-bednarova','frantiska-svobodova','documented',['H17']),
+  r('josef-svoboda-rosicka-vymenkar','josef-svoboda-rosicka-otec','documented',['H17']),
+  r('marie-machackova','josef-svoboda-rosicka-otec','documented',['H17']),
+  r('josef-bednar-petrov','frantiska-bednarova','documented',['H17']),
+  r('terezie-vavruska','frantiska-bednarova','documented',['H17']),
+
   r('andreas-walsch-1718','mathes-walsch-1718','documented',['W7'],'Otec jmenován v přepisu sňatku; konkrétní identita staršího Andrease zůstává otevřená.'),
   r('valentin-schlogel-1718','christina-schlogel','documented',['W7'],'Otec jmenován v přepisu sňatku.'),
   r('mathes-walsch-1718','josef-walsch-1725','documented',['W5','W7','W4']),
@@ -56,6 +63,10 @@ export const collateralRelationships:Relationship[]=[
 export const relationships:Relationship[]=[...directRelationships,...collateralRelationships];
 const u=(a:string,b:string,status:Confidence,sources:string[],date?:string,note?:string,place?:string):Union=>({a,b,status,sources,date,note,place});
 export const unions:Union[]=[
+ u('josef-svoboda-rosicka-otec','frantiska-bednarova','documented',['H17']),
+ u('josef-svoboda-rosicka-vymenkar','marie-machackova','documented',['H17']),
+ u('josef-bednar-petrov','terezie-vavruska','documented',['H17']),
+
  u('mathes-walsch-1718','christina-schlogel','documented',['W7'],'23. 11. 1718','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),
  u('josef-walsch-1725','johanna-fuchs','documented',['W4'],'11. 1. 1750','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),
  u('mathias-walsch','barbara-walsch-1789','probable',['W2','W11'],'19. 7. 1789','Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.','Sklené č. 6'),

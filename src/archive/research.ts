@@ -1,5 +1,5 @@
 export const research = [
- {title:'Haškovi',items:['Najít originální křest Adolfa 1905 / 1909.','Ověřit sňatek Johanna a Johanny před rokem 1818; úmrtí učitele 1819 je doloženo H9. Ověřit přesný odkaz na kandidátní křest Johanny 1792.','Zjistit původ učitele Johanna. Šnekov není prokázaný.']},
+ {title:'Haškovi',items:['Rok 1909 zobrazovat jako hlavní, 1905 zachovat jako rozpor; úmrtní matrika a chybějící životní data mají přednost.','Ověřit sňatek Johanna a Johanny před rokem 1818; úmrtí učitele 1819 je doloženo H9. Ověřit přesný odkaz na kandidátní křest Johanny 1792.','Zjistit původ učitele Johanna. Šnekov není prokázaný.']},
  {title:'Ducháčkovi',items:['Sňatek Jakuba a Mariny před 1776 (13-7530, případně 13-6).','Najít křest Jakuba kolem 1804–1805 a vlastní křest Marie 1910.','Ověřit křest Leopoldiny Janků a rozšířit její větev.']},
  {title:'Salajovi',items:['Ověřit kandidáty Matyáše a Jána, rodiče Veroniky a spornou identitu Anny.','Najít oddací zápis z 15. 5. 1923 a doplnit odkazy na jednotlivé snímky.']},
  {title:'Kučerovi a Peterkovi',items:['Sňatky 1930, 1896 a 1868 přepsány. Dohledat přesné odkazy na snímky (K1–K3), křty Josefa a jeho rodičů a další generace Václava a Kateřiny.','Ověřit čtení příjmení Kateřiny Soblasa a Kateřiny Vít a lokalitu Kamenec.','Najít narození Josefy Peterkové a rozšířit větev Václava Peterky.']},

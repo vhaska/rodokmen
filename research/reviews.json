@@ -40,6 +40,14 @@
       "issue": 7,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T09:08:45.000Z"
+    },
+    {
+      "caseId": "jan-1818-burial-9ab98ae3acf0b744",
+      "version": "42e17e8029ec364f",
+      "choice": "confirmed",
+      "issue": 8,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T09:10:20.000Z"
     }
   ]
 }

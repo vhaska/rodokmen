@@ -204,3 +204,8 @@ Commit: 6964b68e
 
 ## 1. 1. 2027 | Sjednocení badatelského deníku
 - Historie projektu sjednocena do věcného badatelského stylu. Nálezy, odkazy, chronologie a míra jistoty zůstávají zachovány; genealogická data se nemění.
+
+## 1. 1. 2027 | Bednářovi a Vavruškovi v Petrově
+- [H34 a H35](bednar-vavruska-1849.md): sňatek 20. 11. 1849 v Petrově, čtyři nově identifikovaní rodiče; rodná příjmení matek a vlastní životní data rodičů zůstávají otevřena.
+- [H36–H39](bednarovi-umrti-1881-1891.md): Terezie Bednářová rozená Vavrušková zemřela 26. 3. 1881 (52 let), Josef Bednář 12. 7. 1891 (63 let), oba Petrov č. 5. Zápisy dokládají také data pohřbů, rodinný stav a povolání. Přímé citace a přepisy z originálů a rejstříků; obrazové doklady v soukromém archivu. Životní data a poznámky zaneseny do soukromé souhrnné databáze; veřejné osobní karty a GEDCOM zatím čekají na synchronizaci.
+- Ověření kandidátního úmrtí Terezie Meislové 1902 vyžaduje knihu E, str. 12; v dostupném souboru originálů FamilySearch chybí. U mladšího Josefa Svobody nebyl v kontrolovaných částech rejstříku jednoznačný zápis. Priorita: úmrtí a věk dožití otcovské linie, poté další obtížné sňatky.

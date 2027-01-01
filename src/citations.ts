@@ -13,6 +13,12 @@ const moravian=(record:string):CitationData=>({custodian:mza,collection:moravia,
 // Verified source details recorded during the 31 December 2026 examination of the originals.
 // H3's book number is a recorded locator, not a confirmed archival signatura.
 const archiveCitations:Record<string,CitationData>={
+ H26:{...moravian("Římskokatolická farnost Sulíkov, matrika zemřelých č. 812 (1786–1841), Rozsíčka, s. 52, snímek 158/159, první zápis roku 1838 vlevo, Úmrtí Pavla Svobody 1838"),accessed:"2027-01-01"},
+ H27:{...moravian("Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 815 (1786–1849), snímek 122/130, vpravo pod rokem 1838, odkaz Rozsíčka s. 52 (strana rejstříku neověřena), Rejstřík úmrtí Pavla Svobody 1838"),accessed:"2027-01-01"},
+ H28:{...moravian("Římskokatolická farnost Sulíkov, rejstřík narozených č. 815 (1786–1849), snímek 78/130, vlevo před rokem 1801, odkaz Rozsíčka (číslo strany ne zcela čitelné), Rejstřík narození Pavla Svobody 1800"),accessed:"2027-01-01"},
+ H29:{...moravian("Římskokatolická farnost Sulíkov, matrika narozených č. 805 (1786–1849), Rozsíčka, snímek 264/305, pravá strana, pátý zápis (folio pravděpodobně 25), Narození Pavla Svobody 1800 – silně pravděpodobná totožnost"),accessed:"2027-01-01"},
+ H30:{...moravian("Římskokatolická farnost Sulíkov, matrika narozených č. 805 (1786–1849), Rozsíčka, snímek 261/305, druhý zápis vpravo, folio pravděpodobně 19, Křest stejnojmenného Pavla Svobody 1796 – odlišný kandidát"),accessed:"2027-01-01"},
+
  H21:moravian("Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 818 (1850–1949), snímek 45/56, levá strana, rok 1905, odkaz tom. III, s. 2 (strana rejstříku neověřena), Rejstřík úmrtí Josefa Svobody 1905"),
  H22:moravian("Římskokatolická farnost Sulíkov, matrika zemřelých č. 814 (1904–1949), Rozsíčka, s. 2, snímek 63/122, č. 2 vlevo, Úmrtí Josefa Svobody 1905"),
  H23:moravian("Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Rozsíčka, s. 13, snímek 57/169, první zápis vpravo roku 1848, Sňatek Josefa Svobody a Mariany Macháčkové 1848"),

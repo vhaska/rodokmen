@@ -9,6 +9,12 @@ const n=(id:string,personId:string,category:PersonNote['category'],text:string,a
 // Extracted from already catalogued records. A secondary transcription or unidentified
 // candidate is not promoted to confirmed evidence. We do not infer religion from relatives.
 export const personNotes:PersonNote[]=[
+ n("pavel-svoboda-1838-cause","pavel-svoboda-rosicka","Zdraví a příčina úmrtí","Věk 37 let. Příčina pracovně čtena „Bräune“, přesnou dobovou diagnózu je potřeba ověřit.","7. 1. 1838","Rozsíčka č. 2","probable",["H26"]),
+ n("pavel-svoboda-1838-work","pavel-svoboda-rosicka","Povolání a společenský stav","Domkář v Rozsíčce č. 2; v úmrtním zápisu pracovně čteno Hofstätter.","7. 1. 1838","Rozsíčka č. 2","documented",["H26", "H25"]),
+ n("pavel-svoboda-1838-religion","pavel-svoboda-rosicka","Vyznání","V úmrtní matrice označen jako katolík.","7. 1. 1838","Rozsíčka č. 2","documented",["H26"]),
+ n("pavel-svoboda-1800-parents","pavel-svoboda-rosicka","Jiné","Silně pravděpodobný rodný zápis v č. 2: otec Franz Swoboda, sedlák; matka Magdalena, její rodné příjmení nepotvrzeno. Před připojením rodičů ověřit totožnost sňatkem. Kmotři pracovně Mathes a Barbara, zbytek jmen ověřit.","27. 6. 1800","Rozsíčka č. 2","probable",["H29"]),
+ n("terezie-svoboda-1848-status","terezie-svoboda-1824","Rodinný stav","Sňatek syna Josefa: otec Pavel už zemřel, matka je uvedena jako dosud žijící. H26 dokládá silně podpořené úmrtí Pavla 1838; vlastní úmrtí Terezie hledat po 16. 2. 1848.","16. 2. 1848","Rozsíčka","documented",["H23", "H26"]),
+
  n("josef-1824-identity","josef-svoboda-rosicka-vymenkar","Jméno a jazyk","Joseph Swoboda, v H25 narozen a pokřtěn 5. 1. 1824; manželský syn Pavla a Terezie.","5. 1. 1824","Rozsíčka č. 2","documented",["H25"]),
  n("josef-1824-religion","josef-svoboda-rosicka-vymenkar","Vyznání","Katolík podle rodného a oddacího zápisu.","5. 1. 1824","Rozsíčka č. 2","documented",["H25", "H23"]),
  n("josef-1848-job","josef-svoboda-rosicka-vymenkar","Povolání a společenský stav","Domkář, svobodný ženich, 24 let.","16. 2. 1848","Rozsíčka č. 2","documented",["H23"]),
@@ -23,7 +29,7 @@ export const personNotes:PersonNote[]=[
  n("marie-1908-cause","marie-machackova","Zdraví a příčina úmrtí","Marasmus senilis (stařecká sešlost), 84 let a 9 měsíců; farář František Hudec.","30. 12. 1908","Rozsíčka č. 2","documented",["H24"]),
  n("marie-1908-religion","marie-machackova","Vyznání","Katolička v úmrtní matrice.","30. 12. 1908","Rozsíčka č. 2","documented",["H24"]),
  n("pavel-svoboda-1824-work","pavel-svoboda-rosicka","Povolání a společenský stav","Domkář v Rozsíčce č. 2, v narození syna zapsán jako Paul Swoboda.","5. 1. 1824","Rozsíčka č. 2","documented",["H25", "H23"]),
- n("pavel-svoboda-1848-deceased","pavel-svoboda-rosicka","Rodinný stav","V oddacím zápisu syna patrně značen jako zemřelý. Před potvrzením úmrtí je potřeba ověřit symbol a najít originál.","16. 2. 1848","Rozsíčka","uncertain",["H23"]),
+ n("pavel-svoboda-1848-deceased","pavel-svoboda-rosicka","Rodinný stav","Opětovná kontrola oddacího zápisu potvrdila, že byl již zemřelý; úmrtí 7. 1. 1838 doloženo H26.","16. 2. 1848","Rozsíčka","documented",["H23","H26"]),
  n("terezie-svoboda-1824-surname","terezie-svoboda-1824","Jméno a jazyk","Dcera zemřelého Franz(e), chalupníka. Příjmení otce patrně Zetzel, místo původu dosud bezpečně nepřečteno. Dalšího předka zatím nepřipojovat bez ověření jména.","5. 1. 1824","Rozsíčka č. 2","uncertain",["H25", "H23"]),
  n("frantisek-machacek-1848-work","frantisek-machacek-rosicka","Povolání a společenský stav","V oddacím zápisu dcery uveden jako Franz Machatschek, domkář v Rozsíčce.","16. 2. 1848","Rozsíčka","documented",["H23"]),
  n("mariana-witek-1848-name","mariana-witek-rosicka","Jméno a jazyk","V H23 její rodné příjmení pracovně čteno Witek, původ patrně Kunice. Nutno ověřit.","16. 2. 1848","Rozsíčka","uncertain",["H23"]),

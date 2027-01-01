@@ -4,6 +4,14 @@ export type Translation = readonly [german:string,english:string];
 
 // Czech source labels are keys: changed/unknown source wording falls back to the original.
 const rows = `
+Věk a dům odpovídají H26, ověřit sňatek.|Alter und Haus stimmen mit H26 überein; Heirat prüfen.|Age and house match H26; verify the marriage.
+37 let, totožnost podporuje H23 a H25.|37 Jahre, Identität durch H23 und H25 gestützt.|37 years old, identity supported by H23 and H25.
+Narození a křest (silně pravděpodobná totožnost)|Geburt und Taufe (sehr wahrscheinliche Identität)|Birth and baptism (highly probable identity)
+Úmrtí Pavla Svobody 1838|Tod von Paul Svoboda 1838|Death of Pavel Svoboda 1838
+Rejstřík úmrtí Pavla Svobody 1838|Sterberegisterindex Paul Svoboda 1838|Death index of Pavel Svoboda 1838
+Rejstřík narození Pavla Svobody 1800|Geburtsregisterindex Paul Svoboda 1800|Birth index of Pavel Svoboda 1800
+Narození Pavla Svobody 1800 – silně pravděpodobná totožnost|Geburt von Paul Svoboda 1800 – sehr wahrscheinliche Identität|Birth of Pavel Svoboda 1800 – highly probable identity
+Křest stejnojmenného Pavla Svobody 1796 – odlišný kandidát|Taufe des gleichnamigen Paul Svoboda 1796 – anderer Kandidat|Baptism of the namesake Pavel Svoboda 1796 – different candidate
 Doložené bydliště|Belegter Wohnort|Documented residence
 Nejisté je čtení křestního jména matky, nikoliv mateřství.|Unsicher ist die Lesung des Vornamens der Mutter, nicht die Mutterschaft.|The reading of the mother’s given name is uncertain, not her maternity.
 Doloženi jako rodiče Anny; datum sňatku neznámé.|Als Eltern Annas belegt; Heiratsdatum unbekannt.|Documented as Anna’s parents; marriage date unknown.

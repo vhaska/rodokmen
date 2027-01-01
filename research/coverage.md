@@ -3,11 +3,11 @@
 Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně spusťte `npm run archive`. Anonymní spojovací uzly nejsou v přehledu. Počet zahrnuje odhady a pravděpodobné údaje, nikoli samostatné nejisté kandidáty; tabulka zachovává všechny varianty.
 
 - Historické osoby: **86** (z toho vedlejší 8).
-- Údaj o narození: 36; včetně známého místa narození 20.
-- Údaj o úmrtí: 19; včetně známého místa úmrtí 11.
-- Křest: 23 osob.
+- Údaj o narození: 37; včetně známého místa narození 21.
+- Údaj o úmrtí: 20; včetně známého místa úmrtí 12.
+- Křest: 24 osob.
 - Datované sňatky v relacích: 19 (včetně 1 sporného; místo: 19). Další samostatné sňatkové záznamy bez přiřazeného partnera jsou v událostech.
-- Prameny: 82. Rodičovské vazby: 96 včetně anonymní části.
+- Prameny: 87. Rodičovské vazby: 96 včetně anonymní části.
 
 | Osoba (ID) | Narození | Křest | Úmrtí | Sňatek / partnerství | Prameny osoby |
 |---|---|---|---|---|---|
@@ -29,8 +29,8 @@ Automaticky odvozeno z dat; upravujte zdroje, nikoli tento soubor. Po změně sp
 | Františka Bednářová (frantiska-bednarova) | — | — | — | — | H17, H18, H20 |
 | Josef Svoboda (josef-svoboda-rosicka-vymenkar) | 5. 1. 1824 · Rozsíčka č. 2 · Doloženo v prameni · H25 | 5. 1. 1824 · Rozsíčka č. 2 · Doloženo v prameni · H25 | 21. 1. 1905 · Rozsíčka č. 2 · Doloženo v prameni · H22 | 16. 2. 1848 · Rozsíčka, farnost Sulíkov · Doloženo v prameni · H17, H23, H24 | H17, H18, H21, H22, H23, H25 |
 | Marie Macháčková (marie-machackova) | 21. 3. 1824 · Hluboké u Kunštátu · Doloženo v prameni · H24 | — | 30. 12. 1908 · Rozsíčka č. 2 · Doloženo v prameni · H24 | 16. 2. 1848 · Rozsíčka, farnost Sulíkov · Doloženo v prameni · H17, H23, H24 | H17, H18, H23, H24 |
-| Pavel Svoboda (pavel-svoboda-rosicka) | — | — | — | — | H23, H25 |
-| Terezie (terezie-svoboda-1824) | — | — | — | — | H23, H25 |
+| Pavel Svoboda (pavel-svoboda-rosicka) | 27. 6. 1800 · Rozsíčka č. 2 · Pravděpodobné · H28, H29 | 27. 6. 1800 · Rozsíčka č. 2 · Pravděpodobné · H28, H29 | 7. 1. 1838 · Rozsíčka č. 2 · Doloženo v prameni · H26, H27 | — | H23, H25, H26, H27, H28, H29, H30 |
+| Terezie (terezie-svoboda-1824) | — | — | — | — | H23, H25, H26 |
 | František Macháček (frantisek-machacek-rosicka) | — | — | — | — | H23 |
 | Mariana (Witek?) (mariana-witek-rosicka) | — | — | — | — | H23 |
 | Josef Bednář (josef-bednar-petrov) | — | — | — | — | H17 |

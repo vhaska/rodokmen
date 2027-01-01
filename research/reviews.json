@@ -48,6 +48,14 @@
       "issue": 8,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T09:10:20.000Z"
+    },
+    {
+      "caseId": "jan-1818-marriage-terezie-meisl-ac398c8dd2ac4df5",
+      "version": "1bc3dfbdb5e5505a",
+      "choice": "confirmed",
+      "issue": 9,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T09:10:45.000Z"
     }
   ]
 }

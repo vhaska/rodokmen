@@ -113,14 +113,14 @@ Doplnit|Ergänzen|Extend
 Proč to zatím není uzavřené|Warum die Frage noch offen ist|Why this is unresolved
 Další krok výzkumu|Nächster Forschungsschritt|Next research step
 Prameny k prohledání|Zu durchsuchende Quellen|Sources to search
-Záznamy popisují naši práci na projektu, nikoli data historických událostí. První dny jsou retrospektivně zrekonstruované; další změny se zapisují průběžně.|Die Einträge beschreiben unsere Projektarbeit, nicht historische Ereignisdaten. Die ersten Tage wurden rückblickend rekonstruiert; weitere Änderungen werden fortlaufend erfasst.|Entries describe our work on the project, not historical event dates. The first days were reconstructed retrospectively; later changes are recorded as they happen.
+Záznamy popisují průběh genealogického výzkumu a vývoje webu, nikoli data historických událostí. První dny jsou retrospektivně zrekonstruované; další změny se zapisují průběžně.|Die Einträge beschreiben den Verlauf der genealogischen Forschung und der Website-Entwicklung, nicht historische Ereignisdaten. Die ersten Tage wurden rückblickend rekonstruiert; weitere Änderungen werden fortlaufend erfasst.|Entries describe the progress of genealogical research and website development, not historical event dates. The first days were reconstructed retrospectively; later changes are recorded as they happen.
 Deník v GitHubu|Tagebuch auf GitHub|Log on GitHub
 Související změna v GitHubu|Zugehörige Änderung auf GitHub|Related change on GitHub
 Přehled historických osob v jednotlivých rodových větvích.|Übersicht historischer Personen nach Familienzweig.|Overview of historical people by family branch.
 Matriční záznamy, rodinné doklady a historické mapy.|Matrikeleinträge, Familiendokumente und historische Karten.|Register records, family documents and historical maps.
 Doložené a uváděné životní události.|Belegte und angegebene Lebensereignisse.|Documented and reported life events.
 Obce spojené s historií našich rodů.|Orte, die mit unserer Familiengeschichte verbunden sind.|Places associated with our family history.
-Jak jsme společně budovali rodokmen a doplňovali údaje.|Wie wir den Stammbaum gemeinsam aufgebaut und ergänzt haben.|How we built the family tree together and added information.
+Průběh genealogického bádání, nové nálezy a vývoj rodokmenu.|Verlauf der genealogischen Forschung, neue Funde und Entwicklung des Stammbaums.|Progress of genealogical research, new findings and family tree development.
 Otázky, které čekají na ověření.|Fragen, die noch geprüft werden müssen.|Questions awaiting verification.
 Filtrovat rod|Familie filtern|Filter family
 Všechny rody|Alle Familien|All families

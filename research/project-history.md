@@ -1,14 +1,14 @@
 # Historie projektu Rodokmen Haškových a spřízněných rodů
 
-Průběžný deník společného výzkumu a vývoje od prosince 2026. Data označují naši práci na projektu, nikoli datum historických událostí. Záznamy před vznikem repozitáře jsou retrospektivní souhrn, nikoli přesný výkaz práce. Zde zaznamenáváme podstatné nálezy, opravy, otevřené otázky a změny webu; osobní údaje žijících lidí a soukromé skeny nezveřejňujeme.
+Průběžný badatelský deník a historie vývoje rodokmenu od prosince 2026. Data označují dobu práce na projektu, nikoli datum historických událostí. Záznamy před vznikem repozitáře jsou retrospektivním souhrnem, nikoli přesným výkazem práce. Deník zachycuje podstatné nálezy, opravy, otevřené otázky a změny webu; osobní údaje žijících lidí a soukromé skeny nejsou zveřejňovány.
 
 ## 25. 12. 2026 | Začátek rodinného archivu
-- Vojtěch zahájil sestavování rodokmenu z úmrtních listů a dalších rodinných dokladů. Cílem je doložit přímou biologickou linii po obou rodičích.
+- Zahájeno sestavování rodokmenu z úmrtních listů a dalších rodinných dokladů. Cílem je doložit přímou biologickou linii po obou rodičích.
 
 ## 26.–27. 12. 2026 | První historické větve
-- Společně jsme začali přepisovat rodinné údaje, křty a sňatky Haške/Haschke, Ducháčkových a Salajových; vznikaly výzkumné soupisy, PDF a diagramy draw.io.
+- Zahájen přepis rodinných údajů, křtů a sňatků Haške/Haschke, Ducháčkových a Salajových; vznikaly výzkumné soupisy, PDF a diagramy draw.io.
 - Mezi základními prameny jsou matrika křtů Johanna Antona Haschkeho ve Skleném roku 1818 a sňatek Josefa Ducháčka a Leopoldiny Janků roku 1907. Jejich doložené údaje se později přenesly do webu.
-- Vymezili jsme nejisté návaznosti: například totožnost učitele Johanna Haschkeho a starších kandidátů v linii Salaj/Szalay.
+- Vymezeny nejisté návaznosti: například totožnost učitele Johanna Haschkeho a starších kandidátů v linii Salaj/Szalay.
 
 ## 28. 12. 2026 | Rozšíření mateřské a otcovské větve
 - Výzkum se rozšířil na Kučerovy, Peterkovy a Štěrbovy, zejména Sulkovec, Hlásnici a oblast Poříčí.
@@ -16,8 +16,8 @@ Průběžný deník společného výzkumu a vývoje od prosince 2026. Data ozna�
 
 ## 29. 12. 2026 | Vznik interaktivního rodokmenu
 - Založen GitHub repozitář a TypeScript/React aplikace, propojeny obě strany rodiny. Web dostal vlastní doménu rodokmen.vojtahaska.cz.
-- Přidali jsme přímé rodové větve Gazda, Kučera a Štěrba, výběr předků kliknutím na osobu a přepínání podle prarodičů.
-- Odstranili jsme matoucí archivní roky z karet a zobrazili jen skutečné životní údaje. Přidali zdrojové odkazy, historické výřezy, jistotu vztahů, výzkumné poznámky a tmavý režim.
+- Přidány přímé rodové větve Gazda, Kučera a Štěrba; zaveden výběr předků kliknutím na osobu a přepínání podle prarodičů.
+- Z karet odstraněny matoucí archivní roky; zobrazeny pouze skutečné životní údaje. Přidány zdrojové odkazy, historické výřezy, označení jistoty vztahů, výzkumné poznámky a tmavý režim.
 Commit: d06f8089
 Commit: 5bfd4b63
 Commit: 88eb58e5
@@ -28,51 +28,51 @@ Commit: 085c2adc
 Commit: d628e456
 
 ## 29. 12. 2026 | Doložení Peterkových a pátrání po učiteli Haschkem
-- Doplnili jsme rodiče Josefy Peterkové a data snoubenců ze sňatku Františka Kučery a Josefy Peterkové 29. 4. 1930.
-- Pro Johanna Haschkeho, učitele ve Skleném, jsme zdokumentovali archivní vodítka; dosud jsme nepotvrdili jeho rodiče ani narození.
+- Doplněny údaje o rodičích Josefy Peterkové a data snoubenců ze sňatku Františka Kučery a Josefy Peterkové 29. 4. 1930.
+- Pro Johanna Haschkeho, učitele ve Skleném, zdokumentována archivní vodítka; jeho rodiče ani narození dosud nejsou potvrzeny.
 Commit: 4a0eddf2
 Commit: 6449647f
 Commit: b829acb3
 
 ## 30. 12. 2026 | Zpřesnění rozsahu výzkumu
-- Vojtěch stanovil priority: Gazdovi, Haške/Haschke, Štěrbovi. Přímí biologičtí předci mají přednost; vedlejší linie oddělené a výchozí stav jejich zobrazení vypnutý.
-- Kontrola již dostupných rodinných dokladů umožnila zpřesnit data a zachytit rozdílné přepisy příjmení. Pokyny pro další práci: FamilySearch, MyHeritage a stažené dokumenty, bez ARONu a bez nových placených předplatných.
+- Badatelské priority: Gazdovi, Haške/Haschke, Štěrbovi. Přímí biologičtí předci mají přednost; vedlejší linie oddělené a výchozí stav jejich zobrazení vypnutý.
+- Kontrola již dostupných rodinných dokladů umožnila zpřesnit data a zachytit rozdílné přepisy příjmení. Prameny pro další výzkum: FamilySearch, MyHeritage a stažené dokumenty, bez ARONu a bez nových placených předplatných.
 Commit: 200233f7
 
 ## 30. 12. 2026 | Průlom v linii Gazda / Vahan
-- Vojtěch navrhl, že Michal Jakda je Michal Gazda; ověřili jsme křest Anny Gazdové v Hutech: narození 6. 2. 1894, křest 7. 2. 1894. Rodiče Michael Gazda a Anna Vahan.
-- Následně jsme doložili jejich sňatek 9. 5. 1892, věk 27 a 22 let. Narození přibližně 1865 a 1870 jsou odhady z věku, nikoli ověřené křty. Předchozí generace zůstávají kandidáty; úmrtí nejsou doložena.
-- V grafu jsme opravili jména a doložili rodinné vazby dvěma originálními zápisy G1 a G2. Podrobnosti jsou v samostatném protokolu Gazda 1892–1894.
+- Prověřena hypotéza totožnosti Michala Jakdy a Michala Gazdy a ověřen křest Anny Gazdové v Hutech: narození 6. 2. 1894, křest 7. 2. 1894. Rodiče Michael Gazda a Anna Vahan.
+- Následně doložen jejich sňatek 9. 5. 1892, věk 27 a 22 let. Narození přibližně 1865 a 1870 jsou odhady z věku, nikoli ověřené křty. Předchozí generace zůstávají kandidáty; úmrtí nejsou doložena.
+- V grafu opravena jména a rodinné vazby doloženy dvěma originálními zápisy G1 a G2. Podrobnosti jsou v samostatném protokolu Gazda 1892–1894.
 Commit: 047ef325
 Commit: 6ac2747d
 
 ## 30. 12. 2026 | První časová vizualizace
-- Přidali jsme volitelný pohled s proporcionální délkou života na vodorovné časové ose; neznámé údaje byly odlišené. Nasazení prošlo.
-- Vojtěch upřesnil, že místo řádkové tabulky chce zachovat typický vzhled rodokmenu, s předky nahoře a současností dole.
+- Přidán volitelný pohled s proporcionální délkou života na vodorovné časové ose; neznámé údaje byly odlišené. Nasazení prošlo.
+- Pro další vývoj zvoleno zachování typického vzhledu rodokmenu místo řádkové tabulky: předci nahoře, současnost dole.
 Commit: 591a5fd7
 
 ## 30. 12. 2026 | Svislá časová osa a průběžný projektový deník
-- Vytvořili jsme tento deník, aby byl vývoj webu a postup genealogického výzkumu dohledatelný na jednom místě.
-- Přepracovali jsme časové zobrazení: století vlevo, nejstarší známé roky nahoře, přibližný věk odpovídá výšce obdélníku. Původní karty a větvení zůstávají, mezery a nejistá data jsou označeny.
-- Žádné nové genealogické osoby ani údaje o narození či úmrtí jsme při této úpravě nepřidali. Další výzkum zůstává otevřený.
+- Založen tento deník, aby byl vývoj webu a postup genealogického výzkumu dohledatelný na jednom místě.
+- Přepracováno časové zobrazení: století vlevo, nejstarší známé roky nahoře, přibližný věk odpovídá výšce obdélníku. Původní karty a větvení zůstávají, mezery a nejistá data jsou označeny.
+- Při této úpravě nebyly přidány nové genealogické osoby ani údaje o narození či úmrtí. Další výzkum zůstává otevřený.
 Commit: 6964b68e
 
 ## 30. 12. 2026 | Uživatelská a technická dokumentace
-- Vytvořili jsme dokumentaci projektu v češtině: návod k procházení rodokmenu a časové ose, popis architektury a datového modelu, genealogickou metodiku a postup provozu, testování a nasazení.
+- Vytvořena dokumentace projektu v češtině: návod k procházení rodokmenu a časové ose, popis architektury a datového modelu, genealogickou metodiku a postup provozu, testování a nasazení.
 - Dokumentace je uložená v docs/ a propojená s README, projektovým deníkem a pravidly pro další práci. Obsahuje i současná omezení, postup ověřování a ochranu soukromých pramenů.
 - Při této změně nepřibyly nové genealogické nálezy; jde o dokumentaci již existujícího stavu.
 
 ## 30. 12. 2026 | Jeden společný bod pro rodiče na časové ose
-- Na základě Vojtěchova obrázku jsme obnovili společný uzel rodičovské dvojice v časovém režimu. Čáry se sbíhají a pokračují k dítěti, karty přitom zůstávají na vlastních životních datech.
-- Přidali jsme automatické kontroly společného uzlu u Szalayových, filtrování jednoho rodiče i více dětí. Nejde o nový genealogický nález.
+- Obnoven společný uzel rodičovské dvojice v časovém režimu. Čáry se sbíhají a pokračují k dítěti, karty přitom zůstávají na vlastních životních datech.
+- Přidány automatické kontroly společného uzlu u Szalayových, filtrování jednoho rodiče i více dětí. Nejde o nový genealogický nález.
 
 ## 30. 12. 2026 | Prioritní plán stahování matrik
-- Zmapovali jsme signatury potřebné pro Sklené a Křetín, přidali postup pro spolehlivé stahování a kontrolu ZIP na Macu. Seznam je v research/download-plan.md.
-- V originálu FamilySearch zkontrolován zápis kandidátky Anny Vahanové z 31. 1. 1870, včetně rodičů a čp. 91. Totožnost s Annou ze sňatku 1892 dosud není potvrzená, proto graf neměníme.
+- Zmapovány signatury potřebné pro Sklené a Křetín a přidán postup pro spolehlivé stahování a kontrolu ZIP na Macu. Seznam je v research/download-plan.md.
+- V originálu FamilySearch zkontrolován zápis kandidátky Anny Vahanové z 31. 1. 1870, včetně rodičů a čp. 91. Totožnost s Annou ze sňatku 1892 dosud není potvrzená, proto graf zůstává beze změny.
 
 ## 30. 12. 2026 | Další generace Gazda a Vahan
-- Porovnali jsme originální křty s oddací matrikou: Michal 1864 a ženich 1892 mají čp. 87; Anna 1870 a nevěsta 1892 čp. 91. Věk u obou odpovídá. Starší Anna 1868 má stejné rodiče i adresu.
-- Doplňujeme čtyři silně podložené pravděpodobné předky s originálními prameny G3–G5, nikoliv definitivně ověřené vazby. Úmrtí a sňatky rodičů čekají na průzkum.
+- Porovnány originální křty s oddací matrikou: Michal 1864 a ženich 1892 mají čp. 87; Anna 1870 a nevěsta 1892 čp. 91. Věk u obou odpovídá. Starší Anna 1868 má stejné rodiče i adresu.
+- Doplněni čtyři silně podložení pravděpodobní předci s originálními prameny G3–G5; vazby nejsou definitivně ověřené. Úmrtí a sňatky rodičů čekají na průzkum.
 
 ## 30. 12. 2026 | Rozlišení dvou Ann Vahanových
 - V originální úmrtní matrice Huty, DGS 004945131, snímek 141/282, č. 10 roku 1869, [G6](https://www.familysearch.org/ark:/61903/3:1:33S7-9RQW-B2T?i=140), nalezena Anna Vahan, dům č. 91, úmrtí 19. 2. 1869, pohřeb 22. 2. 1869. Věk není bezpečně přečten, rodiče neuvedeni. Pravděpodobně jde o starší dceru narozenou 1868 (G5), nikoliv nevěstu 1892 (G2).
@@ -80,21 +80,21 @@ Commit: 6964b68e
 - Další postup: starší oddací záznamy, první sňatek Michala a úmrtí jeho první manželky, křty a úmrtí rodičů; při slepé uličce pokračovat jinou přímou větví.
 
 ## 30. 12. 2026 | Radišov jako neprokázaná stopa Haschke
-- Vojtěch poskytl vodítko z MyHeritage (Johann Haschke *1688, Radišov, žena Anna Hertl). Ve FamilySearch nalezen rejstřík Staré Město a dva originální křty: Anna 20. 7. 1723 (otec Johann, matka Anna), Maria 17. 8. 1725 (otec Johann, matka Maria). Zaznamenány H6–H8 a samostatný výzkumný protokol; žádná nepotvrzená osoba nevstoupila do grafu.
+- Prověřeno vodítko z MyHeritage (Johann Haschke *1688, Radišov, žena Anna Hertl). Ve FamilySearch nalezen rejstřík Staré Město a dva originální křty: Anna 20. 7. 1723 (otec Johann, matka Anna), Maria 17. 8. 1725 (otec Johann, matka Maria). Zaznamenány H6–H8 a samostatný výzkumný protokol; žádná nepotvrzená osoba nevstoupila do grafu.
 - Huty: orientačně prohlédnuty jmenné indexy oddaných DGS 004945131, snímky 81–88. Cílové dvojice nenalezeny; index není náhradou pro úplnou kontrolu originálů. Žádné nové životní datum přímého předka. ARON nepoužit.
 
 ## 30. 12. 2026 | Hledání sňatku Haschke–Walsch
-- Vojtěch navrhl zaměřit se na sňatek učitele a Johanny Walsch před narozením jejich syna 1818. Znovu zkontrolován H5; orientačně prohlédnuty oddavky Sklené, index Křenov/Šnekov a svitavská kniha.
+- Výzkum zaměřen na sňatek učitele a Johanny Walsch před narozením jejich syna 1818. Znovu zkontrolován H5; orientačně prohlédnuty oddavky Sklené, index Křenov/Šnekov a svitavská kniha.
 - Sňatek zatím nenalezen, žádná změna přímých předků. Přesné signatury, rozsah kontroly a další pořadí stahování uloženy do [výzkumného protokolu](haschke-walsch-marriage.md). ARON nepoužit.
 
 ## 30. 12. 2026 | Existující genealogie Haschke z Boršova
-- Dohledán výzkum Burkharda Götzla pro Haschke/Haschka z Boršova od roku 1677 (výchozí osoba 3547, 3 212 potomků k 1. 9. 2026). Autor uvádí předka Johanna narozeného 1767; vztah k našemu učiteli ve Skleném není prokázán.
+- Dohledán výzkum Burkharda Götzla pro Haschke/Haschka z Boršova od roku 1677 (výchozí osoba 3547, 3 212 potomků k 1. 9. 2026). Autor uvádí předka Johanna narozeného 1767; vztah k učiteli ve Skleném není prokázán.
 - Zaznamenány další regionální a zahraniční rodové stopy, konkrétní odkazy a signatury boršovských matrik, především index M-2 1538. Podrobnosti v [protokolu Haschke–Boršov](haschke-borsov.md); odkazy přidány do výzkumné poznámky u učitele Johanna.
 - Připraven německý dotaz pro genealoga; jeho odeslání nepotvrzeno. Originální matriky ani Götzlova neveřejná databáze v této etapě nebyly prohlédnuty; graf a potvrzené vztahy se nemění.
 
 
 ## 30. 12. 2026 | Tři generace Walschových a nová větev Fuchs
-- Vojtěch poskytl přepisy křtů, oddavek a úmrtí Skleného z let 1688–1784 a výslovně schválil jejich použití. Sňatek Josefa Walsche a Johanny Fuchs 11. 1. 1750 jmenuje otce Mathese Walsche a Barthla Fuchse; křest Josefa 19. 3. 1725 a úmrtí 30. 1. 1775 (sedlák č. 6, 50 let) souhlasí. Sňatek Mathese a Christiny Schlögel 23. 11. 1718 uvádí otce Andrease a Valentina.
+- Do výzkumu zařazeny přepisy křtů, oddavek a úmrtí Skleného z let 1688–1784. Sňatek Josefa Walsche a Johanny Fuchs 11. 1. 1750 jmenuje otce Mathese Walsche a Barthla Fuchse; křest Josefa 19. 3. 1725 a úmrtí 30. 1. 1775 (sedlák č. 6, 50 let) souhlasí. Sňatek Mathese a Christiny Schlögel 23. 11. 1718 uvádí otce Andrease a Valentina.
 - Sedm nových předků zapsáno do grafu, sňatky a křty doplněny; prameny W1–W10 rozlišují originální snímky FamilySearch a pozdější přepisy. Napojení Mathiase 1761 na H5 je označeno „pravděpodobné“. Starší Mathes (otec Andrease 1697), Salomena, ani kandidátní úmrtí Andrease, Valentina a Christiny nejsou vydáváni za potvrzené údaje. Podrobné identifikátory a řádky jsou v [protokolu Walsch–Fuchs–Schlögel](walsch-fuchs-schlogel.md).
 
 
@@ -117,7 +117,7 @@ Commit: 6964b68e
 
 ## 31. 12. 2026 | Křest Terezie Meisel z Březiny a stopa Weis ze Slatiny
 - Porovnány originální sňatek H4 (12. 6. 1860), jmenný index M7-1621 (snímek 119/219) a originální křest M7-1613 (snímek 54/298, pravá strana, předposlední řádek). Terezie Meisel se narodila a byla pokřtěna 15. 11. 1838, čp. 54; otec Johann Meisel, sedlák, matka Terezie, dcera zemřelého Martina Weis (?) ze Slatiny. Věk, čp. i rodiče souhlasí s H4.
-- Předběžné čtení Weis a povolání Martina vyžadují další doklad. H3 křest Adolfa 1872 uvádí u matky Terezie otce Josefa místo Johanna; totožnost matky s nevěstou H4 dosud vyžaduje kontrolu. Graf neměníme a kandidátní sourozenci z rejstříku nejsou potvrzeni. Odkazy, přepis a další kroky v [protokolu Meisel–Březina–Slatina](meisel-brezina-slatina.md). Použit přihlášený lokální Chrome, ARON nepoužit.
+- Předběžné čtení Weis a povolání Martina vyžadují další doklad. H3 křest Adolfa 1872 uvádí u matky Terezie otce Josefa místo Johanna; totožnost matky s nevěstou H4 dosud vyžaduje kontrolu. Graf zůstává beze změny a kandidátní sourozenci z rejstříku nejsou potvrzeni. Odkazy, přepis a další kroky v [protokolu Meisel–Březina–Slatina](meisel-brezina-slatina.md). Použit přihlášený lokální Chrome, ARON nepoužit.
 
 ## 31. 12. 2026 | Oddavky Meisel–Weiß a předchozí generace
 - V přihlášeném lokálním Chromu znovu přečten H3 (křest Adolfa 1872): otec matky Josef Meisl, Březina čp. 54, manželka Terezie ze Slatiny. H4 obsahuje souhlas nevěstina otce Johanna Meisela. Shoda domu a původu matky činí totožnost s Terezií 1838 silně pravděpodobnou; rozpor křestních jmen zachován.
@@ -128,23 +128,23 @@ Commit: 6964b68e
 ## 31. 12. 2026 | Křty Meiselových, úmrtí Martina Weiß a povinná obrazová evidence
 - V originálu ověřen Johann Meisl, narození/křest 22. 6. 1791, Březina 54, rodiče Gabriel a Elisabeth rozená Weiß (M7-1612, sn. 66/343). Gabriel je silně pravděpodobně totožný s Gabrielem narozeným 27. 3. 1767 (křest 28. 3.), synem Antonia Meisela a Mariny (M7-1610, sn. 181/365). Originál sňatku 1788 zatím chybí.
 - Martin Weiß, familiant, Slatina 38, zemřel 13. 7. 1812 (Roubanina 755, sn. 59/91); jeho totožnost s otcem nevěsty 1820 je silně pravděpodobná. Křest Anny Weiß 1796 (Roubanina 748, sn. 85/157) dokládá Martina, Margarethu a kmotra Gabriela Meißla z Březiny. Neprokazuje, že Margaretha byla matkou Terezie. Rozpor H3/H4 nadále evidován, graf nezměněn. [Výzkumný protokol](meisel-brezina-slatina.md).
-- Vojtěch trvale požaduje archivaci skutečných snímků nebo čitelných výřezů u všech použitých matričních dokladů. V lokálním Chrome zachyceno 10 snímků z 9 pramenů, soukromý ZIP s manifestem uložen mimo veřejný Git. Pravidlo aktualizováno v AGENTS.md. Orientační rejstříky zatím převážně jen odkazem; předchozí etapy vyžadují postupné doplnění obrazů.
+- Zavedeno pravidlo archivace skutečných snímků nebo čitelných výřezů u všech použitých matričních dokladů. V lokálním Chrome zachyceno 10 snímků z 9 pramenů, soukromý ZIP s manifestem uložen mimo veřejný Git. Pravidlo aktualizováno v AGENTS.md. Orientační rejstříky zatím převážně jen odkazem; předchozí etapy vyžadují postupné doplnění obrazů.
 
 ## 31. 12. 2026 | Obrazové důkazy Meisel–Weiß přímo u pramenů
 - Zařazeno všech devět pramenů H3, H4 a ME1–ME7 do webového katalogu a výzkumné poznámky Terezie Meislové; přesný odkaz na originál, signatura, přepis a nejistoty jsou dostupné v detailu osoby.
 - Evidováno deset JPEG souborů ze soukromého archivu; v sekci Prameny je filtr „Se soukromým výřezem“. Veřejné zveřejnění nových výřezů vyžaduje souhlas příslušných archivů podle podmínek FamilySearch a Acta Publica; nejsou proto nahrány jako veřejné soubory. Starší již připojené výřezy H3/H4 nebyly měněny. Podklady jsou v samostatném webovém badatelském katalogu; graf a kanonické exporty beze změny.
 
 ## 31. 12. 2026 | Jednotný standard archivních citací a ověření práv
-- Vojtěch upustil od hesla na veřejném webu. Rozšířeny citace všech pramenů: devět dokladů Meisel–Weiß má archivní citace, signaturu nebo evidenční číslo, datum, číslo a polohu snímku, datum nahlédnutí a přímý odkaz. H3 má číslo knihy, archivní signatura dosud neověřena.
-- V katalogu i detailu osoby je kopírovatelná citace a filtry přesných a dosud chybějících odkazů. Starší neúplné prameny jsou označeny, odkazy nevymýšlíme. Kanonické genealogické údaje a exporty se nemění.
+- Veřejný web ponechán bez ochrany přístupu heslem. Rozšířeny citace všech pramenů: devět dokladů Meisel–Weiß má archivní citace, signaturu nebo evidenční číslo, datum, číslo a polohu snímku, datum nahlédnutí a přímý odkaz. H3 má číslo knihy, archivní signatura dosud neověřena.
+- V katalogu i detailu osoby je kopírovatelná citace a filtry přesných a dosud chybějících odkazů. Starší neúplné prameny jsou označeny, neověřené odkazy nejsou doplňovány. Kanonické genealogické údaje a exporty se nemění.
 - Ověřeny podmínky FamilySearch, Acta Publica a kontakty příslušných archivů. Stav žádostí o souhlas k publikaci dokumentuje samostatný [protokol](publication-permissions.md); žádný nový obrazový výřez zatím nepřidán na veřejný web.
 
-- Po kontrole nasazeného webu odpojeny také dva dříve zveřejněné výřezy H3/H4; jejich soukromé originály jsou zachovány, na webu zůstávají citace, přepisy a přesné adresy snímků. Historii Gitu nepřepisujeme. Starší výřezy ostatních větví vyžadují samostatný audit.
+- Po kontrole nasazeného webu odpojeny také dva dříve zveřejněné výřezy H3/H4; jejich soukromé originály jsou zachovány, na webu zůstávají citace, přepisy a přesné adresy snímků. Historie Gitu zůstává zachována. Starší výřezy ostatních větví vyžadují samostatný audit.
 
 ## 31. 12. 2026 | Ověřené úmrtí Mathiase Walsche a systematický výzkum zemřelých
 - V připojeném lokálním Chromu otevřena matrika zemřelých Sklené M29-2392 (1784–1856), snímky 61 (1835), 62 (1836–1837), 85 (1856) a 88 (neúplný chronologický přehled). Snímek 62, levá strana, třetí dubnový zápis: Mathias Walsch, čp. 6, zemřel 8. 4. 1836, věk 75 let, výměnkář. Věk přesně odpovídá křtu W1, dům sňatku W2; datum v zápisu zřetelné, totožnost s přímým předkem silně pravděpodobná, proto značka pravděpodobnosti zůstává. [Originál W12](https://www.familysearch.org/ark:/61903/3:1:33S7-95D5-SMT?i=61).
 - Soukromý detail a levá strana zobrazení uloženy do rodokmenových souborů Walsch, bez publikace reprodukcí; citace, přepis, výzkumné otázky a GEDCOM aktualizovány. Soukromý server dosud neurčen a bez ověřeného přístupu.
-- Vojtěch požádal o systematické dohledávání úmrtí, poté o další blízké příbuzné Štěrbových, Svobodových a dalších větví. Prioritní badatelská fronta v [výzkumu úmrtí](death-research.md). Pravidelná práce nastavená od 1. 1. 2027, mimo sobotu; nenahrazovat chybějící spojení lokálního Chrome cloudovým prohlížečem.
+- Další výzkum zaměřen na systematické dohledávání úmrtí, následně na další blízké příbuzné Štěrbových, Svobodových a dalších větví. Prioritní badatelská fronta v [výzkumu úmrtí](death-research.md). Pravidelný výzkum naplánován od 1. 1. 2027, mimo sobotu.
 
 ## 31. 12. 2026 | Další hledání úmrtí Walschových
 - V dodaném přepisu M23-2330, řádek 472, č. zápisu 471, zjištěno úmrtí Anny Walschové, 30. 1. 1753, věk tři roky, otec Josef. Shoda s křtem 18. 3. 1750 a rodinou Josef/Johanna je silná; přidán samostatný sekundární pramen W14 a pravděpodobné datum, nikoli potvrzený originál. Přesný snímek a soukromý výřez dosud chybí.
@@ -152,20 +152,20 @@ Commit: 6964b68e
 
 ## 31. 12. 2026 | Dohledání úmrtí Jana Antonína Haschkeho
 - V jmenném rejstříku 130-4334, snímek 40, nalezen Jan Haschka/Haschke, rolník z Vítějevse č. 44, zemřel 20. 11. 1889. Vlastní matrika 254942, snímek 67/102, čtvrtý zápis vlevo, potvrzuje věk 71 let a pohřeb 22. 11. 1889. Dům přesně souhlasí s H3 (křest Adolfa roku 1872), věk s H5 (křest 1818). Originál a rejstřík připojeny jako H10 a H11. Identifikace je silně pravděpodobná. [Originál](https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S1-VS13?i=66).
-- Čtyři obrazové doklady uloženy do soukromé rodokmenové složky Haschke, veřejný web obsahuje pouze citaci, přepis a přímý odkaz. Údaj o vyznání zůstává podnětem k ověření. Vojtěch upřesnil, že další hledání má směřovat výhradně k přímým předkům; již nalezení vedlejší příbuzní zůstanou v oddělené vrstvě, jejich sourozence cíleně dohledáme až později.
+- Čtyři obrazové doklady uloženy do soukromé rodokmenové složky Haschke, veřejný web obsahuje pouze citaci, přepis a přímý odkaz. Údaj o vyznání zůstává podnětem k ověření. Další hledání se soustředí výhradně na přímé předky; již nalezení vedlejší příbuzní zůstávají v oddělené vrstvě, cílený výzkum sourozenců je odložen.
 
 ## 31. 12. 2026 | Osobní poznámky a rodinná kronika
 - Rozšířena metodika o systematické zaznamenávání osobních životních detailů z každého pramene. Strukturované poznámky jsou přiřazeny přímo k ID osoby s kategorií, datem doložení, místem, zdrojem a jistotou. V detailu se zobrazují samostatně, nikoli u příbuzných; exportují se také do CSV a GEDCOMu.
 - Ze stávajících pramenů H3–H10, W5, W11–W12, S1–S3, G1–G2 a K3 vytěženo 22 položek, např. katolické vyznání Jana Haschkeho 1872 a nejisté čtení z roku 1889, příčina úmrtí učitele Johanna Haschkeho, vojenská zmínka u Petra Salaje, vyznání Salajových, Gazdových a Františky Kinclové. Jde o zpřístupnění již evidovaných skutečností, nikoliv nové matriční nálezy. Žádné nové soukromé doklady ani údaje žijících osob publikovány.
 
 ## 31. 12. 2026 | Sčítací arch Haškových z roku 1921 a pamětníci
-- V lokálním Chromu nalezen sčítací operát Vítějeves čp. 31, 232-kar162, DGS 100471109, snímky 114–116/515. H12 uvádí Adolfa mladšího narozeného 11. 5. 1909 ve Vítějevsi, což podporuje H2 proti H1 (1905). Vlastní matrika narození dosud chybí; alternativu zachováváme, GEDCOM preferuje 1909. V roce 1921 výslovně římskokatolík. Františka Svobodová narozená 5. 11. 1878, rodiště Rosíčka, soudní okres Kunštát na Moravě; rok příchodu do Vítějevse patrně 1907. H13 nevlastní dcera s příjmením Svobodová a původem Rosíčka je vodítko k rozlišení dětí a sňatků, nikoli důkaz její matky. H14 potvrzuje vlastnictví domu Adolfa a dva byty. [Snímek 115](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9VH-L8ST?view=explore).
+- V lokálním Chromu nalezen sčítací operát Vítějeves čp. 31, 232-kar162, DGS 100471109, snímky 114–116/515. H12 uvádí Adolfa mladšího narozeného 11. 5. 1909 ve Vítějevsi, což podporuje H2 proti H1 (1905). Vlastní matrika narození dosud chybí; alternativa zůstává evidována, GEDCOM preferuje 1909. V roce 1921 výslovně římskokatolík. Františka Svobodová narozená 5. 11. 1878, rodiště Rosíčka, soudní okres Kunštát na Moravě; rok příchodu do Vítějevse patrně 1907. H13 nevlastní dcera s příjmením Svobodová a původem Rosíčka je vodítko k rozlišení dětí a sňatků, nikoli důkaz její matky. H14 potvrzuje vlastnictví domu Adolfa a dva byty. [Snímek 115](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9VH-L8ST?view=explore).
 - Uloženo devět obrazových dokladů a soukromý přepis všech deseti členů domácnosti do /Rodokmen/Haschke. Do přímého rodokmenu nebyli přidáni noví lidé, veřejný web obsahuje osobní poznámky tří doložených přímých předků, údaje o domácnosti a citace, nikoli soukromé obrázky.
-- V sekci Výzkum a detailu příslušných prarodičů přidány čtyři osobní úkoly pro Vojtěcha: najít pamětníky a se souhlasem zaznamenat vzpomínky, s preferencí skutečných přímých předků. Přidán filtr Moje úkoly / pamětníci. Nové ověřené datum úmrtí v tomto průchodu nenalezeno; pokračovat od nejbližších předků.
+- V sekci Výzkum a detailu příslušných prarodičů zaznamenány čtyři badatelské úkoly: najít pamětníky a se souhlasem zaznamenat vzpomínky, s preferencí skutečných přímých předků. Přidán filtr Moje úkoly / pamětníci. Nové ověřené datum úmrtí v tomto průchodu nenalezeno; pokračovat od nejbližších předků.
 
 ## 31. 12. 2026 | Úmrtní kandidát a sčítání 1900
-- H15: v rejstříku Vítějevse nalezena Terezie Hašková, výměnkářka, č. 34, 8. 8. 1902. Původní zápis (E, s. 12) a totožnost s Terezií Meislovou zatím neověřeny; životní roky neměníme.
-- H16: sčítání 1900 potvrzuje, že Adolf Haške a Františka Svobodová byli manželé v č. 31 již 31. 12. 1900; dřívější hypotézu svatby kolem 1907 jsme vyloučili. D1 znovu přečten, doplněny údaje o rodičích Josefa Ducháčka; neztotožnění jmenovci v úmrtních matrikách evidováni v badatelském protokolu.
+- H15: v rejstříku Vítějevse nalezena Terezie Hašková, výměnkářka, č. 34, 8. 8. 1902. Původní zápis (E, s. 12) a totožnost s Terezií Meislovou zatím neověřeny; životní roky zůstávají beze změny.
+- H16: sčítání 1900 potvrzuje, že Adolf Haške a Františka Svobodová byli manželé v č. 31 již 31. 12. 1900; dřívější hypotéza svatby kolem 1907 je vyloučena. D1 znovu přečten, doplněny údaje o rodičích Josefa Ducháčka; neztotožnění jmenovci v úmrtních matrikách evidováni v badatelském protokolu.
 - Jednotný soukromý textový export pro rychlé odpovědi a opakované bádání doplňuje dosavadní GEDCOM/CSV. Obrazové výřezy odděleny od veřejného nasazení.
 
 ## 31. 12. 2026 | Křest Anny Ducháčkové a původ obou Ducháčkových větví
@@ -175,7 +175,7 @@ Commit: 6964b68e
 
 ## 31. 12. 2026 | Potvrzení narození Františky Svobodové a šest nových přímých předků
 - H17: originální matrika narozených farnosti Sulíkov, kniha č. 807, snímek 113/247, potvrzuje narození 5. 11. 1878 v Rozsíčce č. 2. Rodiče Josef Svoboda a Františka Bednářová, prarodiče Josef Svoboda a Marie rozená Macháček, Josef Bednář a Terezie (Vavruška?). Příjmení Terezie nejisté. [Originál](https://www.mza.cz/actapublica/matrika/detail/10456?image=216000010-000253-003368-000000-000807-000000-00-B01094-01130.jp2).
-- H18: sňatek jiného páru 1871 podporuje čtení Macháček. [Originál](https://www.mza.cz/actapublica/matrika/detail/3659?image=216000010-000253-003368-000000-000810-000000-00-B08624-00690.jp2). Žádné nejisté úmrtí ani nedoloženého sourozence nepřipojujeme. Obrazy a přepis zůstávají v soukromé Library, na webu jen citace a přepisy.
+- H18: sňatek jiného páru 1871 podporuje čtení Macháček. [Originál](https://www.mza.cz/actapublica/matrika/detail/3659?image=216000010-000253-003368-000000-000810-000000-00-B08624-00690.jp2). Nejistá úmrtí a nedoložení sourozenci zůstávají mimo graf. Obrazy a přepis zůstávají v soukromé Library, na webu jen citace a přepisy.
 - Adolf: hlavní letopočet 1909–1937; alternativní rok 1905 z rodného listu syna zachován v detailu. Křest samostatně není prioritou, pokud je narození doloženo jiným spolehlivým dokumentem.
 
 ## 31. 12. 2026 | Sňatek Haške a Svobodová, životní meze rodičů
@@ -190,7 +190,7 @@ Commit: 6964b68e
 
 ## 1. 1. 2027 | Obnovení webu a pokračování Svobodových
 - Po změně zdroje nasazení z větve main na GitHub Actions ručně spuštěn [workflow č. 56](https://github.com/vhaska/rodokmen/actions/runs/53057068747). Build a deploy úspěšné; po obnovení Chrome ověřen funkční web s 78 osobami a 11 generacemi. Genealogická data se při opravě neměnila.
-- V původní úmrtní matrice [H26](https://www.mza.cz/actapublica/matrika/detail/3660?image=216000010-000253-003368-000000-000812-000000-00-B00151-01580.jp2), farnost Sulíkov, kniha 812, doloženo úmrtí Pavla Svobody 7. 1. 1838 a pohřeb 9. 1. 1838 v Rozsíčce č. 2, 37 let. H27 rejstřík, H25 narození syna 1824 a H23 jeho sňatek 1848 potvrzují totožnost. Doplňujeme povolání, konfesi a nejisté čtení příčiny úmrtí.
+- V původní úmrtní matrice [H26](https://www.mza.cz/actapublica/matrika/detail/3660?image=216000010-000253-003368-000000-000812-000000-00-B00151-01580.jp2), farnost Sulíkov, kniha 812, doloženo úmrtí Pavla Svobody 7. 1. 1838 a pohřeb 9. 1. 1838 v Rozsíčce č. 2, 37 let. H27 rejstřík, H25 narození syna 1824 a H23 jeho sňatek 1848 potvrzují totožnost. Doplněno povolání, konfese a nejisté čtení příčiny úmrtí.
 - [H29](https://www.mza.cz/actapublica/matrika/detail/3656?image=216000010-000253-003368-000000-000805-000000-00-B02150-02640.jp2) a H28: Paul narozen a pokřtěn 27. 6. 1800 v č. 2; otec Franz Svoboda, sedlák, matka Magdalena. Narození silně pravděpodobně patří k H26; rodičovství vůči našemu předkovi zatím čeká na ověření, žádné nové uzly. H30 (1796, č. 33) uchován jen jako odlišný kandidát. V H23 znovu ověřeno, že Terezie ještě žila 16. 2. 1848.
 - U mladšího Josefa a Františky Bednářové prohlédnuty další části narození, úmrtí a oddavek bez bezpečného ztotožnění; přesný rozsah v [death-research.md](death-research.md). Devět soukromých obrazových výřezů/dvoulistů a přepis archivovány mimo veřejný Git. Web a GEDCOM obsahují údaje s vlastní mírou jistoty, přímými odkazy a citacemi, bez nových skenů.
 
@@ -201,3 +201,6 @@ Commit: 6964b68e
 ## 1. 1. 2027 | Strukturované řízení genealogického výzkumu
 - Zavedeny samostatné priority, živý backlog, pravidla pramenů, evidence konkrétních snímků a jednotlivých indexovaných zápisů, plánovač s rotací větví, statistiky, diagnostika a kontrola počáteční revize. Stávající genealogická data, jejich ID a generované veřejné výstupy se nemění.
 - První doložené pokusy jsou převzaty ze starších protokolů bez tvrzení, že byly celé knihy přečteny. Dokumentace: [automatizace výzkumu](../docs/research-automation.md). Historické protokoly zůstávají součástí výzkumu.
+
+## 1. 1. 2027 | Sjednocení badatelského deníku
+- Historie projektu sjednocena do věcného badatelského stylu. Nálezy, odkazy, chronologie a míra jistoty zůstávají zachovány; genealogická data se nemění.

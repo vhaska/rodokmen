@@ -120,6 +120,14 @@
       "issue": 18,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T11:34:21.000Z"
+    },
+    {
+      "caseId": "jan-szalay-baptism-cfe28479056a8128",
+      "version": "5594b484d30b2f09",
+      "choice": "confirmed",
+      "issue": 19,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T16:01:22.000Z"
     }
   ]
 }

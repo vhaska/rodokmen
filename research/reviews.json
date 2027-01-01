@@ -88,6 +88,14 @@
       "issue": 14,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T11:33:20.000Z"
+    },
+    {
+      "caseId": "mathias-walsch-marriage-barbara-walsch-1789-64f8ac99e08b8145",
+      "version": "8a14127135ff09dd",
+      "choice": "confirmed",
+      "issue": 15,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T11:33:32.000Z"
     }
   ]
 }

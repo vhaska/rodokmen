@@ -32,6 +32,14 @@
       "issue": 6,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T09:07:19.000Z"
+    },
+    {
+      "caseId": "adolf-1905-birth-d29a0994cea6e370",
+      "version": "bd2fcdfabe7758b7",
+      "choice": "confirmed",
+      "issue": 7,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T09:08:45.000Z"
     }
   ]
 }

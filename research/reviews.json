@@ -72,6 +72,14 @@
       "issue": 11,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T11:32:51.000Z"
+    },
+    {
+      "caseId": "petr-salaj-baptism-f66665559627be9d",
+      "version": "a0b9b777b272eb13",
+      "choice": "confirmed",
+      "issue": 12,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T11:33:02.000Z"
     }
   ]
 }

@@ -2,7 +2,7 @@ import { personNotesFor } from './archive/personNotes.ts';
 import { people, relationships, unions, collateralIds } from './data.ts';
 import type { Person, Relationship, Union } from './model.ts';
 export const CARD_W=230, CARD_H=99;
-const GAP=70, ROW=175;
+const GAP=96, ROW=175;
 export type Positioned = {person:Person;x:number;y:number;depth:number};
 export const byId = new Map(people.map(p=>[p.id,p]));
 export const parentsOf=(id:string)=>relationships.filter(r=>r.child===id);
@@ -79,6 +79,24 @@ export function layout(roots:string[],depthLimit:number,showHypotheses:boolean,o
  const ids=new Set(all.map(n=>n.person.id));
  const edges=relationships.filter(r=>ids.has(r.parent)&&ids.has(r.child)&&allowed(r,showHypotheses));
  return {nodes:all,edges,maxDepth};
+}
+/** Marriage links are only drawn between unobstructed adjacent partners. */
+export function visiblePartnerLinks(nodes:Positioned[],links:Union[]=unions){
+ const byId=new Map(nodes.map(n=>[n.person.id,n]));
+ return links.flatMap(union=>{
+  const a=byId.get(union.a),b=byId.get(union.b);
+  if(!a||!b||a.y!==b.y)return [];
+  const [left,right]=a.x<=b.x?[a,b]:[b,a];
+  if(nodes.some(n=>n.y===left.y&&n.x>left.x&&n.x<right.x))return [];
+  return [{union,left,right}];
+ });
+}
+/** A date sits above the midpoint of its own edge, rotated parallel to it.
+ * The label stays upright even for a right-to-left edge. */
+export function marriageLabelGeometry(sx:number,sy:number,tx:number,ty:number){
+ let angle=Math.atan2(ty-sy,tx-sx)*180/Math.PI;
+ if(angle>90)angle-=180;else if(angle< -90)angle+=180;
+ return {x:(sx+tx)/2,y:(sy+ty)/2,angle,length:Math.hypot(tx-sx,ty-sy)};
 }
 export function normalize(q:string){return q.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
 export function matchPerson(p:Person,q:string){return normalize([p.name,p.years,p.place,p.occupation,p.summary,p.birthName,...(p.aliases||[]),...(p.events||[]).flatMap(e=>[e.label,e.date,e.place,e.note,e.sources.join(' ')]),...personNotesFor(p.id).flatMap(n=>[n.category,n.text,n.attested,n.place,n.sources.join(' ')]),...partnersOf(p.id).flatMap(u=>[u.date,u.place,u.note])].join(' ')).includes(normalize(q))}

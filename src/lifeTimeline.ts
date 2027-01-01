@@ -13,7 +13,7 @@ export type LifeSpan = {
   label: string;
 };
 
-export function parseLifeSpan(person: Pick<Person, 'years' | 'placeholder'>): LifeSpan {
+export function parseLifeSpan(person: Pick<Person, 'years' | 'placeholder' | 'events'>): LifeSpan {
   const label = person.years.trim();
   if (person.placeholder) return {kind:'unknown',label:'Data nezveřejněna'};
   const s = label.replace(/[–—]/g,'-').replace(/\s+/g,' ').trim();
@@ -21,7 +21,13 @@ export function parseLifeSpan(person: Pick<Person, 'years' | 'placeholder'>): Li
   if ((m=s.match(/^doložen[ay]? (\d{4})$/i))) return {kind:'mention', start:+m[1],label};
   if ((m=s.match(/^křest (\d{4})(\?)?$/i))) return {kind:'baptism',start:+m[1],...(m[2]?{approximate:true}:{}),label};
   if ((m=s.match(/^(?:zemřel[ay]?|úmrtí) (\d{4})$/i))) return {kind:'death',start:+m[1],label};
-  if ((m=s.match(/^asi (\d{4})\s*-\s*(\d{4})$/i)) && +m[2]>=+m[1]) return {kind:'birth-range',start:+m[1],birthLatest:+m[2],approximate:true,label};
+  if ((m=s.match(/^asi (\d{4})\s*-\s*(\d{4})$/i)) && +m[2]>=+m[1]){
+    const [start,end]=[+m[1],+m[2]];
+    // Distinguish an estimated birth-to-death span from a birth-year range.
+    if(person.events?.some(e=>e.kind==='death'&&e.status!=='uncertain'&&Number(e.date.match(/\d{4}$/)?.[0])===end))
+      return {kind:'span',start,end,approximate:true,label};
+    return {kind:'birth-range',start,birthLatest:end,approximate:true,label};
+  }
   if ((m=s.match(/^(\d{4})\s*(?:\/\s*(\d{4})\s*)?-\s*před\s+(\d{4})$/i)) && +m[3]>+m[1]) return {kind:'upper-bound',start:+m[1],birthLatest:m[2]?+m[2]:undefined,end:+m[3],label};
   if ((m=s.match(/^(?:nar\.\s*)?(\d{4})(?:\s*\/\s*(\d{4}))?\s*-\s*(\d{4})$/i)) && +m[3]>=+(m[2]||m[1]) && (!m[2]||+m[2]>=+m[1])) return {kind:'span',start:+m[1],birthLatest:m[2]?+m[2]:undefined,end:+m[3],label};
   if ((m=s.match(/^(?:nar\.\s*|asi\s*)?(\d{4})(?:\s*-\s*\?)?$/i))) return {kind:'birth',start:+m[1],approximate:s.startsWith('asi'),label};
@@ -33,7 +39,7 @@ export function parseLifeSpan(person: Pick<Person, 'years' | 'placeholder'>): Li
 export const YEAR_HEIGHT = 5;
 export const UNKNOWN_CARD_H = 116;
 export const TIMELINE_CARD_W = 230;
-const HORIZONTAL_GAP = 28;
+const HORIZONTAL_GAP = 96;
 const PRIVACY_GAP = 34;
 export type TimeNode = Positioned & {life:LifeSpan;height:number;yearPositioned:boolean;note:string};
 export function lifeTimeline(nodes: Positioned[]) {

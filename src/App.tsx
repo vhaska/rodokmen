@@ -8,6 +8,7 @@ import {byId,matchPerson,related,partnersOf} from './graph';
 import { vitalCoverage } from './facts';
 import { TreeView } from './TreeView';
 import projectHistory from '../research/project-history.md?raw';
+import uiHistory from '../research/ui-history.md?raw';
 import { useTreeView } from './useTreeView';
 import type {ResearchNote} from './researchNotes';
 import {webSources as sources, webResearchNotes as researchNotes, notesForPerson, notesForParentLink, notesForPartnerLink} from './webEvidence';
@@ -115,11 +116,11 @@ function Details({person,onSelect,onClose,includeCollateral}:{person:Person;onSe
 }
 function ProjectHistory(){
  const {lang,t}=useLanguage();
- const entries=projectHistory.split(/^## /m).slice(1).map(block=>{
+ const entries=[projectHistory,uiHistory].flatMap(journal=>journal.split(/^## /m).slice(1)).map(block=>{
   const [heading,...lines]=block.trim().split('\n');
   const [date,...title]=heading.split(' | ');
   return {date,title:title.join(' | '),items:lines.filter(line=>line.startsWith('- ')).map(line=>line.slice(2)),commits:lines.filter(line=>line.startsWith('Commit: ')).map(line=>line.slice(8).trim()).filter(sha=>/^[a-f0-9]{7,40}$/.test(sha))};
- });
+ }).sort((a,b)=>{const key=(date:string)=>date.match(/\d+/g)?.map(Number).reverse().reduce((n,x)=>n*100+x,0)??0;return key(a.date)-key(b.date);});
  return <div className="project-history">{lang!=='cs'&&<p className="original-language">{t("Archivní přepisy a výzkumné záznamy jsou v původním znění.")}</p>}<p className="project-history-intro">{t("Záznamy popisují naši práci na projektu, nikoli data historických událostí. První dny jsou retrospektivně zrekonstruované; další změny se zapisují průběžně.")} <a href="https://github.com/vhaska/rodokmen/blob/main/research/project-history.md" target="_blank" rel="noreferrer">{t("Deník v GitHubu")} <ArrowUpRight size={13}/></a></p>{entries.map((entry,i)=><article key={i} className="project-history-entry"><div className="project-history-date">{entry.date}</div><div className="project-history-body"><h2 lang="cs">{entry.title}</h2><ul lang="cs">{entry.items.map((item,j)=><li key={j}>{item}</li>)}</ul>{entry.commits.length>0&&<div className="project-history-commits">{entry.commits.map(sha=><a key={sha} href={'https://github.com/vhaska/rodokmen/commit/'+sha} target="_blank" rel="noreferrer" title={t("Související změna v GitHubu")}>{sha}<ArrowUpRight size={11}/></a>)}</div>}</div></article>)}</div>;
 }
 type View='tree'|'people'|'sources'|'timeline'|'places'|'research'|'history';

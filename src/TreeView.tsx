@@ -1,10 +1,10 @@
 import { useLanguage } from './LanguageContext';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ReactFlow, Background, BackgroundVariant, Controls, MiniMap, Handle, Position, useReactFlow, useViewport, ReactFlowProvider, type Node, type Edge, type NodeProps } from '@xyflow/react';
+import { ReactFlow, Background, BackgroundVariant, Controls, MiniMap, Handle, Position, BaseEdge, getStraightPath, useReactFlow, useViewport, ReactFlowProvider, type Node, type Edge, type NodeProps, type EdgeProps } from '@xyflow/react';
 import { MapPin, Users, GitFork, Layers, ChevronDown, Download, PanelRightOpen, ArrowLeft, Info, X, Clock } from 'lucide-react';
-import { unions, collateralIds } from './data';
+import { collateralIds } from './data';
 import { branches, confidence, confidenceVisual, confidenceOrder, evidenceStroke, lifeDates, type Person } from './model';
-import { groups, layout, CARD_W, CARD_H } from './graph';
+import { groups, layout, CARD_W, CARD_H, visiblePartnerLinks, marriageLabelGeometry } from './graph';
 import { download, gedcom, graphSvg } from './export';
 import { ALL_GENERATIONS } from './treeView';
 import type { TreeViewController } from './useTreeView';
@@ -33,6 +33,21 @@ function FamilyJunctionNode(){
  </div>
 }
 const nodeTypes={person:PersonNode,junction:FamilyJunctionNode};
+type MarriageGraphEdge=Edge<{date?:string;status:Person['status']},'marriage'>;
+function MarriageEdge({id,sourceX,sourceY,targetX,targetY,style,data}:EdgeProps<MarriageGraphEdge>){
+ const {t,years}=useLanguage();
+ const [path]=getStraightPath({sourceX,sourceY,targetX,targetY});
+ const label=marriageLabelGeometry(sourceX,sourceY,targetX,targetY);
+ const date=data?.date?years(data.date):undefined;
+ return <>
+  <BaseEdge id={id} path={path} style={style}/>
+  {date&&<g transform={`translate(${label.x} ${label.y}) rotate(${label.angle})`} pointerEvents="none">
+   <text className={'marriage-date-label evidence-'+data!.status} y={-7} textAnchor="middle"><title>{t('Sňatek / partnerství')} · {date} · {t(confidence[data!.status])}</title>{date}</text>
+  </g>}
+ </>;
+}
+const edgeTypes={marriage:MarriageEdge};
+
 const fitOptions={padding:{top:'22px',bottom:'24px',left:'24px',right:'24px'},maxZoom:1.15} as const;
 function CenturyAxis({time}:{time:ReturnType<typeof lifeTimeline>}){
  const {t}=useLanguage();
@@ -74,11 +89,16 @@ function Graph({data,selected,onSelect,timeline}:{data:ReturnType<typeof layout>
    return {id:j.id+':child:'+c.id,source:j.id,target:c.id,targetHandle:j.x<=child.x+CARD_W/2?'child-left':'child-right',type:'smoothstep',style:stroke(weakest(c.links.map(r=>r.status)))};
   })
  ]);
- const partnerEdges:Edge[]=unions.flatMap(u=>{const a=data.nodes.find(n=>n.person.id===u.a),b=data.nodes.find(n=>n.person.id===u.b);if(!a||!b||a.y!==b.y)return [];const [left,right]=a.x<b.x?[a,b]:[b,a];if(data.nodes.some(n=>n.y===a.y&&n.x>left.x&&n.x<right.x))return [];const actualLeft=pos.get(left.person.id)!,actualRight=pos.get(right.person.id)!;const [l,r]=actualLeft.x<=actualRight.x?[actualLeft,actualRight]:[actualRight,actualLeft];return [{id:'union-'+u.a+'-'+u.b,source:l.person.id,target:r.person.id,sourceHandle:'spouse-right',targetHandle:'spouse-left',type:'straight',style:{stroke:evidenceStroke(u.status),strokeWidth:2,strokeDasharray:'2 4'}}];});
+ const partnerEdges:MarriageGraphEdge[]=visiblePartnerLinks(data.nodes).map(({union:u,left,right})=>{
+  const actualLeft=pos.get(left.person.id)!,actualRight=pos.get(right.person.id)!;
+  const [l,r]=actualLeft.x<=actualRight.x?[actualLeft,actualRight]:[actualRight,actualLeft];
+  return {id:'union-'+u.a+'-'+u.b,source:l.person.id,target:r.person.id,sourceHandle:'spouse-right',targetHandle:'spouse-left',type:'marriage',data:{date:u.date,status:u.status},style:{stroke:evidenceStroke(u.status),strokeWidth:2,strokeDasharray:'2 4'}};
+ });
+
  return [...parentEdges,...familyEdges,...partnerEdges];
  },[data,positioned,timeline,showLinks,junctions]);
  useEffect(()=>{let frame=0;const fit=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>time?rf.fitBounds({x:0,y:0,width:time.width,height:time.height},{padding:{top:'32px',bottom:'28px',left:'82px',right:'24px'},duration:200}):rf.fitView({...fitOptions,duration:200}))};fit();const observer=new ResizeObserver(fit);if(surface.current)observer.observe(surface.current);return()=>{observer.disconnect();cancelAnimationFrame(frame)}},[data,rf,time]);
- return <div ref={surface} className={'graph-surface '+(timeline?'chronological-graph':'')}><ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} onNodeClick={(_,n)=>{if(n.type==="person")onSelect(n.id)}} fitView={!timeline} fitViewOptions={fitOptions} minZoom={timeline ? .025 : .12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
+ return <div ref={surface} className={'graph-surface '+(timeline?'chronological-graph':'')}><ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} edgeTypes={edgeTypes} onNodeClick={(_,n)=>{if(n.type==="person")onSelect(n.id)}} fitView={!timeline} fitViewOptions={fitOptions} minZoom={timeline ? .025 : .12} maxZoom={2.2} nodesConnectable={false} nodesDraggable={false} elementsSelectable={true} proOptions={{hideAttribution:true}} zoomOnScroll panOnDrag>
  <Background variant={BackgroundVariant.Dots} gap={21} size={1} color="var(--dots)"/>
  <Controls position="bottom-left" showInteractive={false} aria-label={t("Ovládání grafu")}/>
  <MiniMap position="bottom-right" pannable zoomable nodeColor={n=>n.type==="person"?evidenceStroke((n.data as GraphNode['data']).person.status):"transparent"} maskColor="var(--minimap-mask)" style={{width:130,height:90}}/>

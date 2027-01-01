@@ -1,5 +1,5 @@
 # Aktuální priority výzkumu
-1. Chybějící přesná úmrtí a místa úmrtí nejbližších přímých předků.
+1. Chybějící přesná úmrtí, místa úmrtí a věk dožití nejbližších přímých předků, nyní výslovně přednostně otcovská linie: Terezie Meisl, Josef Svoboda mladší a Františka Bednářová/Svobodová; poté jejich přímí předkové včetně větve Bednář/Vavruška. Pokud se sňatek ukáže časově náročný nebo je nedostupný originál, zaznamenej pokrytí a překážku a přejdi na další úmrtí. Sňatky zůstávají v backlogu.
 2. V každé dávce samostatná větev Walschových (Johanna Walsch a její předci včetně doložených Schlögelových); Sklené/Glaselsdorf, varianty Walsch, Welsch, Walch, Walsh. Využij dostupné indexy 1688–1784 a protokoly.
 3. Chybějící narození/křty a oddavky přímých předků, zejména sňatky, které doloží další rodičovskou generaci.
 4. Rozšiř ostatní přímé větve a kontroluj rozpory. Vedlejší osoby pouze jako důkazní vodítko, již zaznamenané ponech oddělené.

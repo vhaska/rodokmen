@@ -80,6 +80,14 @@
       "issue": 12,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T11:33:02.000Z"
+    },
+    {
+      "caseId": "matyas-szalay-baptism-accdc46a718366e9",
+      "version": "7aa25fc209b135c6",
+      "choice": "confirmed",
+      "issue": 14,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T11:33:20.000Z"
     }
   ]
 }

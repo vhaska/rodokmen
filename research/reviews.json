@@ -16,6 +16,14 @@
       "issue": 4,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T08:59:45.000Z"
+    },
+    {
+      "caseId": "mathias-walsch-death-5d47cf4f342b1cc5",
+      "version": "723f8c3c48b8cffc",
+      "choice": "confirmed",
+      "issue": 5,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T09:07:08.000Z"
     }
   ]
 }

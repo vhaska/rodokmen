@@ -43,3 +43,5 @@ Dokumentace se udržuje spolu s kódem a daty. Pokud se změní způsob zobrazen
 - [Strojově čitelné CSV](../exports/) a [GEDCOM](../public/rodokmen.ged).
 
 - [Automatizace výzkumu](research-automation.md): plánování, evidence snímků, indexace, audit, statistiky a ochrana souběžných změn.
+
+- [Ověřování historických údajů](reviews.md) – pracovní fronta kandidátních dat, lidská kontrola, záznam rozhodnutí a nasazení.

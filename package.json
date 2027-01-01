@@ -6,7 +6,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "node --experimental-strip-types scripts/validate.mts && node --experimental-strip-types scripts/validate-marriage.mts && node --experimental-strip-types scripts/validate-gedcom.mts && node --experimental-strip-types scripts/archive.mts --check && node scripts/validate-research.mjs && node --experimental-strip-types scripts/research.mts check",
+    "test": "node --experimental-strip-types scripts/validate.mts && node --experimental-strip-types scripts/validate-marriage.mts && node --experimental-strip-types scripts/validate-gedcom.mts && node --experimental-strip-types scripts/archive.mts --check && node scripts/validate-research.mjs && node --experimental-strip-types scripts/research.mts check && node --experimental-strip-types scripts/validate-reviews.mts",
     "archive": "node --experimental-strip-types scripts/archive.mts --write",
     "research:plan": "node --experimental-strip-types scripts/research.mts plan",
     "research:stats": "node --experimental-strip-types scripts/research.mts stats",

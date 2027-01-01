@@ -4,6 +4,8 @@ export type Translation = readonly [german:string,english:string];
 
 // Czech source labels are keys: changed/unknown source wording falls back to the original.
 const rows = `
+Ověřování|Überprüfung|Verification
+Kontrola kandidátních dat a jejich pramenů.|Überprüfung möglicher Daten und ihrer Quellen.|Review candidate dates and their sources.
 tkadlec / zemědělský dělník / domkář|Weber / Landarbeiter / Häusler|weaver / agricultural labourer / cottager
 Datum a místo uvedeny v úmrtním zápisu, původní rodný zápis dosud chybí.|Datum und Ort im Sterbeeintrag; Geburtseintrag fehlt noch.|Date and place recorded in the death entry; original birth record still missing.
 Shoda s K2 podle manželky a přesného data sňatku.|Übereinstimmung mit K2 durch Ehefrau und genaues Heiratsdatum.|Matches K2 by wife and exact marriage date.

@@ -24,6 +24,14 @@
       "issue": 5,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T09:07:08.000Z"
+    },
+    {
+      "caseId": "jan-1818-death-b805a3fe4690ce44",
+      "version": "c89986570b405509",
+      "choice": "confirmed",
+      "issue": 6,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T09:07:19.000Z"
     }
   ]
 }

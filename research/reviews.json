@@ -112,6 +112,14 @@
       "issue": 17,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T11:33:56.000Z"
+    },
+    {
+      "caseId": "vaclav-kucera-1842-birth-eae136354f93bc38",
+      "version": "7e1bf135d50083d7",
+      "choice": "confirmed",
+      "issue": 18,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T11:34:21.000Z"
     }
   ]
 }

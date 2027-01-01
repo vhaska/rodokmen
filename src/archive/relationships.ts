@@ -1,16 +1,20 @@
 import type { Relationship, Union, Confidence } from '../model.ts';
 const r=(parent:string,child:string,status:Confidence,sources:string[],note?:string):Relationship=>({parent,child,status,sources,note});
 export const directRelationships:Relationship[]=[
+  r("anna-vavruska-petrov","terezie-vavruska","documented",["H34"]),
+  r("jan-vavruska-petrov","terezie-vavruska","documented",["H34"]),
+  r("barbara-bednar-hodonin","josef-bednar-petrov","documented",["H34"]),
+  r("josef-bednar-hodonin","josef-bednar-petrov","documented",["H34"]),
   r('pavel-svoboda-rosicka','josef-svoboda-rosicka-vymenkar','documented',['H23','H25']),
   r('terezie-svoboda-1824','josef-svoboda-rosicka-vymenkar','documented',['H23','H25']),
   r('frantisek-machacek-rosicka','marie-machackova','documented',['H23']),
   r('mariana-witek-rosicka','marie-machackova','documented',['H23']),
   r('josef-svoboda-rosicka-otec','frantiska-svobodova','documented',['H17','H20']),
   r('frantiska-bednarova','frantiska-svobodova','documented',['H17','H20']),
-  r('josef-svoboda-rosicka-vymenkar','josef-svoboda-rosicka-otec','documented',['H17']),
-  r('marie-machackova','josef-svoboda-rosicka-otec','documented',['H17']),
-  r('josef-bednar-petrov','frantiska-bednarova','documented',['H17']),
-  r('terezie-vavruska','frantiska-bednarova','documented',['H17']),
+  r("josef-svoboda-rosicka-vymenkar","josef-svoboda-rosicka-otec","documented",["H17", "H32"]),
+  r("marie-machackova","josef-svoboda-rosicka-otec","documented",["H17", "H32"]),
+  r("josef-bednar-petrov","frantiska-bednarova","documented",["H17", "H32"]),
+  r("terezie-vavruska","frantiska-bednarova","documented",["H17", "H32"]),
 
   r('andreas-walsch-1718','mathes-walsch-1718','documented',['W7'],'Otec jmenován v přepisu sňatku; konkrétní identita staršího Andrease zůstává otevřená.'),
   r('valentin-schlogel-1718','christina-schlogel','documented',['W7'],'Otec jmenován v přepisu sňatku.'),
@@ -47,8 +51,8 @@ export const directRelationships:Relationship[]=[
   r('frantiska-kinclova','josef-kucera','probable',['K2','K3']),
   r('vaclav-kucera-st','vaclav-kucera-1842','documented',['K3']),r('katerina-kucerova','vaclav-kucera-1842','documented',['K3'],'Rodné příjmení matky nejisté.'),
   r('jiri-kincl','frantiska-kinclova','documented',['K3']),r('katerina-vit','frantiska-kinclova','documented',['K3'],'Čtení rodného příjmení nejisté.'),
-  r('vilem-sterba','vera-1940','family',['ST1']),r('vincenc-sterba','vilem-sterba','family',['ST1']),
-  r('fabian-sterba','vincenc-sterba','family',['ST1']),r('antonie-skrobova','vincenc-sterba','family',['ST1']),
+  r('vilem-sterba','vera-1940','family',['ST1']),r('vincenc-sterba','vilem-sterba','probable',['ST1','ST6'],'Shodný dům č. 41 a datum sňatku před narozením; ověřit Vilémův rodný zápis.'),r('antonie-kralova','vilem-sterba','probable',['ST1','ST6'],'Doložená manželka Vincence v době před narozením Viléma, shodné bydliště. Mateřství ověřit vlastním rodným zápisem.'),
+  r('fabian-sterba','vincenc-sterba','documented',['ST1','ST6']),r('antonie-skrobova','vincenc-sterba','documented',['ST1','ST6'],'Matka jmenována v oddavkách; nejistý pravopis rodného příjmení.'),
   r('frantisek-1932','public-mother','family',['R1']),r('marie-1930','public-mother','family',['R1']),
   r('adolf-1934','public-father','family',['R1']),r('vera-1940','public-father','family',['R1']),
   r('public-mother','public-root','family',['R1']),r('public-father','public-root','family',['R1'])
@@ -67,11 +71,13 @@ export const collateralRelationships:Relationship[]=[
 export const relationships:Relationship[]=[...directRelationships,...collateralRelationships];
 const u=(a:string,b:string,status:Confidence,sources:string[],date?:string,note?:string,place?:string):Union=>({a,b,status,sources,date,note,place});
 export const unions:Union[]=[
- u('josef-svoboda-rosicka-otec','frantiska-bednarova','documented',['H17','H20']),
+ u("josef-bednar-hodonin","barbara-bednar-hodonin","documented",["H34"],undefined,undefined,undefined),
+ u("jan-vavruska-petrov","anna-vavruska-petrov","documented",["H34"],undefined,undefined,undefined),
+ u("josef-svoboda-rosicka-otec","frantiska-bednarova","documented",["H17", "H20", "H32", "H33"],"20. 11. 1877","Ženich 30 let, nevěsta 19 let; otec nevěsty udělil svolení.","Petrov, farnost Sulíkov"),
  u('pavel-svoboda-rosicka','terezie-svoboda-1824','documented',['H23','H25']),
  u('frantisek-machacek-rosicka','mariana-witek-rosicka','documented',['H23']),
  u('josef-svoboda-rosicka-vymenkar','marie-machackova','documented',['H17','H23','H24'],'16. 2. 1848',undefined,'Rozsíčka, farnost Sulíkov'),
- u('josef-bednar-petrov','terezie-vavruska','documented',['H17']),
+ u("terezie-vavruska","josef-bednar-petrov","documented",["H17", "H32", "H34", "H35"],"20. 11. 1849",undefined,"Petrov, farnost Sulíkov"),
 
  u('mathes-walsch-1718','christina-schlogel','documented',['W7'],'23. 11. 1718','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),
  u('josef-walsch-1725','johanna-fuchs','documented',['W4'],'11. 1. 1750','Přepis matriky Skleného, nikoli originální snímek.','Sklené'),
@@ -86,11 +92,12 @@ export const unions:Union[]=[
  u('tomas-1894','anna-gazdova','uncertain',['S3','S4'],'15. 5. 1923?','Přípis dokládá Tomášův sňatek s vdovou Annou, pravděpodobně Fuzia; její ztotožnění s Annou Gazdovou zatím neověřeno.','Huty'),
  u('michal-jakda','anna-vakano','documented',['G2'],'9. 5. 1892',undefined,'Huty'),u('vaclav-peterka','marie-peterkova','documented',['K1']),u('frantisek-1906','josefa-peterkova','documented',['K1'],'29. 4. 1930',undefined,'Svojanov, farní kostel'),
  u('frantisek-1932','marie-1930','family',['S4'],'29. 12. 1956',undefined,'Lutín'),
- u('josef-kucera','josefa-krcilova','documented',['K2'],'6. 10. 1896',undefined,'Sulkovec'),
+ u('josef-kucera','josefa-krcilova','documented',['K2','K5'],'6. 10. 1896',undefined,'Sulkovec'),
  u('vaclav-kucera-1842','frantiska-kinclova','documented',['K3'],'4. 10. 1868',undefined,'Rybné'),
  u('vaclav-kucera-st','katerina-kucerova','documented',['K3']),
  u('jiri-kincl','katerina-vit','documented',['K3']),
  u('ignac-krcil','josefa-dvorakova','documented',['K2']),
- u('fabian-sterba','antonie-skrobova','family',['ST1']),
+ u('fabian-sterba','antonie-skrobova','documented',['ST1','ST6']),
+ u('vincenc-sterba','antonie-kralova','documented',['ST5','ST6'],'4. 2. 1902','Ženich svobodný, nevěsta vdova po Janu Škrobovi.','Křetín'),
  u('public-mother','public-father','family',['R1'])
 ];

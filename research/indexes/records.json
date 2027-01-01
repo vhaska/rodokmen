@@ -67,6 +67,71 @@
       "evidence": "research/death-research.md",
       "reading": "original",
       "note": "Narození i křest H29; totožnost s Pavlem Svobodou pravděpodobná, vazba rodičů dosud vyžaduje potvrzení."
+    },
+    {
+      "id": "st3-1922",
+      "book": "MZA:Křetín:405",
+      "frame": 35,
+      "kind": "death",
+      "date": "1922-04-29",
+      "place": "Prostřední Poříčí č. 54",
+      "names": [
+        "Vincenc Štěrba"
+      ],
+      "url": "https://www.mza.cz/actapublica/matrika/detail/13717?image=216000010-000253-003368-000000-000405-000000-00-00350.jp2",
+      "evidence": "research/sterba-2027-01-01.md",
+      "reading": "original",
+      "note": "Vyloučený jmenovec, zedník *1864."
+    },
+    {
+      "id": "st4-1941",
+      "book": "MZA:Křetín:405",
+      "frame": 44,
+      "kind": "death",
+      "date": "1941-03-10",
+      "place": "Prostřední Poříčí č. 20",
+      "names": [
+        "Vincenc Štěrba"
+      ],
+      "url": "https://www.mza.cz/actapublica/matrika/detail/13717?image=216000010-000253-003368-000000-000405-000000-00-00440.jp2",
+      "evidence": "research/sterba-2027-01-01.md",
+      "reading": "original",
+      "note": "*16. 11. 1871 Sychotín."
+    },
+    {
+      "id": "st5-1936",
+      "book": "MZA:Křetín:405",
+      "frame": 42,
+      "kind": "death",
+      "date": "1936-02-23",
+      "place": "Prostřední Poříčí č. 20",
+      "names": [
+        "Antonie Štěrbová",
+        "Antonie Králová",
+        "Vincenc Štěrba"
+      ],
+      "url": "https://www.mza.cz/actapublica/matrika/detail/13717?image=216000010-000253-003368-000000-000405-000000-00-00420.jp2",
+      "evidence": "research/sterba-2027-01-01.md",
+      "reading": "original",
+      "note": "*15. 4. 1867 Křetín."
+    },
+    {
+      "id": "st6-1902",
+      "book": "MZA:Křetín:401",
+      "frame": 113,
+      "kind": "marriage",
+      "date": "1902-02-04",
+      "place": "Křetín / Prostřední Poříčí č. 41",
+      "names": [
+        "Vincenc Štěrba",
+        "Antonie Králová",
+        "Fabián Štěrba",
+        "Antonie Škrobová"
+      ],
+      "url": "https://www.mza.cz/actapublica/matrika/detail/3215?image=216000010-000253-003368-000000-000401-000000-00-B02133-01130.jp2",
+      "evidence": "research/sterba-2027-01-01.md",
+      "reading": "original",
+      "note": "Rodiče ženicha: Fabián již zemřel, Antonie žila; čtení rodného příjmení ověřit."
     }
   ]
 }

@@ -8,6 +8,59 @@
 1 SUBM @SUB1@
 0 @SUB1@ SUBM
 1 NAME Rodinný archiv
+0 @IB1E918AF@ INDI
+1 NAME Josef /Bednář/
+1 NAME Joseph /Bednarz/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Josef Bednář; doložen 1849; Doloženo v prameni; Otec Josefa Bednáře, sedlák v Hodoníně u Kunštátu podle H34. Dne 20. 11. 1849 udělil písemné svolení ke sňatku syna; vlastní narození, sňatek a úmrtí neznámé.
+1 OCCU sedlák
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Hodonín u Kunštátu
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 NOTE Rodinný stav; Doloženo k datu: 20. 11. 1849; Petrov; Doloženo v prameni; Písemně svolil ke sňatku nezletilého syna Josefa; otec tehdy naživu.; Prameny: H34
+1 NOTE Povolání a společenský stav; Doloženo k datu: 20. 11. 1849; Hodonín u Kunštátu; Doloženo v prameni; Sedlák (Bauer) v Hodoníně.; Prameny: H34
+1 NOTE Výzkum: Rodiče Josefa Bednáře z Hodonína; H34 jmenuje Josefa Bednáře, sedláka, a Barboru z Hodonína. Rodné příjmení matky zatím nejisté.; Další krok: Hledat narození syna Josefa přibližně 1827, rodičovský sňatek před
+2 CONC  1827 a jejich úmrtí. Nepřipojit další generaci bez shody.; prameny H34, H35
+1 FAMS @F84E81131@
+0 @IB2D15F23@ INDI
+1 NAME Jan /Vavruška/
+1 NAME Johann /Wawruschka/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 SEX M
+1 NOTE Jan Vavruška; doložen 1849; Doloženo v prameni; Johann Wawruschka, podsedník v Petrově, otec Terezie. Dne 20. 11. 1849 udělil písemné svolení ke sňatku dcery; další životní data neznámá.
+1 OCCU podsedník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Petrov č. 5
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 NOTE Rodinný stav; Doloženo k datu: 20. 11. 1849; Petrov; Doloženo v prameni; Písemně svolil ke sňatku nezletilé dcery Terezie; otec tehdy naživu.; Prameny: H34
+1 NOTE Povolání a společenský stav; Doloženo k datu: 20. 11. 1849; Petrov; Doloženo v prameni; Podsedník (Podsedler) v Petrově.; Prameny: H34
+1 NOTE Výzkum: Rodiče Terezie Vavruškové z Petrova; H34 jmenuje Jana Vavrušku, podsedníka, a Annu. Příjmení matky pracovně Halwa.; Další krok: Hledat narození Terezie přibližně 1828 v Petrově č. 5; příjmení matky ověřit vlast
+2 CONC ním zápisem a poté sňatek rodičů před 1828.; prameny H34, H35
+1 FAMS @F1355F7E6@
+0 @I714012A5@ INDI
+1 NAME Barbora /Bednářová/
+1 SEX F
+1 NOTE Barbora Bednářová; doložena 1849; Doloženo v prameni; Matka Josefa Bednáře podle H34, žena Josefa Bednáře z Hodonína. Otec patrně František, jeho příjmení v zápisu nejisté; rodné příjmení Barbory ověřit. Životní dat
+2 CONC a neznámá.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Hodonín u Kunštátu
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 NOTE Jméno a jazyk; Doloženo k datu: 20. 11. 1849; Hodonín u Kunštátu; Pravděpodobné; Barbara, v rubrice matky je patrně uveden otec Franz; jeho příjmení neověřeno. Zmíněn Hodonín.; Prameny: H34
+1 NOTE Výzkum: Rodiče Josefa Bednáře z Hodonína; H34 jmenuje Josefa Bednáře, sedláka, a Barboru z Hodonína. Rodné příjmení matky zatím nejisté.; Další krok: Hledat narození syna Josefa přibližně 1827, rodičovský sňatek před
+2 CONC  1827 a jejich úmrtí. Nepřipojit další generaci bez shody.; prameny H34, H35
+1 FAMS @F84E81131@
+0 @I4A4ED522@ INDI
+1 NAME Anna /Vavrušková/
+1 SEX F
+1 NOTE Anna Vavrušková; doložena 1849; Doloženo v prameni; Matka Terezie podle H34, žena Jana Vavrušky. Rodné příjmení pracovně čteno Halwa, místo původu neověřeno. Vlastní životní data neznámá.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Petrov
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 NOTE Jméno a jazyk; Doloženo k datu: 20. 11. 1849; Petrov; K ověření; Rodné příjmení pracovně Halwa; původ a čtení ověřit v dalších zápisech.; Prameny: H34
+1 NOTE Výzkum: Rodiče Terezie Vavruškové z Petrova; H34 jmenuje Jana Vavrušku, podsedníka, a Annu. Příjmení matky pracovně Halwa.; Další krok: Hledat narození Terezie přibližně 1828 v Petrově č. 5; příjmení matky ověřit vlast
+2 CONC ním zápisem a poté sňatek rodičů před 1828.; prameny H34, H35
+1 FAMS @F1355F7E6@
 0 @I52D0CEA2@ INDI
 1 NAME Andreas /Walsch/
 1 SEX M
@@ -138,7 +191,7 @@
 1 SOUR @SW1@
 2 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
 1 SOUR @SW2@
-2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+2 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
 1 SOUR @SW3@
 2 PAGE Sklené, snímek 29, zápis 13. 1. 1803
 1 SOUR @SW10@
@@ -196,7 +249,7 @@
 1 SOUR @SW1@
 2 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
 1 SOUR @SW2@
-2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+2 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
 1 SOUR @SW3@
 2 PAGE Sklené, snímek 29, zápis 13. 1. 1803
 1 SOUR @SW4@
@@ -204,7 +257,7 @@
 1 SOUR @SW6@
 2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515
 1 SOUR @SW11@
-2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+2 PAGE Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna
 1 SOUR @SW12@
 2 PAGE Sklené, matrika zemřelých M29-2392 (1784–1856), snímek 62/89, levá strana, třetí zápis v dubnu 1836
 1 CHR
@@ -219,37 +272,44 @@
 2 NOTE Pravděpodobné; Originální zápis: 75 let, výměnkář; shoda věku s W1 a čp. s W2.
 2 SOUR @SW12@
 3 PAGE Sklené, matrika zemřelých M29-2392 (1784–1856), snímek 62/89, levá strana, třetí zápis v dubnu 1836
+1 NOTE Vyznání; Doloženo k datu: 19. 7. 1789; Sklené č. 6; Pravděpodobné; V oddacím zápisu W2 katolický svobodný ženich, 26 let, aus Glaslsdorf; přiřazení k otci předkyně silně pravděpodobné.; Prameny: W2, W11
 1 NOTE Povolání a společenský stav; Doloženo k datu: 8. 4. 1836; Sklené č. 6; Pravděpodobné; Bauernauszügler (výměnkář). Přesná data předání usedlosti ani majetkové poměry nejsou známy.; Prameny: W12
 1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
-2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
-2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?) zůstává nejisté. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobn
-2 CONC á díky čp. a věku.; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat př
-2 CONC ípadné stejnojmenné rodiny; W12 je již doložen originálem.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
+2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Originály W2 a W11 ověřeny 1. 1. 2027: křest Johanny 21. 5. 1792 uvádí Mathese a Barbaru Schestagin v č. 6, shodné rodné příjmení má n
+2 CONC evěsta W2; přímý ARK doplněn. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobná díky čp. a věku.; Další krok: Hledat k
+2 CONC řest Barbary Schestag přibližně 1764–1766. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat případné stejnojmenné rodiny; W12 je již doložen originálem.; prameny 
+2 CONC H5, W1, W2, W3, W4, W6, W10, W11, W12
 1 FAMC @FC96B18FC@
 2 STAT challenged
 2 NOTE Josef Walsch: Pravděpodobné (Křest W1 dokládá rodiče Mathiase 1761; identitu s otcem Johanny podporují dům, křest Apollonie a kandidátní křest Johanny W11.); Johanna Fuchs: Pravděpodobné (Křest W1 jmenuje matku Johannu, sňate
 3 CONC k W4 uvádí její rodné příjmení. Jde o silně pravděpodobnou identitu s rodiči Mathiase známého z H5.)
 1 FAMS @F62F4E1B1@
 0 @IFE1D1649@ INDI
-1 NAME Barbara
+1 NAME Barbara /Schestag/
+1 NAME Barbara /Schestagin/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
+1 NAME Barbara /Walsch/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX F
-1 NOTE Barbara; asi 1765; Pravděpodobné; Manželka Mathese Walsche podle sňatku 19. 7. 1789, nevěsta měla 24 let. Pravděpodobná matka Johanny pokřtěné 21. 5. 1792 ve Skleném č. 6. Rodné příjmení Schrey (?) je nejisté čtení, nikol
-2 CONC i potvrzený údaj; datum narození a úmrtí neznámé.
+1 NOTE Barbara Schestag; asi 1765; Pravděpodobné; Manželka Mathese Walsche podle sňatku 19. 7. 1789, nevěsta měla 24 let. Rodné příjmení Schestag (v zápisech Schestagin) potvrzují dva originály W2 a W11; dřívější čtení Schrey by
+2 CONC lo chybné. Pravděpodobná matka Johanny pokřtěné 21. 5. 1792 v č. 6; totožnost s matkou předkyně H5 ještě ověřit. Narození asi 1765 je odhad, úmrtí neznámé.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené č. 6
 1 SOUR @SW2@
-2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+2 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
 1 SOUR @SW11@
-2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+2 PAGE Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna
 1 BIRT
 2 DATE ABT 1765
 2 NOTE Pravděpodobné; Věk nevěsty při sňatku 24 let; odhad, nikoliv křest.
 2 SOUR @SW2@
-3 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+3 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
+1 NOTE Vyznání; Doloženo k datu: 19. 7. 1789; Sklené č. 6; Doloženo v prameni; Katolická svobodná nevěsta, 24 let; uváděna aus Glaslsdorf, což nedokládá rodiště.; Prameny: W2
+1 NOTE Jméno a jazyk; Doloženo k datu: 19. 7. 1789; Sklené č. 6; Doloženo v prameni; Barbara Schestagin v obou originálních zápisech W2 a W11; dobový ženský tvar Schestag. Dřívější čtení Schrey opraveno.; Prameny: W2, W11
 1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
-2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
-2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?) zůstává nejisté. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobn
-2 CONC á díky čp. a věku.; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat př
-2 CONC ípadné stejnojmenné rodiny; W12 je již doložen originálem.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
+2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Originály W2 a W11 ověřeny 1. 1. 2027: křest Johanny 21. 5. 1792 uvádí Mathese a Barbaru Schestagin v č. 6, shodné rodné příjmení má n
+2 CONC evěsta W2; přímý ARK doplněn. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobná díky čp. a věku.; Další krok: Hledat k
+2 CONC řest Barbary Schestag přibližně 1764–1766. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat případné stejnojmenné rodiny; W12 je již doložen originálem.; prameny 
+2 CONC H5, W1, W2, W3, W4, W6, W10, W11, W12
 1 FAMS @F62F4E1B1@
 0 @IC47CE704@ INDI
 1 NAME Johann /Haschke/
@@ -311,32 +371,32 @@
 1 NAME Johana /Válšová/
 2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX F
-1 NOTE Johanna Walsch; křest 1792?; Doloženo v prameni; Také Johana Válšová. Dcera Mathiase Walsche a matka Jana Antonína podle H5. Kandidátní křest 21. 5. 1792 ve Skleném č. 6 uvádí otce Mathese a matku Barbaru; silná shoda se sňat
-2 CONC kem 1789, avšak přímý odkaz na křest a vlastní sňatek s učitelem chybí.
+1 NOTE Johanna Walsch; křest 1792?; Doloženo v prameni; Také Johana Válšová. Dcera Mathiase Walsche a matka Jana Antonína podle H5. Originální křest W11 z 21. 5. 1792 ve Skleném č. 6 uvádí otce Mathese a matku Barbaru Schestagin. Shod
+2 CONC u s W2 podporuje jméno rodičů a dům. Totožnost s ženou učitele zůstává silně pravděpodobná, vlastní sňatek a úmrtí chybí.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sklené
 1 SOUR @SH3@
 2 PAGE Bělá nad Svitavou, Vítějeves č. 44, kniha 40910, snímek 39/131, třetí řádek
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
 1 SOUR @SW2@
-2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+2 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
 1 SOUR @SW11@
-2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+2 PAGE Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna
 1 CHR
 2 DATE 21 MAY 1792
 2 PLAC Sklené č. 6
 2 NOTE Pravděpodobné
 2 SOUR @SW11@
-3 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
-1 NOTE Vyznání; Doloženo k datu: 21. 5. 1792; Sklené č. 6; Pravděpodobné; Kandidátní křestní zápis označuje katolické vyznání; přiřazení ke skutečné předkyni a přesný snímek ještě ověřit.; Prameny: W11
+3 PAGE Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna
+1 NOTE Vyznání; Doloženo k datu: 21. 5. 1792; Sklené č. 6; Pravděpodobné; Originál W11 označuje katolické vyznání; přiřazení ke skutečné předkyni ještě ověřit.; Prameny: W11
 1 NOTE Výzkum: Návaznost Mathiase Walsche na Johannu Haschke; W1: Mathias 1761, rodiče Josef a Johanna; W2: ženich Mathes 1789 z č. 6, 26 let, nevěsta Barbara, 24 let; W3: křest Apollonie 1803 jmenuje dědečka Josefa. W6: Josef zemřel jako
-2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Dříve přečtený kandidátní křest Johanny 21. 5. 1792 (W11, snímek 13, vpravo, šestý zápis) uvádí Mathese a Barbaru v č. 6; přímý A
-2 CONC RK zatím chybí. Rodné příjmení Barbary snad Schrey (?) zůstává nejisté. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobn
-2 CONC á díky čp. a věku.; Další krok: Znovu otevřít W11, získat přesný ARK a ověřit čtení Barbary ze sňatku W2. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat př
-2 CONC ípadné stejnojmenné rodiny; W12 je již doložen originálem.; prameny H5, W1, W2, W3, W4, W6, W10, W11, W12
+2 CONC  sedlák č. 6. W4 dokládá rodné příjmení Fuchs. H5 uvádí Mathiase jako otce Johanny. Originály W2 a W11 ověřeny 1. 1. 2027: křest Johanny 21. 5. 1792 uvádí Mathese a Barbaru Schestagin v č. 6, shodné rodné příjmení má n
+2 CONC evěsta W2; přímý ARK doplněn. W12: originál úmrtí Mathiase Walsche 8. 4. 1836, dům č. 6, 75 let, výměnkář, potvrzen 31. 12. 2026; totožnost s otcem Johanny je silně pravděpodobná díky čp. a věku.; Další krok: Hledat k
+2 CONC řest Barbary Schestag přibližně 1764–1766. Doložit sňatek Johanny s učitelem, porovnat rodiče, čp. a věk. Dohledat úmrtí Barbary a Johanny a porovnat případné stejnojmenné rodiny; W12 je již doložen originálem.; prameny 
+2 CONC H5, W1, W2, W3, W4, W6, W10, W11, W12
 1 FAMC @F62F4E1B1@
 2 STAT challenged
-2 NOTE Mathias Walsch: Doloženo v prameni; Barbara: Pravděpodobné (Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.)
+2 NOTE Mathias Walsch: Doloženo v prameni; Barbara Schestag: Pravděpodobné (Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.)
 1 FAMS @FD603A63C@
 0 @I45BE94C1@ INDI
 1 NAME Johann Anton /Haschke/
@@ -422,8 +482,8 @@
 1 NOTE Rodinný stav; Doloženo k datu: 28. 6. 1897; Vítějeves; Doloženo v prameni; Při sňatku syna výslovně dosud žijící, vdova po Janu Haške. H15 je až pozdější kandidát úmrtí, totožnost stále neověřena.; Prameny: H20
 1 NOTE Vyznání; Doloženo k datu: 28. 6. 1897; Vítějeves; Doloženo v prameni; Katolička podle oddacího zápisu syna.; Prameny: H20
 1 NOTE Výzkum: Kandidátní úmrtí Terezie Haškové 8. 8. 1902; H15: rejstřík jmenuje Terezii Haškovou, výměnkářku z Vítějevse č. 34. Manžel Jan zemřel 1889 v č. 44 (H10). Sčítání 1900 v č. 34 ani 44 Terezii neztotožnilo. H20 
-2 CONC potvrzuje, že Terezie žila 28. 6. 1897. Rejstřík neuvádí věk ani rodné jméno; totožnost zůstává otevřená.; Další krok: Dohledat matriku zemřelých, knihu E, s. 12 (1902), porovnat rodné příjmení, věk, stav, manžela a 
-2 CONC poslední bydliště. Nezapisovat 1902 jako potvrzený rok úmrtí.; prameny H10, H15, H20
+2 CONC potvrzuje, že Terezie žila 28. 6. 1897. Rejstřík neuvádí věk ani rodné jméno; totožnost zůstává otevřená.; Další krok: FamilySearch pro Bělou nad Svitavou nabízí originály jen do 1897; ověřit umístění knihy E, s. 12
+2 CONC  (1902) v archivu nebo na matričním úřadě, porovnat rodné příjmení, věk, stav, manžela a poslední bydliště. Nezapisovat 1902 jako potvrzený rok úmrtí.; prameny H10, H15, H20
 1 NOTE Výzkum: Rodiče a původ Terezie Meislové; H3 uvádí Terezii jako matku Adolfa; identifikace nevěsty 1860 a čtení jména jejího otce nejsou definitivní.; Další krok: Přečíst jméno otce a místo původu přímo v H4; podle věku
 2 CONC  a obce hledat její křest, porovnat rodiče a doložit jejich sňatek.; prameny H3, H4
 1 FAMS @F15165C74@
@@ -518,51 +578,72 @@
 0 @IAC7E3386@ INDI
 1 NAME Josef /Svoboda/
 1 SEX M
-1 NOTE Josef Svoboda; doložen 1878; Doloženo v prameni; Gruntovník v Rozsíčce, otec Františky narozené roku 1878; syn Josefa Svobody a Marie rozené Macháček.
+1 NOTE Josef Svoboda; doložen 1877–1878; Doloženo v prameni; Čtvrtláník a svobodný katolík, 30 let při sňatku 20. 11. 1877 v Petrově (H32). Gruntovník v Rozsíčce, otec Františky narozené roku 1878; syn Josefa Svobody a Mariany Mach
+2 CONC áčkové. Narození hledat přibližně 1847–1848, přesný údaj neověřen.
 1 OCCU gruntovník
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rozsíčka č. 2
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
 1 SOUR @SH20@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), oddíl Rozsíčka, 28. 6. 1897, s. 60, snímek 81/169, první zápis vlevo
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+1 SOUR @SH33@
+2 PAGE Římskokatolická farnost Sulíkov, rejstřík oddaných č. 817 (1850–1949), B, snímek 4/42, levá strana, odkaz Petrov s. 39; strana rejstříku neověřena
 1 DEAT
 2 DATE BEF 28 JUN 1897
 2 NOTE Doloženo v prameni; Při sňatku dcery výslovně uveden jako již zemřelý; přesné datum a místo neznámé.
 2 SOUR @SH20@
 3 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), oddíl Rozsíčka, 28. 6. 1897, s. 60, snímek 81/169, první zápis vlevo
+1 NOTE Kmotři a svědci; Doloženo k datu: 20. 11. 1877; Petrov; Doloženo v prameni; Svědek Jan Blaha, rolník z Rozsíčky; druhý svědek Josef, tkadlec z Petrova, příjmení neověřeno.; Prameny: H32
+1 NOTE Vyznání; Doloženo k datu: 20. 11. 1877; Petrov; Doloženo v prameni; Katolík podle vlastního oddacího zápisu.; Prameny: H32
+1 NOTE Povolání a společenský stav; Doloženo k datu: 20. 11. 1877; Rozsíčka č. 2; Doloženo v prameni; Čtvrtláník v Rozsíčce č. 2, 30 let, svobodný ženich.; Prameny: H32
 1 NOTE Povolání a společenský stav; Doloženo k datu: 28. 6. 1897; Rozsíčka; Doloženo v prameni; V oddacím zápisu dcery uveden jako již zemřelý gruntovník v Rosíčce.; Prameny: H20
 1 NOTE Povolání a společenský stav; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; Doloženo v prameni; Gruntovník v Rosíčce, syn výměnkáře Josefa Svobody.; Prameny: H17
 1 NOTE Vyznání; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; Doloženo v prameni; Katolík podle záznamu dcery.; Prameny: H17
 1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
 2 CONC odporuje ztotožnění prarodičů. H20 přímo dokládá, že mladší Josef byl zemřelý před 28. 6. 1897 a Františka Bednářová žila k tomuto datu. Starší Josef je doložen H22 (*1824, †1905), Marie H24 (†1908), sňatek H23, n
-2 CONC arození Josefa H25.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josefa do 28. 6.
-2 CONC  1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Dohledat rodiče a vlastní životní 
-2 CONC data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18, H20, H22, H23, H24, H25
+2 CONC arození Josefa H25.; Další krok: Sňatek potvrzen H32/H33 20. 11. 1877, Petrov. Ženich 30 let, narození hledat přibližně 1847–1848, nevěsta 19 let, narození kolem 1858. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josef
+2 CONC a do 28. 6. 1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Sňatek Josefa Bednáře a 
+2 CONC Terezie Vavruškové potvrzen 20. 11. 1849 (H34/H35). Hledat jejich narození kolem 1827/1828, úmrtí a sňatky nově doložených rodičů.; prameny H17, H18, H20, H22, H23, H24, H25, H32, H33, H34, H35
 1 FAMS @F2332A256@
 1 FAMC @F452134E5@
 2 NOTE Josef Svoboda: Doloženo v prameni; Marie Macháčková: Doloženo v prameni
 0 @IB13ABB0B@ INDI
 1 NAME Františka /Bednářová/
 1 SEX F
-1 NOTE Františka Bednářová; doložena 1878; Doloženo v prameni; Matka Františky narozené roku 1878, manželská dcera Josefa Bednáře a Terezie. Nezaměňovat s nevěstou Ferdinanda Svobody z H18.
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rozsíčka č. 2 / Petrov
+1 NOTE Františka Bednářová; nar. asi 1858; Doloženo v prameni; Nevěsta 20. 11. 1877, 19letá svobodná katolička v otcovském domě (H32). Matka Františky narozené roku 1878, manželská dcera Josefa Bednáře a Terezie Vavruškové. Nezam
+2 CONC ěňovat s nevěstou Ferdinanda Svobody z H18.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rozsíčka č. 2 / Petrov č. 5
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
 1 SOUR @SH18@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), 12. 2. 1871, s. 36, snímek 69/169, první zápis vlevo
 1 SOUR @SH20@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), oddíl Rozsíčka, 28. 6. 1897, s. 60, snímek 81/169, první zápis vlevo
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+1 SOUR @SH33@
+2 PAGE Římskokatolická farnost Sulíkov, rejstřík oddaných č. 817 (1850–1949), B, snímek 4/42, levá strana, odkaz Petrov s. 39; strana rejstříku neověřena
+1 BIRT
+2 DATE ABT 1858
+2 NOTE Pravděpodobné; 19 let při sňatku, přesné datum a místo hledat.
+2 SOUR @SH32@
+3 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+1 NOTE Rodinný stav; Doloženo k datu: 20. 11. 1877; Petrov; Doloženo v prameni; Nezletilá nevěsta; otec Josef Bednář udělil písemné svolení ke sňatku.; Prameny: H32
+1 NOTE Vyznání; Doloženo k datu: 20. 11. 1877; Petrov; Doloženo v prameni; Katolička podle vlastního oddacího zápisu.; Prameny: H32
+1 NOTE Bydliště a majetek; Doloženo k datu: 20. 11. 1877; Petrov č. 5; Doloženo v prameni; Devatenáctiletá svobodná nevěsta v otcovském domě č. 5.; Prameny: H32
 1 NOTE Rodinný stav; Doloženo k datu: 28. 6. 1897; Rozsíčka; Doloženo v prameni; Při sňatku dcery výslovně dosud žijící, vdova po Josefu Svobodovi; datum úmrtí neznámé.; Prameny: H20
 1 NOTE Vyznání; Doloženo k datu: 28. 6. 1897; Rozsíčka; Doloženo v prameni; Katolička podle oddacího zápisu dcery.; Prameny: H20
 1 NOTE Vyznání; Doloženo k datu: 5. 11. 1878; Rozsíčka č. 2; Doloženo v prameni; Katolička podle záznamu dcery.; Prameny: H17
 1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
 2 CONC odporuje ztotožnění prarodičů. H20 přímo dokládá, že mladší Josef byl zemřelý před 28. 6. 1897 a Františka Bednářová žila k tomuto datu. Starší Josef je doložen H22 (*1824, †1905), Marie H24 (†1908), sňatek H23, n
-2 CONC arození Josefa H25.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josefa do 28. 6.
-2 CONC  1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Dohledat rodiče a vlastní životní 
-2 CONC data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18, H20, H22, H23, H24, H25
+2 CONC arození Josefa H25.; Další krok: Sňatek potvrzen H32/H33 20. 11. 1877, Petrov. Ženich 30 let, narození hledat přibližně 1847–1848, nevěsta 19 let, narození kolem 1858. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josef
+2 CONC a do 28. 6. 1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Sňatek Josefa Bednáře a 
+2 CONC Terezie Vavruškové potvrzen 20. 11. 1849 (H34/H35). Hledat jejich narození kolem 1827/1828, úmrtí a sňatky nově doložených rodičů.; prameny H17, H18, H20, H22, H23, H24, H25, H32, H33, H34, H35
 1 FAMS @F2332A256@
 1 FAMC @FB66BE952@
-2 NOTE Josef Bednář: Doloženo v prameni; Terezie (Vavrušková?): Doloženo v prameni
+2 NOTE Josef Bednář: Doloženo v prameni; Terezie Vavrušková: Doloženo v prameni
 0 @IEB2AEBFE@ INDI
 1 NAME Josef /Svoboda/
 1 NAME Joseph /Swoboda/
@@ -584,6 +665,8 @@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Rozsíčka, s. 13, snímek 57/169, první zápis vpravo roku 1848
 1 SOUR @SH25@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 805 (1786–1849), Rozsíčka, s. 59, snímek 281/305, první vlastní zápis vpravo roku 1824
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
 1 BIRT
 2 DATE 5 JAN 1824
 2 PLAC Rozsíčka č. 2
@@ -608,6 +691,7 @@
 2 NOTE Doloženo v prameni
 2 SOUR @SH22@
 3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 814 (1904–1949), Rozsíčka, s. 2, snímek 63/122, č. 2 vlevo
+1 NOTE Povolání a společenský stav; Doloženo k datu: 20. 11. 1877; Rozsíčka; Doloženo v prameni; Výměnkář, katolík, naživu při sňatku syna.; Prameny: H32
 1 NOTE Jméno a jazyk; Doloženo k datu: 5. 1. 1824; Rozsíčka č. 2; Doloženo v prameni; Joseph Swoboda, v H25 narozen a pokřtěn 5. 1. 1824; manželský syn Pavla a Terezie.; Prameny: H25
 1 NOTE Vyznání; Doloženo k datu: 5. 1. 1824; Rozsíčka č. 2; Doloženo v prameni; Katolík podle rodného a oddacího zápisu.; Prameny: H25, H23
 1 NOTE Povolání a společenský stav; Doloženo k datu: 16. 2. 1848; Rozsíčka č. 2; Doloženo v prameni; Domkář, svobodný ženich, 24 let.; Prameny: H23
@@ -620,16 +704,16 @@
 2 CONC ště ověřit.; Prameny: H17, H18
 1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
 2 CONC odporuje ztotožnění prarodičů. H20 přímo dokládá, že mladší Josef byl zemřelý před 28. 6. 1897 a Františka Bednářová žila k tomuto datu. Starší Josef je doložen H22 (*1824, †1905), Marie H24 (†1908), sňatek H23, n
-2 CONC arození Josefa H25.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josefa do 28. 6.
-2 CONC  1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Dohledat rodiče a vlastní životní 
-2 CONC data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18, H20, H22, H23, H24, H25
+2 CONC arození Josefa H25.; Další krok: Sňatek potvrzen H32/H33 20. 11. 1877, Petrov. Ženich 30 let, narození hledat přibližně 1847–1848, nevěsta 19 let, narození kolem 1858. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josef
+2 CONC a do 28. 6. 1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Sňatek Josefa Bednáře a 
+2 CONC Terezie Vavruškové potvrzen 20. 11. 1849 (H34/H35). Hledat jejich narození kolem 1827/1828, úmrtí a sňatky nově doložených rodičů.; prameny H17, H18, H20, H22, H23, H24, H25, H32, H33, H34, H35
 1 NOTE Výzkum: Životní data rodičů Josefa a Mariany Svobodových; H22, H23, H24 a H25 dokládají staršího Josefa 1824–1905, Marii 1824–1908, jejich sňatek 1848 a rodiče. Rodné příjmení Terezie a Mariany Witek je nutné ověřit, s
 2 CONC tejně jako datum narození z H24 ; úmrtí Pavla 7. 1. 1838 v č. 2 nyní dokládá H26/H27 a H29 silně podporuje narození 27. 6. 1800 ve stejném domě. V Hlubokém v matrice Kunštát 442, sn. 269, nebyl na očekávaném místě spolehl
-2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. Terezie výslovně žila 16. 2. 1848; hle
-2 CONC dat její úmrtí po tomto datu, narození a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a původ Kunice. Ověři
-2 CONC t další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30
+2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. H31 dokládá úmrtí Terezie 23. 5. 1869
+2 CONC  v č. 2 jako vdovy po Pavlu, 74 let; hledat narození kolem 1795 a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a
+2 CONC  původ Kunice. Ověřit další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30, H31
 1 FAMC @F9C21258A@
-2 NOTE Pavel Svoboda: Doloženo v prameni; Terezie: Doloženo v prameni
+2 NOTE Pavel Svoboda: Doloženo v prameni; Terezie Svobodová: Doloženo v prameni
 1 FAMS @F452134E5@
 0 @IB80B75C6@ INDI
 1 NAME Marie /Macháčková/
@@ -649,6 +733,8 @@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Rozsíčka, s. 13, snímek 57/169, první zápis vpravo roku 1848
 1 SOUR @SH24@
 2 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 814 (1904–1949), Rozsíčka, s. 5, snímek 64/122, č. 7 vpravo
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
 1 BIRT
 2 DATE 21 MAR 1824
 2 PLAC Hluboké u Kunštátu
@@ -667,6 +753,7 @@
 2 NOTE Doloženo v prameni
 2 SOUR @SH24@
 3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 814 (1904–1949), Rozsíčka, s. 5, snímek 64/122, č. 7 vpravo
+1 NOTE Rodinný stav; Doloženo k datu: 20. 11. 1877; Rozsíčka; Doloženo v prameni; Naživu při sňatku syna; uvedena jako Mariana rozená František Macháček, katolička.; Prameny: H32
 1 NOTE Bydliště a majetek; Doloženo k datu: 16. 2. 1848; Rozsíčka č. 22; Doloženo v prameni; V oddacím zápisu uvedena u čp. 22, svobodná nevěsta, 23 let. Rodiště podle H24 Hluboké u Kunštátu.; Prameny: H23, H24
 1 NOTE Vyznání; Doloženo k datu: 16. 2. 1848; Rozsíčka; Doloženo v prameni; Katolička v oddacím zápisu.; Prameny: H23
 1 NOTE Rodinný stav; Doloženo k datu: 30. 12. 1908; Rozsíčka č. 2; Doloženo v prameni; Vdova po Josefu Svobodovi, v úmrtním zápisu výslovně pojmenovaném.; Prameny: H24
@@ -677,14 +764,14 @@
 2 CONC  H18
 1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
 2 CONC odporuje ztotožnění prarodičů. H20 přímo dokládá, že mladší Josef byl zemřelý před 28. 6. 1897 a Františka Bednářová žila k tomuto datu. Starší Josef je doložen H22 (*1824, †1905), Marie H24 (†1908), sňatek H23, n
-2 CONC arození Josefa H25.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josefa do 28. 6.
-2 CONC  1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Dohledat rodiče a vlastní životní 
-2 CONC data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18, H20, H22, H23, H24, H25
+2 CONC arození Josefa H25.; Další krok: Sňatek potvrzen H32/H33 20. 11. 1877, Petrov. Ženich 30 let, narození hledat přibližně 1847–1848, nevěsta 19 let, narození kolem 1858. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josef
+2 CONC a do 28. 6. 1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Sňatek Josefa Bednáře a 
+2 CONC Terezie Vavruškové potvrzen 20. 11. 1849 (H34/H35). Hledat jejich narození kolem 1827/1828, úmrtí a sňatky nově doložených rodičů.; prameny H17, H18, H20, H22, H23, H24, H25, H32, H33, H34, H35
 1 NOTE Výzkum: Životní data rodičů Josefa a Mariany Svobodových; H22, H23, H24 a H25 dokládají staršího Josefa 1824–1905, Marii 1824–1908, jejich sňatek 1848 a rodiče. Rodné příjmení Terezie a Mariany Witek je nutné ověřit, s
 2 CONC tejně jako datum narození z H24 ; úmrtí Pavla 7. 1. 1838 v č. 2 nyní dokládá H26/H27 a H29 silně podporuje narození 27. 6. 1800 ve stejném domě. V Hlubokém v matrice Kunštát 442, sn. 269, nebyl na očekávaném místě spolehl
-2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. Terezie výslovně žila 16. 2. 1848; hle
-2 CONC dat její úmrtí po tomto datu, narození a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a původ Kunice. Ověři
-2 CONC t další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30
+2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. H31 dokládá úmrtí Terezie 23. 5. 1869
+2 CONC  v č. 2 jako vdovy po Pavlu, 74 let; hledat narození kolem 1795 a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a
+2 CONC  původ Kunice. Ověřit další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30, H31
 1 FAMC @F82E55322@
 2 NOTE František Macháček: Doloženo v prameni; Mariana (Witek?): Doloženo v prameni
 1 FAMS @F452134E5@
@@ -751,15 +838,17 @@
 1 NOTE Rodinný stav; Doloženo k datu: 16. 2. 1848; Rozsíčka; Doloženo v prameni; Opětovná kontrola oddacího zápisu potvrdila, že byl již zemřelý; úmrtí 7. 1. 1838 doloženo H26.; Prameny: H23, H26
 1 NOTE Výzkum: Životní data rodičů Josefa a Mariany Svobodových; H22, H23, H24 a H25 dokládají staršího Josefa 1824–1905, Marii 1824–1908, jejich sňatek 1848 a rodiče. Rodné příjmení Terezie a Mariany Witek je nutné ověřit, s
 2 CONC tejně jako datum narození z H24 ; úmrtí Pavla 7. 1. 1838 v č. 2 nyní dokládá H26/H27 a H29 silně podporuje narození 27. 6. 1800 ve stejném domě. V Hlubokém v matrice Kunštát 442, sn. 269, nebyl na očekávaném místě spolehl
-2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. Terezie výslovně žila 16. 2. 1848; hle
-2 CONC dat její úmrtí po tomto datu, narození a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a původ Kunice. Ověři
-2 CONC t další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30
+2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. H31 dokládá úmrtí Terezie 23. 5. 1869
+2 CONC  v č. 2 jako vdovy po Pavlu, 74 let; hledat narození kolem 1795 a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a
+2 CONC  původ Kunice. Ověřit další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30, H31
 1 FAMS @F9C21258A@
 0 @I5BBB1ABA@ INDI
-1 NAME Terezie
+1 NAME Terezie /Svobodová/
+1 NAME Theresia /Swoboda/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX F
-1 NOTE Terezie; doložena 1824–1848; Doloženo v prameni; Matka Josefa Svobody narozeného 1824. H25 jmenuje Terezii, dceru zemřelého Františka, jehož příjmení je nejisté. H23 výslovně uvádí, že 16. 2. 1848 ještě žila, zatímco Pa
-2 CONC vel již zemřel. Rodné příjmení, místo původu a přesná životní data ověřit.
+1 NOTE Terezie Svobodová; asi 1795–1869; Doloženo v prameni; Matka Josefa Svobody narozeného 1824. H25 jmenuje Terezii, dceru zemřelého Františka, jehož příjmení je nejisté. H23 ji uvádí živou 16. 2. 1848. H31 dokládá úmrtí 23. 
+2 CONC 5. 1869 v Rozsíčce č. 2, pohřeb 25. 5., věk 74 let, vdova po Pavlu Svobodovi; příčina zápal plic. Narození asi 1795 pouze odhad, rodné příjmení a rodiště neověřeny.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Rozsíčka č. 2
 1 SOUR @SH23@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Rozsíčka, s. 13, snímek 57/169, první zápis vpravo roku 1848
@@ -767,15 +856,37 @@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 805 (1786–1849), Rozsíčka, s. 59, snímek 281/305, první vlastní zápis vpravo roku 1824
 1 SOUR @SH26@
 2 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 812 (1786–1841), Rozsíčka, s. 52, snímek 158/159, první zápis roku 1838 vlevo
+1 SOUR @SH31@
+2 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Rozsíčka, s. 23 (pracovní čtení), snímek 118/131, pravá strana, zápis 23. 5. 1869
+1 BIRT
+2 DATE ABT 1795
+2 NOTE Pravděpodobné; Věk při úmrtí 74 let; odhad, nikoli rodný zápis.
+2 SOUR @SH31@
+3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Rozsíčka, s. 23 (pracovní čtení), snímek 118/131, pravá strana, zápis 23. 5. 1869
+1 DEAT
+2 DATE 23 MAY 1869
+2 PLAC Rozsíčka č. 2
+2 NOTE Doloženo v prameni; Vdova po Pavlu Svobodovi, 74 let.
+2 SOUR @SH31@
+3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Rozsíčka, s. 23 (pracovní čtení), snímek 118/131, pravá strana, zápis 23. 5. 1869
+1 BURI
+2 DATE 25 MAY 1869
+2 PLAC Rozsíčka
+2 NOTE Doloženo v prameni
+2 SOUR @SH31@
+3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Rozsíčka, s. 23 (pracovní čtení), snímek 118/131, pravá strana, zápis 23. 5. 1869
+1 NOTE Vyznání; Doloženo k datu: 23. 5. 1869; Rozsíčka č. 2; Doloženo v prameni; Katolička v úmrtním zápisu.; Prameny: H31
+1 NOTE Zdraví a příčina úmrtí; Doloženo k datu: 23. 5. 1869; Rozsíčka č. 2; Doloženo v prameni; Zápal plic; 74 let.; Prameny: H31
+1 NOTE Rodinný stav; Doloženo k datu: 23. 5. 1869; Rozsíčka č. 2; Doloženo v prameni; Vdova po zemřelém Pavlu Svobodovi, gruntovníku z Rozsíčky.; Prameny: H31
 1 NOTE Rodinný stav; Doloženo k datu: 16. 2. 1848; Rozsíčka; Doloženo v prameni; Sňatek syna Josefa: otec Pavel už zemřel, matka je uvedena jako dosud žijící. H26 dokládá silně podpořené úmrtí Pavla 1838; vlastní úmrtí Terezie 
-2 CONC hledat po 16. 2. 1848.; Prameny: H23, H26
+2 CONC nyní dokládá H31.; Prameny: H23, H26
 1 NOTE Jméno a jazyk; Doloženo k datu: 5. 1. 1824; Rozsíčka č. 2; K ověření; Dcera zemřelého Franz(e), chalupníka. Příjmení otce patrně Zetzel, místo původu dosud bezpečně nepřečteno. Dalšího předka zatím nepřipojovat bez 
 2 CONC ověření jména.; Prameny: H25, H23
 1 NOTE Výzkum: Životní data rodičů Josefa a Mariany Svobodových; H22, H23, H24 a H25 dokládají staršího Josefa 1824–1905, Marii 1824–1908, jejich sňatek 1848 a rodiče. Rodné příjmení Terezie a Mariany Witek je nutné ověřit, s
 2 CONC tejně jako datum narození z H24 ; úmrtí Pavla 7. 1. 1838 v č. 2 nyní dokládá H26/H27 a H29 silně podporuje narození 27. 6. 1800 ve stejném domě. V Hlubokém v matrice Kunštát 442, sn. 269, nebyl na očekávaném místě spolehl
-2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. Terezie výslovně žila 16. 2. 1848; hle
-2 CONC dat její úmrtí po tomto datu, narození a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a původ Kunice. Ověři
-2 CONC t další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30
+2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. H31 dokládá úmrtí Terezie 23. 5. 1869
+2 CONC  v č. 2 jako vdovy po Pavlu, 74 let; hledat narození kolem 1795 a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a
+2 CONC  původ Kunice. Ověřit další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30, H31
 1 FAMS @F9C21258A@
 0 @I6BBCF5C5@ INDI
 1 NAME František /Macháček/
@@ -790,9 +901,9 @@
 1 NOTE Povolání a společenský stav; Doloženo k datu: 16. 2. 1848; Rozsíčka; Doloženo v prameni; V oddacím zápisu dcery uveden jako Franz Machatschek, domkář v Rozsíčce.; Prameny: H23
 1 NOTE Výzkum: Životní data rodičů Josefa a Mariany Svobodových; H22, H23, H24 a H25 dokládají staršího Josefa 1824–1905, Marii 1824–1908, jejich sňatek 1848 a rodiče. Rodné příjmení Terezie a Mariany Witek je nutné ověřit, s
 2 CONC tejně jako datum narození z H24 ; úmrtí Pavla 7. 1. 1838 v č. 2 nyní dokládá H26/H27 a H29 silně podporuje narození 27. 6. 1800 ve stejném domě. V Hlubokém v matrice Kunštát 442, sn. 269, nebyl na očekávaném místě spolehl
-2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. Terezie výslovně žila 16. 2. 1848; hle
-2 CONC dat její úmrtí po tomto datu, narození a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a původ Kunice. Ověři
-2 CONC t další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30
+2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. H31 dokládá úmrtí Terezie 23. 5. 1869
+2 CONC  v č. 2 jako vdovy po Pavlu, 74 let; hledat narození kolem 1795 a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a
+2 CONC  původ Kunice. Ověřit další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30, H31
 1 FAMS @F82E55322@
 0 @ICDE2C37C@ INDI
 1 NAME Mariana
@@ -804,38 +915,119 @@
 1 NOTE Jméno a jazyk; Doloženo k datu: 16. 2. 1848; Rozsíčka; K ověření; V H23 její rodné příjmení pracovně čteno Witek, původ patrně Kunice. Nutno ověřit.; Prameny: H23
 1 NOTE Výzkum: Životní data rodičů Josefa a Mariany Svobodových; H22, H23, H24 a H25 dokládají staršího Josefa 1824–1905, Marii 1824–1908, jejich sňatek 1848 a rodiče. Rodné příjmení Terezie a Mariany Witek je nutné ověřit, s
 2 CONC tejně jako datum narození z H24 ; úmrtí Pavla 7. 1. 1838 v č. 2 nyní dokládá H26/H27 a H29 silně podporuje narození 27. 6. 1800 ve stejném domě. V Hlubokém v matrice Kunštát 442, sn. 269, nebyl na očekávaném místě spolehl
-2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. Terezie výslovně žila 16. 2. 1848; hle
-2 CONC dat její úmrtí po tomto datu, narození a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a původ Kunice. Ověři
-2 CONC t další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30
+2 CONC ivě nalezen rodný zápis Marie.; Další krok: Hledat sňatek Pavla a Terezie před lednem 1824 v Sulíkově a okolí, ověřit Pavlovu návaznost na rodný zápis H29 a rodiče Franze a Magdalenu. H31 dokládá úmrtí Terezie 23. 5. 1869
+2 CONC  v č. 2 jako vdovy po Pavlu, 74 let; hledat narození kolem 1795 a otce. H30 je odlišný kandidát narozený 1796 v č. 33. Hledat sňatek Františka Macháčka a Mariany, narození dcery v Hlubokém nebo okolí, rodné příjmení Witek a
+2 CONC  původ Kunice. Ověřit další rubriky H23/H25, zachovat nejasná čtení.; prameny H17, H18, H22, H23, H24, H25, H26, H27, H28, H29, H30, H31
 1 FAMS @F82E55322@
 0 @I6862FD02@ INDI
 1 NAME Josef /Bednář/
 1 SEX M
-1 NOTE Josef Bednář; doložen 1878; Doloženo v prameni; Dědeček Františky z matčiny strany, gruntovník v Petrově podle H17.
+1 NOTE Josef Bednář; asi 1827–1891; Doloženo v prameni; Sňatek 20. 11. 1849 v Petrově, 22letý svobodný katolík, č. 15, nastávající podsedník (H34), syn sedláka Josefa Bednáře a Barbory z Hodonína u Kunštátu. Narození asi 1827 
+2 CONC podle věku. Dědeček Františky z matčiny strany, podsedník v Petrově č. 5, naživu 20. 11. 1877 a schválil sňatek dcery (H32); v H17 gruntovník. Zemřel 12. 7. 1891 v Petrově č. 5, 63 let, jako výměnkář; pohřeb 14. 7. (H37).
 1 OCCU gruntovník
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Petrov
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Petrov č. 15 / č. 5
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 SOUR @SH35@
+2 PAGE Římskokatolická farnost Sulíkov, rejstřík oddaných č. 815 (1786–1849), snímek 4/130, pravá strana, poslední řádek pod rokem 1849, Petrov, sv. II s. 15
+1 SOUR @SH37@
+2 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Petrov, s. 48, snímek 42/131, levá strana, zápis č. 6, 12. 7. 1891
+1 SOUR @SH39@
+2 PAGE Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 818 (1850–1949), snímek 5/56, vlevo, 12. 7. 1891, Petrov s. 48
+1 BIRT
+2 DATE ABT 1827
+2 NOTE Pravděpodobné; 22 let při sňatku; přesné datum a místo hledat.
+2 SOUR @SH34@
+3 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 DEAT
+2 DATE 12 JUL 1891
+2 PLAC Petrov č. 5
+2 NOTE Doloženo v prameni; 63 let; výměnkář, příčina „marasmus“.
+2 SOUR @SH37@
+3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Petrov, s. 48, snímek 42/131, levá strana, zápis č. 6, 12. 7. 1891
+2 SOUR @SH39@
+3 PAGE Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 818 (1850–1949), snímek 5/56, vlevo, 12. 7. 1891, Petrov s. 48
+1 BURI
+2 DATE 14 JUL 1891
+2 PLAC Petrov
+2 NOTE Doloženo v prameni
+2 SOUR @SH37@
+3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Petrov, s. 48, snímek 42/131, levá strana, zápis č. 6, 12. 7. 1891
+1 NOTE Povolání a společenský stav; Doloženo k datu: 20. 11. 1877; Petrov; Doloženo v prameni; Podsedník, katolík, naživu a písemně souhlasil se sňatkem nezletilé dcery.; Prameny: H32
+1 NOTE Rodinný stav; Doloženo k datu: 20. 11. 1849; Petrov; Doloženo v prameni; Nezletilý ženich; písemné otcovské svolení.; Prameny: H34
+1 NOTE Vyznání; Doloženo k datu: 20. 11. 1849; Petrov; Doloženo v prameni; Katolík podle oddací rubriky.; Prameny: H34
+1 NOTE Povolání a společenský stav; Doloženo k datu: 20. 11. 1849; Petrov č. 15; Pravděpodobné; Nastávající podsedník (pracovní čtení angehender Podsedler), 22letý svobodný ženich.; Prameny: H34
+1 NOTE Povolání a společenský stav; Doloženo k datu: 12. 7. 1891; Petrov č. 5; Doloženo v prameni; Výměnkář v Petrově č. 5.; Prameny: H37
+1 NOTE Zdraví a příčina úmrtí; Doloženo k datu: 12. 7. 1891; Petrov č. 5; Doloženo v prameni; 63 let; příčina „marasmus“.; Prameny: H37
 1 NOTE Povolání a společenský stav; Doloženo k datu: 5. 11. 1878; Petrov; Doloženo v prameni; Gruntovník v Petrově.; Prameny: H17
+1 NOTE Výzkum: Rodiče Josefa Bednáře z Hodonína; H34 jmenuje Josefa Bednáře, sedláka, a Barboru z Hodonína. Rodné příjmení matky zatím nejisté.; Další krok: Hledat narození syna Josefa přibližně 1827, rodičovský sňatek před
+2 CONC  1827 a jejich úmrtí. Nepřipojit další generaci bez shody.; prameny H34, H35
 1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
 2 CONC odporuje ztotožnění prarodičů. H20 přímo dokládá, že mladší Josef byl zemřelý před 28. 6. 1897 a Františka Bednářová žila k tomuto datu. Starší Josef je doložen H22 (*1824, †1905), Marie H24 (†1908), sňatek H23, n
-2 CONC arození Josefa H25.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josefa do 28. 6.
-2 CONC  1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Dohledat rodiče a vlastní životní 
-2 CONC data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18, H20, H22, H23, H24, H25
+2 CONC arození Josefa H25.; Další krok: Sňatek potvrzen H32/H33 20. 11. 1877, Petrov. Ženich 30 let, narození hledat přibližně 1847–1848, nevěsta 19 let, narození kolem 1858. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josef
+2 CONC a do 28. 6. 1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Sňatek Josefa Bednáře a 
+2 CONC Terezie Vavruškové potvrzen 20. 11. 1849 (H34/H35). Hledat jejich narození kolem 1827/1828, úmrtí a sňatky nově doložených rodičů.; prameny H17, H18, H20, H22, H23, H24, H25, H32, H33, H34, H35
+1 FAMC @F84E81131@
+2 NOTE Barbora Bednářová: Doloženo v prameni; Josef Bednář: Doloženo v prameni
 1 FAMS @FB66BE952@
 0 @I1CD4C125@ INDI
-1 NAME Terezie
+1 NAME Terezie /Vavrušková/
+1 NAME Theresia /Wawruschka/
+2 NOTE Varianta jména v pramenech / rodinném soupisu
 1 SEX F
-1 NOTE Terezie (Vavrušková?); doložena 1878; Doloženo v prameni; Babička Františky z matčiny strany. V H17 je rodné příjmení pracovně čteno Vavruška; ověřit ve vlastním sňatku nebo jiném zápisu.
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Petrov
+1 NOTE Terezie Vavrušková; asi 1828–1881; Doloženo v prameni; Sňatek 20. 11. 1849 v Petrově, 21letá svobodná katolička, č. 5, dcera Jana Vavrušky, podsedníka, a Anny (H34). Narození asi 1828 podle věku. Babička Františky z matčiny
+2 CONC  strany, rodné příjmení Vavruška potvrzeno H32 i H34, naživu 20. 11. 1877. Zemřela 26. 3. 1881 v Petrově č. 5 jako manželka Josefa Bednáře, 52 let; pohřeb 28. 3. (H36).
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Petrov č. 5
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 SOUR @SH35@
+2 PAGE Římskokatolická farnost Sulíkov, rejstřík oddaných č. 815 (1786–1849), snímek 4/130, pravá strana, poslední řádek pod rokem 1849, Petrov, sv. II s. 15
+1 SOUR @SH36@
+2 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Petrov, s. 42, snímek 39/131, levá strana, zápis 26. 3. 1881
+1 SOUR @SH38@
+2 PAGE Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 818 (1850–1949), snímek 4/56, vpravo, 26. 3. 1881, Petrov s. 42
+1 BIRT
+2 DATE ABT 1828
+2 NOTE Pravděpodobné; 21 let při sňatku; přesné datum a místo hledat.
+2 SOUR @SH34@
+3 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 DEAT
+2 DATE 26 MAR 1881
+2 PLAC Petrov č. 5
+2 NOTE Doloženo v prameni; 52 let; příčina pracovně „hlavnička“.
+2 SOUR @SH36@
+3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Petrov, s. 42, snímek 39/131, levá strana, zápis 26. 3. 1881
+2 SOUR @SH38@
+3 PAGE Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 818 (1850–1949), snímek 4/56, vpravo, 26. 3. 1881, Petrov s. 42
+1 BURI
+2 DATE 28 MAR 1881
+2 PLAC Petrov
+2 NOTE Doloženo v prameni
+2 SOUR @SH36@
+3 PAGE Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Petrov, s. 42, snímek 39/131, levá strana, zápis 26. 3. 1881
+1 NOTE Jméno a jazyk; Doloženo k datu: 20. 11. 1877; Petrov; Doloženo v prameni; Rodné příjmení Vavruška v oddací matrice dcery; katolička, naživu.; Prameny: H32
+1 NOTE Vyznání; Doloženo k datu: 20. 11. 1849; Petrov; Doloženo v prameni; Katolička podle oddací rubriky.; Prameny: H34
+1 NOTE Rodinný stav; Doloženo k datu: 20. 11. 1849; Petrov č. 5; Doloženo v prameni; 21letá svobodná nevěsta v č. 5; otec udělil písemné svolení.; Prameny: H34
+1 NOTE Rodinný stav; Doloženo k datu: 26. 3. 1881; Petrov č. 5; Doloženo v prameni; Manželka Josefa Bednáře, podsedníka v Petrově.; Prameny: H36
+1 NOTE Zdraví a příčina úmrtí; Doloženo k datu: 26. 3. 1881; Petrov č. 5; Doloženo v prameni; 52 let; příčina pracovně „hlavnička“.; Prameny: H36
 1 NOTE Jméno a jazyk; Doloženo k datu: 5. 11. 1878; Petrov; K ověření; Rodné příjmení patrně Vavruška; nejisté čtení.; Prameny: H17
+1 NOTE Výzkum: Rodiče Terezie Vavruškové z Petrova; H34 jmenuje Jana Vavrušku, podsedníka, a Annu. Příjmení matky pracovně Halwa.; Další krok: Hledat narození Terezie přibližně 1828 v Petrově č. 5; příjmení matky ověřit vlast
+2 CONC ním zápisem a poté sňatek rodičů před 1828.; prameny H34, H35
 1 NOTE Výzkum: Životní data předků Svobodových a Bednářových; H17 přímo dokládá Františčino narození 5. 11. 1878, Rozsíčka č. 2, rodiče i prarodiče. H18 dokládá jiný sňatek 1871; nespojovat nevěsty, shoda domu a rodičů p
 2 CONC odporuje ztotožnění prarodičů. H20 přímo dokládá, že mladší Josef byl zemřelý před 28. 6. 1897 a Františka Bednářová žila k tomuto datu. Starší Josef je doložen H22 (*1824, †1905), Marie H24 (†1908), sňatek H23, n
-2 CONC arození Josefa H25.; Další krok: V Sulíkově hledat sňatek Josefa Svobody s Františkou Bednářovou před listopadem 1878; ve správné farnosti prověřit Petrov. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josefa do 28. 6.
-2 CONC  1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Dohledat rodiče a vlastní životní 
-2 CONC data Bednářových, rodné příjmení Terezie ověřit.; prameny H17, H18, H20, H22, H23, H24, H25
+2 CONC arození Josefa H25.; Další krok: Sňatek potvrzen H32/H33 20. 11. 1877, Petrov. Ženich 30 let, narození hledat přibližně 1847–1848, nevěsta 19 let, narození kolem 1858. V rejstříku zemřelých Sulíkov č. 818 hledat otce Josef
+2 CONC a do 28. 6. 1897; výběrová kontrola snímků 43–44 bez ztotožněného zápisu. Pro matku Františku začít po 28. 6. 1897. Úmrtí staršího Josefa a Marie již doložena H22/H24; nezaměňovat oba Josefy. Sňatek Josefa Bednáře a 
+2 CONC Terezie Vavruškové potvrzen 20. 11. 1849 (H34/H35). Hledat jejich narození kolem 1827/1828, úmrtí a sňatky nově doložených rodičů.; prameny H17, H18, H20, H22, H23, H24, H25, H32, H33, H34, H35
+1 FAMC @F1355F7E6@
+2 NOTE Anna Vavrušková: Doloženo v prameni; Jan Vavruška: Doloženo v prameni
 1 FAMS @FB66BE952@
 0 @IAD9B514E@ INDI
 1 NAME Františka /Svobodová/
@@ -1882,26 +2074,47 @@
 0 @I19CFB07A@ INDI
 1 NAME Josef /Kučera/
 1 SEX M
-1 NOTE Josef Kučera; asi 1869–1870; Doloženo v prameni; V roce 1930 uveden jako zemědělský dělník v Sulkovci čp. 15. Tkadlec ze Svitávky, 26 let při sňatku 1896. Syn Václava Kučery a Františky Kinclové, otec Františka 1906.
-1 OCCU tkadlec
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Svitávka / Sulkovec
+1 NOTE Josef Kučera; 1870–1945; Doloženo v prameni; V roce 1930 uveden jako zemědělský dělník v Sulkovci čp. 15. Tkadlec ze Svitávky, 26 let při sňatku 1896. Syn Václava Kučery a Františky Kinclové, otec Františka 1906. Úmrtní z
+2 CONC ápis potvrzuje narození 13. 7. 1870 v Damašku, úmrtí 17. 1. 1945 v Sulkovci (domkář, manžel Josefy Krčilové), pohřeb 20. 1. 1945; věk 74 let, 6 měsíců a 4 dny.
+1 OCCU tkadlec / zemědělský dělník / domkář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Damašek / Svitávka / Sulkovec
 1 SOUR @SK1@
 2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
 1 SOUR @SK2@
 2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 SOUR @SK5@
+2 PAGE Římskokatolická farnost Sulkovec, matrika zemřelých č. 16269 (1838–1949), Sulkovec, tom III, s. 86, snímek 47/119, horní zápis vlevo, č. 1 roku 1945
 1 BIRT
-2 DATE BET 1869 AND 1870
-2 NOTE Pravděpodobné; Podle věku při sňatku.
-2 SOUR @SK2@
-3 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+2 DATE 13 JUL 1870
+2 PLAC Damašek, okres Litomyšl
+2 NOTE Doloženo v prameni; Datum a místo uvedeny v úmrtním zápisu, původní rodný zápis dosud chybí.
+2 SOUR @SK5@
+3 PAGE Římskokatolická farnost Sulkovec, matrika zemřelých č. 16269 (1838–1949), Sulkovec, tom III, s. 86, snímek 47/119, horní zápis vlevo, č. 1 roku 1945
 1 RESI
 2 DATE 1930
 2 PLAC Sulkovec č. 15
 2 NOTE Doloženo v prameni
 2 SOUR @SK1@
 3 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
+1 DEAT
+2 DATE 17 JAN 1945
+2 PLAC Sulkovec
+2 NOTE Doloženo v prameni; Shoda s K2 podle manželky a přesného data sňatku.
+2 SOUR @SK5@
+3 PAGE Římskokatolická farnost Sulkovec, matrika zemřelých č. 16269 (1838–1949), Sulkovec, tom III, s. 86, snímek 47/119, horní zápis vlevo, č. 1 roku 1945
+1 BURI
+2 DATE 20 JAN 1945
+2 PLAC Sulkovec
+2 NOTE Doloženo v prameni
+2 SOUR @SK5@
+3 PAGE Římskokatolická farnost Sulkovec, matrika zemřelých č. 16269 (1838–1949), Sulkovec, tom III, s. 86, snímek 47/119, horní zápis vlevo, č. 1 roku 1945
+1 NOTE Bydliště a majetek; Doloženo k datu: 17. 1. 1945; Sulkovec; Pravděpodobné; Domovní číslo v úmrtní matrice pracovně čteno 64; číslici ověřit. Domkář v Sulkovci doložen.; Prameny: K5
+1 NOTE Zdraví a příčina úmrtí; Doloženo k datu: 17. 1. 1945; Sulkovec; Pravděpodobné; Vypočtený věk 74 let, 6 měsíců a 4 dny. Příčina úmrtí pracovně čtena bronchopneumonie a insuff. cordis; přesný přepis ověřit.; Prameny:
+2 CONC  K5
+1 NOTE Povolání a společenský stav; Doloženo k datu: 17. 1. 1945; Sulkovec; Doloženo v prameni; Domkář v Sulkovci; doklad z roku 1945, dříve tkadlec a zemědělský dělník.; Prameny: K5, K1, K2
 1 NOTE Výzkum: Návaznost Josefa Kučery na Václava a Františku; Josefův sňatek 1896 (K2) uvádí zemřelého Václava a Františku Kinclovou. Jména se shodují s párem ze sňatku 1868 (K3), vlastní křest Josefa zatím chybí.; Další kro
-2 CONC k: Hledat Josefův křest kolem 1869–1870 ve Svitávce, Rybném a podle bydliště rodičů. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3
+2 CONC k: K5 dokládá datum a místo narození 13. 7. 1870 v Damašku (okres Litomyšl); tam hledat rodný zápis v příslušné farnosti. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3, 
+2 CONC K5
 1 NOTE Výzkum: Originál sňatku Josefa Kučery a Josefy Krčilové (1896); K2 má signaturu a snímek, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat originál K2 (Sulkovec 16268, snímek 32, 1896); uložit přesnou signa
 2 CONC turu, permalink a čitelné výřezy.; prameny K2
 1 FAMS @F14550A0A@
@@ -2084,7 +2297,8 @@
 3 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
 1 NOTE Povolání a společenský stav; Doloženo k datu: 4. 10. 1868; Rybné č. 59; Pravděpodobné; Podruh v Rybném č. 59 podle oddacího zápisu.; Prameny: K3
 1 NOTE Výzkum: Návaznost Josefa Kučery na Václava a Františku; Josefův sňatek 1896 (K2) uvádí zemřelého Václava a Františku Kinclovou. Jména se shodují s párem ze sňatku 1868 (K3), vlastní křest Josefa zatím chybí.; Další kro
-2 CONC k: Hledat Josefův křest kolem 1869–1870 ve Svitávce, Rybném a podle bydliště rodičů. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3
+2 CONC k: K5 dokládá datum a místo narození 13. 7. 1870 v Damašku (okres Litomyšl); tam hledat rodný zápis v příslušné farnosti. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3, 
+2 CONC K5
 1 NOTE Výzkum: Originál sňatku Václava Kučery a Františky Kinclové (1868); K3 je doložen výřezy, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat knihu sňatku 4. 10. 1868 v Rybném (K3); uložit přesnou signaturu,
 2 CONC  permalink a čitelné výřezy.; prameny K3
 1 FAMS @F3D2CBE75@
@@ -2106,7 +2320,8 @@
 3 PAGE 4. 10. 1868, Rybné; tři archivní výřezy poskytnuté 28. 12. 2026
 1 NOTE Vyznání; Doloženo k datu: 4. 10. 1868; Rybné; Pravděpodobné; V oddacím zápisu Františka Kinclová evangelického vyznání; konkrétní konfesi přepis neupřesňuje.; Prameny: K3
 1 NOTE Výzkum: Návaznost Josefa Kučery na Václava a Františku; Josefův sňatek 1896 (K2) uvádí zemřelého Václava a Františku Kinclovou. Jména se shodují s párem ze sňatku 1868 (K3), vlastní křest Josefa zatím chybí.; Další kro
-2 CONC k: Hledat Josefův křest kolem 1869–1870 ve Svitávce, Rybném a podle bydliště rodičů. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3
+2 CONC k: K5 dokládá datum a místo narození 13. 7. 1870 v Damašku (okres Litomyšl); tam hledat rodný zápis v příslušné farnosti. Ověřit obě jména, dům a povolání; hledat také úmrtí Václava před 6. 10. 1896.; prameny K2, K3, 
+2 CONC K5
 1 NOTE Výzkum: Originál sňatku Václava Kučery a Františky Kinclové (1868); K3 je doložen výřezy, ale chybí přesný odkaz na originál zápisu.; Další krok: Dohledat knihu sňatku 4. 10. 1868 v Rybném (K3); uložit přesnou signaturu,
 2 CONC  permalink a čitelné výřezy.; prameny K3
 1 FAMS @F3D2CBE75@
@@ -2153,60 +2368,154 @@
 0 @I3DBCEC2C@ INDI
 1 NAME Vilém /Štěrba/
 1 SEX M
-1 NOTE Vilém Štěrba; nar. 1902; Rodinný doklad / údaj; Narozen 11. 10. 1902 v Prostředním Poříčí č. 41. Rodinná linie od Věry k Vincencovi podle soupisu 28. 12. 2026; ověřit originální doklady.
+1 NOTE Vilém Štěrba; nar. 1902; Rodinný doklad / údaj; Rodinný soupis: narozen 11. 10. 1902 v Prostředním Poříčí č. 41. Sňatek Vincence s Antonií Královou z února 1902 dokládá shodné bydliště; mateřství silně pravděpodobn
+2 CONC é. Vlastní rodný záznam Viléma a úmrtí ještě ověřit.
 1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Prostřední Poříčí
 1 SOUR @SST1@
 2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
 1 BIRT
 2 DATE 11 OCT 1902
 2 PLAC Prostřední Poříčí č. 41
 2 NOTE Rodinný doklad / údaj
 2 SOUR @SST1@
 3 PAGE Soupis a rodinné údaje z 28. 12. 2026
-1 NOTE Výzkum: Vilém a jeho uváděný otec Vincenc; Datum 11. 10. 1902 a dům Prostřední Poříčí č. 41 uvádí ST1; spojení s Vincencem je zatím podloženo rodinným soupisem.; Další krok: Najít Vilémův křest 11. 10. 1902 pro Prost
-2 CONC řední Poříčí č. 41, doložit oba rodiče, jejich sňatek a přesnou signaturu.; prameny ST1
+1 NOTE Výzkum: Vilém a jeho uváděný otec Vincenc; Datum 11. 10. 1902 a dům Prostřední Poříčí č. 41 uvádí ST1; ST6 potvrzuje sňatek a shodný dům Vincence před Vilémovým narozením; pravděpodobná matka Antonie Králová.; Dalš
+2 CONC í krok: Najít Vilémův křest 11. 10. 1902 pro Prostřední Poříčí č. 41, doložit oba rodiče přímo; sňatek ST6 již nalezen. Hledat také úmrtí Viléma.; prameny ST1, ST5, ST6
+1 FAMC @F240CA7C0@
+2 STAT challenged
+2 NOTE Vincenc Štěrba: Pravděpodobné (Shodný dům č. 41 a datum sňatku před narozením; ověřit Vilémův rodný zápis.); Antonie Králová / Škrobová / Štěrbová: Pravděpodobné (Doložená manželka Vincence v době před narození
+3 CONC m Viléma, shodné bydliště. Mateřství ověřit vlastním rodným zápisem.)
 1 FAMS @F3DBCEC2C@
-1 FAMC @F119A1371@
-2 NOTE Vincenc Štěrba: Rodinný doklad / údaj
 0 @I119A1371@ INDI
 1 NAME Vincenc /Štěrba/
 1 SEX M
-1 NOTE Vincenc Štěrba; nar. 1871; Rodinný doklad / údaj; Narozen 16. 11. 1871 dle rodinného soupisu. Otec Viléma, syn Fabiána a Antonie podle soupisu; ověřit jednotlivé vazby.
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Prostřední Poříčí
+1 NOTE Vincenc Štěrba; 1871–1941; Doloženo v prameni; Narozen 16. 11. 1871 v Sychotíně (datum potvrzeno v oddacím i úmrtním zápisu). Hrnčířský tovaryš a později dělník; syn Fabiána a Antonie. Sňatek 4. 2. 1902 s Antonií Králo
+2 CONC vou, vdovou po Janu Škrobovi. Zemřel jako vdovec 10. 3. 1941 v Prostředním Poříčí č. 20 ve věku 69 let, 3 měsíců a 22 dní. Vlastní rodný zápis a vazbu k Vilémovi ověřit.
+1 OCCU hrnčířský dělník
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sychotín / Prostřední Poříčí
 1 SOUR @SST1@
 2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 SOUR @SST4@
+2 PAGE Křetín Z 405, 1914–1949, s. 170, sn. 44/73, vlevo druhý zápis
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
 1 BIRT
 2 DATE 16 NOV 1871
-2 NOTE Rodinný doklad / údaj
-2 SOUR @SST1@
-3 PAGE Soupis a rodinné údaje z 28. 12. 2026
-1 NOTE Výzkum: Vincenc, Fabián a Antonie Škrobová (?); ST1 uvádí narození Vincence 16. 11. 1871 a rodiče Fabiána a Antonii. Přesné matriční odkazy i pravopis Antonina rodného příjmení chybí.; Další krok: Najít křest Vincence 1
-2 CONC 6. 11. 1871 v matrikách pro Prostřední Poříčí/Křetín, přečíst rodiče a dům, potom hledat jejich sňatek a křty. Porovnat příjmení Antonie ve více zápisech.; prameny ST1, ST2
+2 PLAC Sychotín
+2 NOTE Doloženo v prameni; Datum a místo podle pozdějších matričních dokladů.
+2 SOUR @SST4@
+3 PAGE Křetín Z 405, 1914–1949, s. 170, sn. 44/73, vlevo druhý zápis
+2 SOUR @SST6@
+3 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 DEAT
+2 DATE 10 MAR 1941
+2 PLAC Prostřední Poříčí č. 20
+2 NOTE Doloženo v prameni; 69 let, 3 měsíce, 22 dní; fibrózní plicní tuberkulóza.
+2 SOUR @SST4@
+3 PAGE Křetín Z 405, 1914–1949, s. 170, sn. 44/73, vlevo druhý zápis
+1 BURI
+2 DATE 12 MAR 1941
+2 NOTE Doloženo v prameni
+2 SOUR @SST4@
+3 PAGE Křetín Z 405, 1914–1949, s. 170, sn. 44/73, vlevo druhý zápis
+1 NOTE Vyznání; Doloženo k datu: 10. 3. 1941; Prostřední Poříčí č. 20; Doloženo v prameni; Katolík podle úmrtní matriky.; Prameny: ST4
+1 NOTE Povolání a společenský stav; Doloženo k datu: 4. 2. 1902; Prostřední Poříčí č. 41; Doloženo v prameni; Hrnčířský tovaryš, svobodný ženich, 30 let.; Prameny: ST6
+1 NOTE Povolání a společenský stav; Doloženo k datu: 10. 3. 1941; Prostřední Poříčí č. 20; Doloženo v prameni; Hrnčířský dělník, vdovec.; Prameny: ST4
+1 NOTE Výzkum: Vincenc, Fabián a Antonie Škrobová (?); ST4 potvrzuje narození Vincence 16. 11. 1871 v Sychotíně a úmrtí 10. 3. 1941; ST6 potvrzuje rodiče Fabiána a Antonii. Fabián zemřel před 4. 2. 1902, Antonie tehdy žila.; Další 
+2 CONC krok: Hledat úmrtí Fabiána mezi lety 1871 a 1902 a Antonie po 4. 2. 1902 v matrikách Sychotína (Kunštát). Najít Vincencovo narození 16. 11. 1871 a přesný dům, potom sňatek rodičů a porovnat Antonino rodné příjmení.; pramen
+2 CONC y ST1, ST2, ST4, ST6
 1 FAMC @F76484D54@
-2 NOTE Fabián Štěrba: Rodinný doklad / údaj; Antonie Škrobová (?): Rodinný doklad / údaj
-1 FAMS @F119A1371@
+2 NOTE Fabián Štěrba: Doloženo v prameni; Antonie Škrobová (?): Doloženo v prameni (Matka jmenována v oddavkách; nejistý pravopis rodného příjmení.)
+1 FAMS @F240CA7C0@
 0 @I6439FD98@ INDI
 1 NAME Fabián /Štěrba/
 1 SEX M
-1 NOTE Fabián Štěrba; 19. století; Rodinný doklad / údaj; V rodinné linii otec Vincence. Sňatek s Antonií, vlastní křest a rodiče dosud nedoloženi.
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): oblast Křetína
+1 NOTE Fabián Štěrba; zemř. před 4. 2. 1902; Doloženo v prameni; Domkář v Sychotíně, katolík; otec Vincence doložen jeho sňatkem ST6. V oddacím zápisu 4. 2. 1902 uveden jako již zemřelý. Přesné narození, úmrtí a sňatek dosud
+2 CONC  neověřeny.
+1 OCCU domkář
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sychotín
 1 SOUR @SST1@
 2 PAGE Soupis a rodinné údaje z 28. 12. 2026
 1 SOUR @SST2@
 2 PAGE Křetín, kniha 392
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 EVEN
+2 TYPE Doložen jako zemřelý
+2 DATE 4 FEB 1902
+2 NOTE Doloženo v prameni; Úmrtí před sňatkem syna; nejde o datum ani místo úmrtí.
+2 SOUR @SST6@
+3 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 NOTE Povolání a společenský stav; Doloženo k datu: 4. 2. 1902; Sychotín; Doloženo v prameni; Domkář v Sychotíně; uveden jako již zemřelý v oddavkách syna.; Prameny: ST6
+1 NOTE Vyznání; Doloženo k datu: 4. 2. 1902; Sychotín; Doloženo v prameni; V oddacím zápisu syna výslovně uveden jako katolík.; Prameny: ST6
+1 NOTE Výzkum: Vincenc, Fabián a Antonie Škrobová (?); ST4 potvrzuje narození Vincence 16. 11. 1871 v Sychotíně a úmrtí 10. 3. 1941; ST6 potvrzuje rodiče Fabiána a Antonii. Fabián zemřel před 4. 2. 1902, Antonie tehdy žila.; Další 
+2 CONC krok: Hledat úmrtí Fabiána mezi lety 1871 a 1902 a Antonie po 4. 2. 1902 v matrikách Sychotína (Kunštát). Najít Vincencovo narození 16. 11. 1871 a přesný dům, potom sňatek rodičů a porovnat Antonino rodné příjmení.; pramen
+2 CONC y ST1, ST2, ST4, ST6
 1 NOTE Výzkum: Návaznost Fabiána na starší Štěrbovy; Sňatky z let 1708–1737 v Křetíně (ST2) jsou pouze vodítka. Přímé propojení s Fabiánem není doloženo.; Další krok: Od Vincencova křtu a sňatku Fabiána postupovat generaci
 2 CONC  po generaci přes narození, sňatky, úmrtí a domovní čísla. Ke starším kandidátům z Křetína 392 přistoupit až po potvrzení mezilehlých generací.; prameny ST1, ST2
 1 FAMS @F76484D54@
 0 @I972E36D7@ INDI
 1 NAME Antonie /Škrobová/
 1 SEX F
-1 NOTE Antonie Škrobová (?); 19. století; K ověření; Uváděná matka Vincence. Pravopis rodného příjmení není ověřen.
-1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): oblast Křetína
+1 NOTE Antonie Škrobová (?); žila 4. 2. 1902; Doloženo v prameni; Matka Vincence, manželka Fabiána, katolička. V sňatku syna ST6 uvedena jako dosud žijící; příjmení pracovně čteno Škrobová, nutno ověřit. Nezaměňovat s Antonií
+2 CONC  Královou, manželkou Vincence.
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Sychotín
 1 SOUR @SST1@
 2 PAGE Soupis a rodinné údaje z 28. 12. 2026
-1 NOTE Výzkum: Vincenc, Fabián a Antonie Škrobová (?); ST1 uvádí narození Vincence 16. 11. 1871 a rodiče Fabiána a Antonii. Přesné matriční odkazy i pravopis Antonina rodného příjmení chybí.; Další krok: Najít křest Vincence 1
-2 CONC 6. 11. 1871 v matrikách pro Prostřední Poříčí/Křetín, přečíst rodiče a dům, potom hledat jejich sňatek a křty. Porovnat příjmení Antonie ve více zápisech.; prameny ST1, ST2
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 EVEN
+2 TYPE Doložena jako žijící
+2 DATE 4 FEB 1902
+2 NOTE Doloženo v prameni
+2 SOUR @SST6@
+3 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 NOTE Vyznání; Doloženo k datu: 4. 2. 1902; Sychotín; Doloženo v prameni; V oddacím zápisu syna výslovně uvedena jako katolička.; Prameny: ST6
+1 NOTE Jméno a jazyk; Doloženo k datu: 4. 2. 1902; Sychotín; Pravděpodobné; Rodné příjmení pracovně čteno Škrobová; ověřit dalším originálem.; Prameny: ST6
+1 NOTE Výzkum: Vincenc, Fabián a Antonie Škrobová (?); ST4 potvrzuje narození Vincence 16. 11. 1871 v Sychotíně a úmrtí 10. 3. 1941; ST6 potvrzuje rodiče Fabiána a Antonii. Fabián zemřel před 4. 2. 1902, Antonie tehdy žila.; Další 
+2 CONC krok: Hledat úmrtí Fabiána mezi lety 1871 a 1902 a Antonie po 4. 2. 1902 v matrikách Sychotína (Kunštát). Najít Vincencovo narození 16. 11. 1871 a přesný dům, potom sňatek rodičů a porovnat Antonino rodné příjmení.; pramen
+2 CONC y ST1, ST2, ST4, ST6
 1 FAMS @F76484D54@
+0 @IB466681C@ INDI
+1 NAME Antonie Králová / Škrobová / /Štěrbová/
+1 SEX F
+1 NOTE Antonie Králová / Škrobová / Štěrbová; 1867–1936; Doloženo v prameni; Narozena 15. 4. 1867 v Křetíně. Vdova po Janu Škrobovi, hrnčíři; sňatek s Vincencem Štěrbou 4. 2. 1902. Zemřela 23. 2. 1936 v Prostředním Poříčí
+2 CONC  č. 20, 68 let, 10 měsíců a 8 dní. Matka Viléma silně pravděpodobná, nikoli zatím doložená jeho rodným zápisem. Sňatek jmenuje její zesnulé rodiče: otec Král (křestní jméno pracovně Bartold/Bartoloměj), domkář v Kř
+2 CONC etíně, a Petronila (rodné příjmení nejisté).
+1 OCCU nádenice
+1 NOTE Obecná lokalita (nikoli místo narození nebo úmrtí): Křetín / Prostřední Poříčí
+1 SOUR @SST5@
+2 PAGE Křetín Z 405, 1914–1949, s. 166, sn. 42/73, vlevo druhý zápis
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 BIRT
+2 DATE 15 APR 1867
+2 PLAC Křetín
+2 NOTE Doloženo v prameni; Datum potvrzeno pozdějšími zápisy.
+2 SOUR @SST5@
+3 PAGE Křetín Z 405, 1914–1949, s. 166, sn. 42/73, vlevo druhý zápis
+2 SOUR @SST6@
+3 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 DEAT
+2 DATE 23 FEB 1936
+2 PLAC Prostřední Poříčí č. 20
+2 NOTE Doloženo v prameni; 68 let, 10 měsíců, 8 dní; zápal plic.
+2 SOUR @SST5@
+3 PAGE Křetín Z 405, 1914–1949, s. 166, sn. 42/73, vlevo druhý zápis
+1 BURI
+2 DATE 25 FEB 1936
+2 NOTE Doloženo v prameni
+2 SOUR @SST5@
+3 PAGE Křetín Z 405, 1914–1949, s. 166, sn. 42/73, vlevo druhý zápis
+1 NOTE Povolání a společenský stav; Doloženo k datu: 4. 2. 1902; Prostřední Poříčí; Doloženo v prameni; Nádenice, vdova po Janu Škrobovi, hrnčíři.; Prameny: ST6
+1 NOTE Vyznání; Doloženo k datu: 23. 2. 1936; Prostřední Poříčí č. 20; Doloženo v prameni; Katolička v úmrtní matrice.; Prameny: ST5
+1 NOTE Jiné; Doloženo k datu: 4. 2. 1902; Křetín; Pravděpodobné; Zesnulí rodiče v oddacím zápisu: domkář Král v Křetíně (křestní jméno pracovně Bartold/Bartoloměj), Petronila, jejíž rodné příjmení neověřeno. Před přip
+2 CONC ojením dalších předků ověřit rodný zápis.; Prameny: ST6
+1 NOTE Výzkum: Vilém a jeho uváděný otec Vincenc; Datum 11. 10. 1902 a dům Prostřední Poříčí č. 41 uvádí ST1; ST6 potvrzuje sňatek a shodný dům Vincence před Vilémovým narozením; pravděpodobná matka Antonie Králová.; Dalš
+2 CONC í krok: Najít Vilémův křest 11. 10. 1902 pro Prostřední Poříčí č. 41, doložit oba rodiče přímo; sňatek ST6 již nalezen. Hledat také úmrtí Viléma.; prameny ST1, ST5, ST6
+1 FAMS @F240CA7C0@
 0 @IF8D533BB@ INDI
 1 NAME Výchozí osoba
 1 SEX U
@@ -2400,15 +2709,51 @@
 2 CONC bydliště; zohlednit nevyjasněnou totožnost Anny.; prameny S4, S3
 1 FAMC @F269F939F@
 2 NOTE Tomáš Salaj: Rodinný doklad / údaj; Anna Gazdová: Rodinný doklad / údaj
+0 @F84E81131@ FAM
+1 HUSB @IB1E918AF@
+1 WIFE @I714012A5@
+1 CHIL @I6862FD02@
+1 NOTE Doloženo v prameni
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 NOTE Josef Bednář: Barbora Bednářová: Doloženo v prameni; Josef Bednář: Doloženo v prameni
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+0 @F1355F7E6@ FAM
+1 HUSB @IB2D15F23@
+1 WIFE @I4A4ED522@
+1 CHIL @I1CD4C125@
+1 NOTE Doloženo v prameni
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 NOTE Terezie Vavrušková: Anna Vavrušková: Doloženo v prameni; Jan Vavruška: Doloženo v prameni
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
 0 @F2332A256@ FAM
 1 HUSB @IAC7E3386@
 1 WIFE @IB13ABB0B@
 1 CHIL @IAD9B514E@
-1 NOTE Doloženo v prameni
+1 MARR
+2 DATE 20 NOV 1877
+2 PLAC Petrov, farnost Sulíkov
+2 NOTE Doloženo v prameni; Ženich 30 let, nevěsta 19 let; otec nevěsty udělil svolení.
+2 SOUR @SH17@
+3 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+2 SOUR @SH20@
+3 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), oddíl Rozsíčka, 28. 6. 1897, s. 60, snímek 81/169, první zápis vlevo
+2 SOUR @SH32@
+3 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+2 SOUR @SH33@
+3 PAGE Římskokatolická farnost Sulíkov, rejstřík oddaných č. 817 (1850–1949), B, snímek 4/42, levá strana, odkaz Petrov s. 39; strana rejstříku neověřena
+1 NOTE Doloženo v prameni; Ženich 30 let, nevěsta 19 let; otec nevěsty udělil svolení.
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
 1 SOUR @SH20@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), oddíl Rozsíčka, 28. 6. 1897, s. 60, snímek 81/169, první zápis vlevo
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+1 SOUR @SH33@
+2 PAGE Římskokatolická farnost Sulíkov, rejstřík oddaných č. 817 (1850–1949), B, snímek 4/42, levá strana, odkaz Petrov s. 39; strana rejstříku neověřena
 1 NOTE Františka Svobodová: Josef Svoboda: Doloženo v prameni; Františka Bednářová: Doloženo v prameni
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
@@ -2423,7 +2768,7 @@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Rozsíčka, s. 13, snímek 57/169, první zápis vpravo roku 1848
 1 SOUR @SH25@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 805 (1786–1849), Rozsíčka, s. 59, snímek 281/305, první vlastní zápis vpravo roku 1824
-1 NOTE Josef Svoboda: Pavel Svoboda: Doloženo v prameni; Terezie: Doloženo v prameni
+1 NOTE Josef Svoboda: Pavel Svoboda: Doloženo v prameni; Terezie Svobodová: Doloženo v prameni
 1 SOUR @SH23@
 2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Rozsíčka, s. 13, snímek 57/169, první zápis vpravo roku 1848
 1 SOUR @SH25@
@@ -2462,16 +2807,38 @@
 1 NOTE Josef Svoboda: Josef Svoboda: Doloženo v prameni; Marie Macháčková: Doloženo v prameni
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
 0 @FB66BE952@ FAM
-1 HUSB @I6862FD02@
 1 WIFE @I1CD4C125@
+1 HUSB @I6862FD02@
 1 CHIL @IB13ABB0B@
+1 MARR
+2 DATE 20 NOV 1849
+2 PLAC Petrov, farnost Sulíkov
+2 NOTE Doloženo v prameni
+2 SOUR @SH17@
+3 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+2 SOUR @SH32@
+3 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+2 SOUR @SH34@
+3 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+2 SOUR @SH35@
+3 PAGE Římskokatolická farnost Sulíkov, rejstřík oddaných č. 815 (1786–1849), snímek 4/130, pravá strana, poslední řádek pod rokem 1849, Petrov, sv. II s. 15
 1 NOTE Doloženo v prameni
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
-1 NOTE Františka Bednářová: Josef Bednář: Doloženo v prameni; Terezie (Vavrušková?): Doloženo v prameni
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
+1 SOUR @SH34@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková
+1 SOUR @SH35@
+2 PAGE Římskokatolická farnost Sulíkov, rejstřík oddaných č. 815 (1786–1849), snímek 4/130, pravá strana, poslední řádek pod rokem 1849, Petrov, sv. II s. 15
+1 NOTE Františka Bednářová: Josef Bednář: Doloženo v prameni; Terezie Vavrušková: Doloženo v prameni
 1 SOUR @SH17@
 2 PAGE Římskokatolická farnost Sulíkov, matrika narozených č. 807 (1875–1914), oddíl Rozsíčka, 5. 11. 1878, snímek 113/247, první zápis vpravo (číslo strany neověřeno)
+1 SOUR @SH32@
+2 PAGE Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová
 0 @FCE56BAD7@ FAM
 1 HUSB @I94C76CF2@
 1 WIFE @IDD8E5BE4@
@@ -2525,7 +2892,7 @@
 1 SOUR @SW1@
 2 PAGE Hradec nad Svitavou, M23-2321, snímek 105/154, pátý zápis vlevo
 1 SOUR @SW2@
-2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+2 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
 1 SOUR @SW3@
 2 PAGE Sklené, snímek 29, zápis 13. 1. 1803
 1 SOUR @SW4@
@@ -2533,7 +2900,7 @@
 1 SOUR @SW6@
 2 PAGE Sklené, M23_2330_Z_Verstorbene_Glaselsdorf_1688-1784.xls, Tabelle1, řádek 516, č. 515
 1 SOUR @SW11@
-2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+2 PAGE Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna
 1 SOUR @SW10@
 2 PAGE Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706
 1 NOTE Anna Walsch: Josef Walsch: Doloženo v prameni; Johanna Fuchs: Doloženo v prameni
@@ -2554,21 +2921,21 @@
 2 PLAC Sklené č. 6
 2 NOTE Pravděpodobné; Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.
 2 SOUR @SW2@
-3 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+3 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
 2 SOUR @SW11@
-3 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+3 PAGE Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna
 1 NOTE Pravděpodobné; Totožnost dvojice s rodiči z kandidátního křtu 1792 je silně pravděpodobná.
 1 SOUR @SW2@
-2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+2 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
 1 SOUR @SW11@
-2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
-1 NOTE Johanna Walsch: Mathias Walsch: Doloženo v prameni; Barbara: Pravděpodobné (Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.)
+2 PAGE Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna
+1 NOTE Johanna Walsch: Mathias Walsch: Doloženo v prameni; Barbara Schestag: Pravděpodobné (Kandidátní křest 1792 jmenuje Barbaru; totožnost s matkou z H5 ověřit.)
 1 SOUR @SH5@
 2 PAGE Sklené, M29-2389, snímek 56/91, str. 107, první řádek vpravo
 1 SOUR @SW11@
-2 PAGE Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+2 PAGE Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna
 1 SOUR @SW2@
-2 PAGE Sklené, snímek 5, zápis 19. 7. 1789
+2 PAGE Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo
 0 @FD603A63C@ FAM
 1 HUSB @IC47CE704@
 1 WIFE @I0EDECB01@
@@ -2893,9 +3260,13 @@
 2 NOTE Doloženo v prameni
 2 SOUR @SK2@
 3 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+2 SOUR @SK5@
+3 PAGE Římskokatolická farnost Sulkovec, matrika zemřelých č. 16269 (1838–1949), Sulkovec, tom III, s. 86, snímek 47/119, horní zápis vlevo, č. 1 roku 1945
 1 NOTE Doloženo v prameni
 1 SOUR @SK2@
 2 PAGE Sulkovec, kniha 16268, str. 50, snímek 32; přepis 28. 12. 2026
+1 SOUR @SK5@
+2 PAGE Římskokatolická farnost Sulkovec, matrika zemřelých č. 16269 (1838–1949), Sulkovec, tom III, s. 86, snímek 47/119, horní zápis vlevo, č. 1 roku 1945
 1 NOTE František Kučera: Josef Kučera: Doloženo v prameni; Josefa Krčilová: Doloženo v prameni
 1 SOUR @SK1@
 2 PAGE Svojanov, sign. 8211, snímek 86, str. 83, č. 3, 29. 4. 1930
@@ -2953,12 +3324,39 @@
 1 HUSB @I6439FD98@
 1 WIFE @I972E36D7@
 1 CHIL @I119A1371@
-1 NOTE Rodinný doklad / údaj
+1 NOTE Doloženo v prameni
 1 SOUR @SST1@
 2 PAGE Soupis a rodinné údaje z 28. 12. 2026
-1 NOTE Vincenc Štěrba: Fabián Štěrba: Rodinný doklad / údaj; Antonie Škrobová (?): Rodinný doklad / údaj
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 NOTE Vincenc Štěrba: Fabián Štěrba: Doloženo v prameni; Antonie Škrobová (?): Doloženo v prameni (Matka jmenována v oddavkách; nejistý pravopis rodného příjmení.)
 1 SOUR @SST1@
 2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+0 @F240CA7C0@ FAM
+1 HUSB @I119A1371@
+1 WIFE @IB466681C@
+1 CHIL @I3DBCEC2C@
+1 MARR
+2 DATE 4 FEB 1902
+2 PLAC Křetín
+2 NOTE Doloženo v prameni; Ženich svobodný, nevěsta vdova po Janu Škrobovi.
+2 SOUR @SST5@
+3 PAGE Křetín Z 405, 1914–1949, s. 166, sn. 42/73, vlevo druhý zápis
+2 SOUR @SST6@
+3 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 NOTE Doloženo v prameni; Ženich svobodný, nevěsta vdova po Janu Škrobovi.
+1 SOUR @SST5@
+2 PAGE Křetín Z 405, 1914–1949, s. 166, sn. 42/73, vlevo druhý zápis
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
+1 NOTE Vilém Štěrba: Vincenc Štěrba: Pravděpodobné (Shodný dům č. 41 a datum sňatku před narozením; ověřit Vilémův rodný zápis.); Antonie Králová / Škrobová / Štěrbová: Pravděpodobné (Doložená manželka Vincence v dob
+2 CONC ě před narozením Viléma, shodné bydliště. Mateřství ověřit vlastním rodným zápisem.)
+1 SOUR @SST1@
+2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+1 SOUR @SST6@
+2 PAGE Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902
 0 @FE0905B2E@ FAM
 1 WIFE @I7E0E4D4C@
 1 HUSB @I4997284D@
@@ -3032,12 +3430,78 @@
 1 NOTE Anna Vahanová: Jozef Vahan: Doloženo v prameni; Johanna Shottová: Doloženo v prameni
 1 SOUR @SG5@
 2 PAGE Huty, DGS 004945131, item 1, snímek 40/175, zápis č. 18
-0 @F119A1371@ FAM
-1 HUSB @I119A1371@
-1 CHIL @I3DBCEC2C@
-1 NOTE Vilém Štěrba: Vincenc Štěrba: Rodinný doklad / údaj
-1 SOUR @SST1@
-2 PAGE Soupis a rodinné údaje z 28. 12. 2026
+0 @SK5@ SOUR
+1 TITL Úmrtí Josefa Kučery 1945
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT Josef Kučera, domkář v Sulkovci, manžel Josefy rozené Krčilové. Úmrtí 17. 1. 1945, pohřeb 20. 1. 1945. V zápisu: narozen 13. 7. 1870 v Damašku, okr. Litomyšl; oddán 6. 10. 1896 v Sulkovci. Vypočtený věk 74 let, 6 měsíců, 
+2 CONC 4 dny, odpovídá rubrice. Číslo domu pracovně čteno 64 (ověřit). Příčina pracovně čtena bronchopneumonie a insuff. cordis; farář Raimund Klabáček (pravopis ověřit). Jméno manželky a přesné datum i místo sňatku se shod
+2 CONC ují s K2, návaznost na otce Františka dokládá K1. Rodný zápis stále hledáme. Originál nahlédnut 1. 1. 2027.
+1 NOTE K5; Římskokatolická farnost Sulkovec, matrika zemřelých č. 16269 (1838–1949), Sulkovec, tom III, s. 86, snímek 47/119, horní zápis vlevo, č. 1 roku 1945; https://www.mza.cz/actapublica/matrika/detail/12476?image=216000010-000253-
+2 CONC 003380-000000-016269-000000-00-00470.jp2
+0 @SH39@ SOUR
+1 TITL Rejstřík úmrtí Josefa Bednáře 1891
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT Bednář Josef, Petrov, 12. 7. 1891, s. 48. Originál H37.
+1 NOTE H39; Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 818 (1850–1949), snímek 5/56, vlevo, 12. 7. 1891, Petrov s. 48; https://www.mza.cz/actapublica/matrika/detail/15468?image=216000010-00253-00000000818-000-000000000-00000
+2 CONC 0818-00050.jp2
+0 @SH38@ SOUR
+1 TITL Rejstřík úmrtí Terezie Bednářové 1881
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT Bednář Terezie, Petrov, 26. 3. 1881, s. 42. Originál H36.
+1 NOTE H38; Římskokatolická farnost Sulíkov, rejstřík zemřelých č. 818 (1850–1949), snímek 4/56, vpravo, 26. 3. 1881, Petrov s. 42; https://www.mza.cz/actapublica/matrika/detail/15468?image=216000010-00253-00000000818-000-000000000-0000
+2 CONC 00818-00040.jp2
+0 @SH37@ SOUR
+1 TITL Úmrtí Josefa Bednáře 1891
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT 12. 7. 1891 úmrtí, 14. 7. pohřeb, Petrov č. 5. Josef Bednář, výměnkář v Petrově, 63 let; příčina „marasmus“. Farář Theodor Vojtek (pracovní čtení). Shoda domu, jména, stavu a věku s H32, H34 a H36. Narození asi 1827
+2 CONC –1828, vlastní rodný zápis chybí.
+1 NOTE H37; Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Petrov, s. 48, snímek 42/131, levá strana, zápis č. 6, 12. 7. 1891; https://www.mza.cz/actapublica/matrika/detail/3661?image=216000010-000253-003368-000
+2 CONC 000-000813-000000-00-B08625-00420.jp2
+0 @SH36@ SOUR
+1 TITL Úmrtí Terezie Bednářové 1881
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT 26. 3. 1881 úmrtí, 28. 3. pohřeb, Petrov č. 5. Terezie, manželka Josefa Bednáře, podsedníka v Petrově, 52 let; příčina pracovně „hlavnička“. Shoda manžela, domu a odhadovaného věku s H32 a H34 potvrzuje totožnost. Naroz
+2 CONC ení asi 1828–1829 podle věku, vlastní rodný zápis chybí.
+1 NOTE H36; Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Petrov, s. 42, snímek 39/131, levá strana, zápis 26. 3. 1881; https://www.mza.cz/actapublica/matrika/detail/3661?image=216000010-000253-003368-000000-000
+2 CONC 813-000000-00-B08625-00390.jp2
+0 @SH35@ SOUR
+1 TITL Rejstřík sňatku Bednářových 1849
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT Rejstříkový řádek 1849: Bednarz Josef und Theresia Wawruschka (historický pravopis, pracovní čtení), Petrov, sv. II, s. 15. Odkazuje na potvrzený původní zápis H34.
+1 NOTE H35; Římskokatolická farnost Sulíkov, rejstřík oddaných č. 815 (1786–1849), snímek 4/130, pravá strana, poslední řádek pod rokem 1849, Petrov, sv. II s. 15; https://www.mza.cz/actapublica/matrika/detail/3662?image=216000010-00
+2 CONC 0253-003368-000000-000815-000000-00-B02063-00040.jp2
+0 @SH34@ SOUR
+1 TITL Sňatek Josefa Bednáře a Terezie Vavruškové 1849
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT 20. 11. 1849 v Petrově. Bednar Josef, 22 let, svobodný katolík, č. 15, nastávající podsedník v Petrově (pracovní čtení angehender Podsedler), manželský syn Josefa Bednáře, sedláka v Hodoníně u Kunštátu a jeho manželky B
+2 CONC arbory, rozené po Františkovi (příjmení neověřeno), z Hodonína. Theresia, 21 let, svobodná katolička, č. 5, manželská dcera Jana Wawruschky, podsedníka v Petrově, a jeho manželky Anny, rozené patrně Halwa (pracovní čtení
+2 CONC ), místo původu nejisté. Oba otci udělili písemné svolení ke sňatku nezletilých dětí, podepsáni Josef Bednář a Johann Wawruschka. Poznámka odkazuje na archivní složku Fach III, fasc. A/849, No 19, 1–4 (pracovní čtení); 
+2 CONC svědci ne zcela přečteni. Věk dává odhady narození asi 1827/1828 (nikoli přesné datum). Shoda se sňatkem dcery H32 20. 11. 1877, dům nevěsty č. 5 a obě jména. Životní data rodičů a sporná rodná příjmení ověřit zvlá
+2 CONC štními zápisy.
+1 NOTE H34; Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 15, snímek 29/169, pravá strana, první zápis, 20. 11. 1849, Josef Bednář a Terezie Vavrušková; https://www.mza.cz/actapublica/matrika/detai
+2 CONC l/3659?image=216000010-000253-003368-000000-000810-000000-00-B08624-00290.jp2
+0 @SH33@ SOUR
+1 TITL Rejstřík sňatku Josefa Svobody a Františky Bednářové 1877
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT Potvrzuje rejstříkový odkaz na vlastní zápis H32.
+1 NOTE H33; Římskokatolická farnost Sulíkov, rejstřík oddaných č. 817 (1850–1949), B, snímek 4/42, levá strana, odkaz Petrov s. 39; strana rejstříku neověřena; https://www.mza.cz/actapublica/matrika/detail/15467?image=216000010-0025
+2 CONC 3-00000000817-000-000000000-000000817-00040.jp2
+0 @SH32@ SOUR
+1 TITL Sňatek Josefa Svobody a Františky Bednářové 1877
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT 20. 11. 1877, Josef Svoboda, 30 let, svobodný katolík, čtvrtláník v Rozsíčce č. 2, manželský syn Josefa Svobody, výměnkáře v Rozsíčce, a Mariany rozené František Macháček z Rozsíčky, oba katolíci, oba naživu. Františ
+2 CONC ka Bednářová, 19 let, svobodná katolička v otcovském domě v Petrově č. 5, manželská dcera Josefa Bednáře, podsedníka v Petrově, a Terezie rozené Vavruška, oba katolíci, oba naživu. Písemné svolení otce Josefa Bednáře 
+2 CONC ke sňatku nezletilé dcery. Svědci Jan Blaha, rolník z Rozsíčky, a Josef (příjmení neověřeno), tkadlec z Petrova. Věk ženicha přibližně odpovídá narození 1847/1848; sňatek rodičů 16. 2. 1848 (H23) je důvodem hledat obě
+2 CONC  možnosti, nikoli odvodit přesný rok. Shoda obou rodičovských dvojic a bydliště s H17 a H20.
+1 NOTE H32; Římskokatolická farnost Sulíkov, matrika oddaných č. 810 (1835–1903), Petrov, s. 39, snímek 41/169, pravá strana, druhý zápis, 20. 11. 1877, Josef Svoboda a Františka Bednářová; https://www.mza.cz/actapublica/matrika/det
+2 CONC ail/3659?image=216000010-000253-003368-000000-000810-000000-00-B08624-00410.jp2
+0 @SH31@ SOUR
+1 TITL Úmrtí Terezie Svobodové 1869
+1 AUTH Moravský zemský archiv v Brně – Acta Publica
+1 TEXT 23. 5. 1869 úmrtí, 25. 5. pohřeb, Rozsíčka č. 2, Terezie, vdova po zemřelém Pavlu Svobodovi, gruntovníku z Rozsíčky, katolička, 74 let; příčina zápal plic. Jméno manžela a dům potvrzují totožnost s H23, H25 a H26. Naroze
+2 CONC ní přibližně 1795 odvozeno z věku, rodné příjmení neudáno.
+1 NOTE H31; Římskokatolická farnost Sulíkov, matrika zemřelých č. 813 (1842–1903), Rozsíčka, s. 23 (pracovní čtení), snímek 118/131, pravá strana, zápis 23. 5. 1869; https://www.mza.cz/actapublica/matrika/detail/3661?image=21600001
+2 CONC 0-000253-003368-000000-000813-000000-00-B08625-01180.jp2
 0 @SH26@ SOUR
 1 TITL Úmrtí Pavla Svobody 1838
 1 AUTH Moravský zemský archiv v Brně – Acta Publica
@@ -3235,8 +3699,9 @@
 0 @SW2@ SOUR
 1 TITL Sňatek Mathese Walsche a Barbary 1789
 1 AUTH FamilySearch
-1 TEXT Mathes Walsch, 26 let, Barbara, 24 let, oba místní; dům č. 6. Věk ženicha se od křtu 1761 liší asi o dva roky, dům odpovídá úmrtnímu zápisu Josefa W6.
-1 NOTE W2; Sklené, snímek 5, zápis 19. 7. 1789; https://www.familysearch.org/ark:/61903/3:1:33SQ-G5D5-PS?i=4
+1 TEXT 19. 7. 1789, č. 6, Mathes Walsch, 26 let, Barbara Schestagin, 24 let, oba katolíci, svobodní, aus Glaslsdorf. Věk ženicha se od křtu 1761 liší asi o dva roky, dům odpovídá W6. Místní příslušnost není nutně rodiště. Čten
+2 CONC í Schestagin potvrzuje W11; svědci pracovně Mathes Neubauer, další čtení ověřit.
+1 NOTE W2; Sklené, matrika oddaných M29-2391, s. 5, snímek 5/90, první zápis vpravo; https://www.familysearch.org/ark:/61903/3:1:33SQ-G5D5-PS?i=4
 0 @SW3@ SOUR
 1 TITL Křest Apollonie Walsch 1803
 1 AUTH FamilySearch
@@ -3284,10 +3749,10 @@
 1 NOTE W10; Sklené, M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls, Tabelle1, řádky 28, 268, 303, 320–321, 606, 630, 661, 706; https://www.matriken.de/wiki/index.php?title=Datei:M23_2321_N_Geburten_Glaselsdorf_1688-1784.xls
 0 @SW11@ SOUR
 1 TITL Kandidátní křest Johanny Walschové 1792
-1 AUTH FamilySearch – dřívější badatelský přepis
-1 TEXT 21. 5. 1792 křest Johanny Walsch, Sklené č. 6, katolické vyznání, otec Mathes Walsch a matka Barbara. Údaj byl přečten při výzkumu 30. 12. 2026; přesný ARK a originální snímek při přenosu nedostupné. Totožnost s matkou z 
-2 CONC H5 je silně pravděpodobná, ne definitivní.
-1 NOTE W11; Sklené, pravděpodobně M29-2389 (1784–1835), snímek 13, pravá strana, šestý zápis
+1 AUTH FamilySearch
+1 TEXT 21. 5. 1792 křest Johanny Walsch, Sklené č. 6, katolická, ženského pohlaví, manželská. Otec Mathes Walsch, matka Barbara Schestagin. Kmotři pravděpodobně Caspar a Anna; příjmení a stavy nejisté. Sloupec Hat getauft neprokazuj
+2 CONC e samostatné narození. Originál ověřen 1. 1. 2027, totožnost s matkou z H5 silně pravděpodobná, ne definitivní.
+1 NOTE W11; Sklené, matrika křtů M29-2389 (1784–1835), snímek 13/91, pravá strana, šestý zápis; strana nezjištěna; https://www.familysearch.org/ark:/61903/3:1:33SQ-G5DP-988H?i=12
 0 @SW12@ SOUR
 1 TITL Úmrtí Mathiase Walsche 1836
 1 AUTH FamilySearch
@@ -3475,6 +3940,30 @@
 1 TEXT Ondřej Štěrba – Růžena Kolářová (1708, Veselka, str. 102); Jan – Mariana Kolářová (1715, Veselka, str. 107); Tomáš – Růžena Škaroupková (1716, Veselka, str. 108); Jan – Veronika Tomášová (1734, Poříčí, str. 12
 2 CONC 2); Josef – Mariana Rektorová (1737, Veselka, str. 123). Neprokázaná návaznost na Fabiána.
 1 NOTE ST2; Křetín, kniha 392
+0 @SST3@ SOUR
+1 TITL Jmenovec Vincenc Štěrba 1864–1922 – vyloučený
+1 AUTH Moravský zemský archiv v Brně
+1 TEXT 29. 4. 1922 zemřel Vincenc Štěrba, zedník, narozen 24. 3. 1864 v Prostředním Poříčí, č. 54; pohřeb 1. 5. 1922, věk 58 let, 1 měsíc, 5 dní, sňatek 13. 6. 1893. Jde o jinou osobu, nikoli hledaného Vincence narozeného 1871.
+1 NOTE ST3; Křetín Z 405, s. 152, sn. 35/73; https://www.mza.cz/actapublica/matrika/detail/13717?image=216000010-000253-003368-000000-000405-000000-00-00350.jp2
+0 @SST4@ SOUR
+1 TITL Úmrtí Vincence Štěrby 1941
+1 AUTH Moravský zemský archiv v Brně
+1 TEXT 10. 3. 1941 úmrtí; 12. 3. pohřeb; Prostřední Poříčí č. 20. Štěrba Vincenc, hrnčířský dělník v Prostředním Poříčí, vdovec; narozen 16. 11. 1871 v Sychotíně; katolík, 69 let 3 měs. 22 dní. Příčina Tuberculosis p
+2 CONC ulmonum fibros. Ohledací list č. 12, kněz Jan Jelínek.
+1 NOTE ST4; Křetín Z 405, 1914–1949, s. 170, sn. 44/73, vlevo druhý zápis; https://www.mza.cz/actapublica/matrika/detail/13717?image=216000010-000253-003368-000000-000405-000000-00-00440.jp2
+0 @SST5@ SOUR
+1 TITL Úmrtí Antonie Štěrbové roz. Králové 1936
+1 AUTH Moravský zemský archiv v Brně
+1 TEXT 23. 2. 1936 úmrtí, 25. 2. pohřeb, Prostřední Poříčí č. 20. Štěrbová Antonie, rozená Králová, manželka Vincence Štěrby, hrnčířského dělníka. Narozena 15. 4. 1867 v Křetíně, sňatek 4. 2. 1902 v Křetíně, katolič
+2 CONC ka, 68 let 10 měs. 8 dní. Pneumonia; ohledací doklad 24. 2. 1936 č. 6, kněz Jan Jelínek.
+1 NOTE ST5; Křetín Z 405, 1914–1949, s. 166, sn. 42/73, vlevo druhý zápis; https://www.mza.cz/actapublica/matrika/detail/13717?image=216000010-000253-003368-000000-000405-000000-00-00420.jp2
+0 @SST6@ SOUR
+1 TITL Sňatek Vincence Štěrby a Antonie Králové 1902
+1 AUTH Moravský zemský archiv v Brně
+1 TEXT 4. 2. 1902. Štěrba Vincenc, hrnčířský tovaryš na Prostředním Poříčí č. 41, manželský syn Fabiána Štěrby, domkáře v Sychotíně, a Antonie, roz. Škrobové (čtení ověřit), oba katolíci, otec zemřel, matka žije; svo
+2 CONC bodný, 30 let, nar. 16. 11. 1871. Král Antonie, nádenice na Prostředním Poříčí, dcera Krále (křestní jméno pracovně Bartold/Bartoloměj), domkáře v Křetíně, a Petronily, rodné příjmení nejisté; vdova po Janu Škrobovi
+2 CONC , hrnčíři v Prostředním Poříčí; rodiče oba zemřeli, katolíci; nevěsta 34 let, nar. 15. 4. 1867. Svědci František Novák a Josef Kotoulek (?) – druhé příjmení ověřit.
+1 NOTE ST6; Křetín O 401, 1845–1904, s. 92, sn. 113/155, první zápis 1902; https://www.mza.cz/actapublica/matrika/detail/3215?image=216000010-000253-003368-000000-000401-000000-00-B02133-01130.jp2
 0 @SS9@ SOUR
 1 TITL WikiTree – vodítka Szalay
 1 AUTH WikiTree

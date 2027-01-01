@@ -4,6 +4,33 @@ export type Translation = readonly [german:string,english:string];
 
 // Czech source labels are keys: changed/unknown source wording falls back to the original.
 const rows = `
+tkadlec / zemědělský dělník / domkář|Weber / Landarbeiter / Häusler|weaver / agricultural labourer / cottager
+Datum a místo uvedeny v úmrtním zápisu, původní rodný zápis dosud chybí.|Datum und Ort im Sterbeeintrag; Geburtseintrag fehlt noch.|Date and place recorded in the death entry; original birth record still missing.
+Shoda s K2 podle manželky a přesného data sňatku.|Übereinstimmung mit K2 durch Ehefrau und genaues Heiratsdatum.|Matches K2 by wife and exact marriage date.
+podsedník|Kleinbauer|smallholder
+19 let při sňatku, přesné datum a místo hledat.|19 Jahre bei der Heirat; Datum und Ort prüfen.|Aged 19 at marriage; verify exact date and place.
+Věk při úmrtí 74 let; odhad, nikoli rodný zápis.|74 Jahre beim Tod; Schätzung, kein Geburtseintrag.|Aged 74 at death; estimate, not a birth entry.
+Vdova po Pavlu Svobodovi, 74 let.|Witwe von Paul Svoboda, 74 Jahre.|Widow of Pavel Svoboda, aged 74.
+22 let při sňatku; přesné datum a místo hledat.|22 Jahre bei der Heirat; Datum und Ort prüfen.|Aged 22 at marriage; verify exact date and place.
+63 let; výměnkář, příčina „marasmus“.|63 Jahre; Ausgedinger, Ursache „marasmus“.|Aged 63; retired farmer, cause “marasmus”.
+21 let při sňatku; přesné datum a místo hledat.|21 Jahre bei der Heirat; Datum und Ort prüfen.|Aged 21 at marriage; verify exact date and place.
+52 let; příčina pracovně „hlavnička“.|52 Jahre; Ursache vorläufig „hlavnička“ gelesen.|Aged 52; cause tentatively read as “hlavnička”.
+hrnčířský dělník|Töpferarbeiter|pottery worker
+Datum a místo podle pozdějších matričních dokladů.|Datum und Ort laut späteren Matrikeleinträgen.|Date and place according to later registers.
+69 let, 3 měsíce, 22 dní; fibrózní plicní tuberkulóza.|69 Jahre, 3 Monate, 22 Tage; fibrotische Lungentuberkulose.|69 years, 3 months, 22 days; fibrotic pulmonary tuberculosis.
+Doložen jako zemřelý|Als verstorben belegt|Recorded as deceased
+Úmrtí před sňatkem syna; nejde o datum ani místo úmrtí.|Tod vor der Heirat des Sohnes; kein Todesdatum oder -ort.|Death before son’s marriage; not the date or place of death.
+Doložena jako žijící|Als lebend belegt|Recorded as alive
+nádenice|Tagelöhnerin|day labourer
+Datum potvrzeno pozdějšími zápisy.|Datum durch spätere Einträge bestätigt.|Date confirmed by later records.
+68 let, 10 měsíců, 8 dní; zápal plic.|68 Jahre, 10 Monate, 8 Tage; Lungenentzündung.|68 years, 10 months, 8 days; pneumonia.
+Shodný dům č. 41 a datum sňatku před narozením; ověřit Vilémův rodný zápis.|Gleiches Haus Nr. 41 und Heirat vor Geburt; Viléms Geburtseintrag prüfen.|Same house no. 41 and marriage before birth; verify Vilém’s birth entry.
+Doložená manželka Vincence v době před narozením Viléma, shodné bydliště. Mateřství ověřit vlastním rodným zápisem.|Belegte Ehefrau Vincencs vor Viléms Geburt, gleicher Wohnort. Mutterschaft durch Geburtseintrag prüfen.|Documented wife of Vincenc before Vilém’s birth, same residence. Verify maternity through his birth entry.
+Matka jmenována v oddavkách; nejistý pravopis rodného příjmení.|Mutter im Heiratseintrag genannt; Schreibweise des Geburtsnamens ungewiss.|Mother named in marriage; spelling of maiden name uncertain.
+Ženich 30 let, nevěsta 19 let; otec nevěsty udělil svolení.|Bräutigam 30, Braut 19; Vater der Braut stimmte zu.|Groom 30, bride 19; bride’s father consented.
+Ženich svobodný, nevěsta vdova po Janu Škrobovi.|Bräutigam ledig, Braut Witwe des Jan Škrob.|Groom unmarried, bride widow of Jan Škrob.
+zemř. před 4. 2. 1902|gest. vor 4.2.1902|died before 4 Feb 1902
+žila 4. 2. 1902|lebte am 4.2.1902|alive 4 Feb 1902
 Věk a dům odpovídají H26, ověřit sňatek.|Alter und Haus stimmen mit H26 überein; Heirat prüfen.|Age and house match H26; verify the marriage.
 37 let, totožnost podporuje H23 a H25.|37 Jahre, Identität durch H23 und H25 gestützt.|37 years old, identity supported by H23 and H25.
 Narození a křest (silně pravděpodobná totožnost)|Geburt und Taufe (sehr wahrscheinliche Identität)|Birth and baptism (highly probable identity)

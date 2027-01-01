@@ -143,6 +143,84 @@
       "complete": false,
       "evidence": "research/death-research.md",
       "note": "Jednotlivý originální záznam H29, totožnost pravděpodobná."
+    },
+    {
+      "id": "sterba-20270101-1",
+      "caseId": "person:vincenc-sterba:death",
+      "branch": "sterba",
+      "book": "MZA:Křetín:405",
+      "to": 44,
+      "date": "2027-01-01",
+      "outcome": "found",
+      "complete": false,
+      "evidence": "research/sterba-2027-01-01.md",
+      "note": "ST4, jednotlivý úmrtní zápis.",
+      "from": 44
+    },
+    {
+      "id": "sterba-20270101-2",
+      "caseId": "person:antonie-kralova:death",
+      "branch": "sterba",
+      "book": "MZA:Křetín:405",
+      "to": 42,
+      "date": "2027-01-01",
+      "outcome": "found",
+      "complete": false,
+      "evidence": "research/sterba-2027-01-01.md",
+      "note": "ST5, jednotlivý úmrtní zápis.",
+      "from": 42
+    },
+    {
+      "id": "sterba-20270101-3",
+      "caseId": "person:vincenc-sterba:death",
+      "branch": "sterba",
+      "book": "MZA:Křetín:405",
+      "to": 35,
+      "date": "2027-01-01",
+      "outcome": "found",
+      "complete": false,
+      "evidence": "research/sterba-2027-01-01.md",
+      "note": "ST3, vyloučený stejnojmenný zedník.",
+      "from": 35
+    },
+    {
+      "id": "sterba-20270101-4",
+      "caseId": "note:sterba-vilem",
+      "branch": "sterba",
+      "book": "MZA:Křetín:401",
+      "to": 114,
+      "date": "2027-01-01",
+      "outcome": "found",
+      "complete": false,
+      "evidence": "research/sterba-2027-01-01.md",
+      "note": "ST6 jednotlivý oddací zápis, další části snímků.",
+      "from": 113
+    },
+    {
+      "id": "sterba-20270101-5",
+      "caseId": "person:vincenc-sterba:death",
+      "branch": "sterba",
+      "book": "MZA:Křetín:413",
+      "to": 28,
+      "date": "2027-01-01",
+      "outcome": "partial",
+      "complete": false,
+      "evidence": "research/sterba-2027-01-01.md",
+      "note": "Rejstříkové odkazy na úmrtí; ne celý snímek.",
+      "from": 27
+    },
+    {
+      "id": "sterba-20270101-6",
+      "caseId": "note:sterba-vilem",
+      "branch": "sterba",
+      "book": "MZA:Křetín:397",
+      "to": 96,
+      "date": "2027-01-01",
+      "outcome": "partial",
+      "complete": false,
+      "evidence": "research/sterba-2027-01-01.md",
+      "note": "Části snímků; vlastní rodný doklad zatím nenalezen.",
+      "from": 93
     }
   ]
 }

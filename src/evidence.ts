@@ -9,6 +9,14 @@ const map=(...excerpts:SourceExcerpt[]):Partial<Source>=>({linkKind:'map',excerp
 // The JPEGs remain in the private research archive; this metadata does not expose a download URL.
 const privateMeisel=(...files:string[]):Partial<Source>=>({linkKind:'record',privateEvidence:{archive:'meisel-matriky-2026-12-31.zip',files:files.map(file=>file+'.jpg')}});
 export const evidence:Record<string,Partial<Source>>={
+ H32:{"linkKind": "record", "privateEvidence": {"archive": "svobodovi-snatek-1877.zip (soukromá Library)", "files": ["weddingOriginalFull.jpg", "weddingOriginalMatch.jpg", "weddingOriginalNote.jpg"]}},
+ H33:{"linkKind": "record", "privateEvidence": {"archive": "svobodovi-snatek-1877.zip (soukromá Library)", "files": ["weddingIndexMatch.jpg"]}},
+ H34:{"linkKind": "record", "privateEvidence": {"archive": "bednarovi-snatek-1849.zip (soukromá Library)", "files": ["b1849bride.jpg", "b1849consent.jpg", "b1849consent2.jpg", "b1849detail.jpg", "b1849full.jpg", "b1849groom.jpg", "b1849parents1.jpg", "b1849row.jpg"]}},
+ H35:{"linkKind": "record", "privateEvidence": {"archive": "bednarovi-snatek-1849.zip (soukromá Library)", "files": ["b1849index.jpg"]}},
+ H36:{"linkKind": "record", "privateEvidence": {"archive": "bednarovi-umrti-1881-1891.zip (soukromá Library)", "files": ["bed-death-39.jpg", "bed-death-39-detail.jpg"]}},
+ H37:{"linkKind": "record", "privateEvidence": {"archive": "bednarovi-umrti-1881-1891.zip (soukromá Library)", "files": ["jbed-death-42.jpg", "jbed-death-42-detail.jpg", "jbed-death-42-crop.jpg"]}},
+ H38:{"linkKind": "record", "privateEvidence": {"archive": "bednarovi-umrti-1881-1891.zip (soukromá Library)", "files": ["bed-index-4.jpg"]}},
+ H39:{"linkKind": "record", "privateEvidence": {"archive": "bednarovi-umrti-1881-1891.zip (soukromá Library)", "files": ["jbed-index-5.jpg"]}},
  D9:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Ducháčkovi',files:['D9_Anna_Duchackova_krest_1774-07-12.jpg']}},
  D10:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Ducháčkovi',files:['D10_kandidat_Jakub_Duchacek_krest_1738-04-07.jpg']}},
  D11:{linkKind:'record',privateEvidence:{archive:'Soukromý archiv rodokmenu – Ducháčkovi',files:['D11_kandidat_Matej_Duchacek_krest_1740-02-03.jpg']}}, 

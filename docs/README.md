@@ -41,3 +41,5 @@ Dokumentace se udržuje spolu s kódem a daty. Pokud se změní způsob zobrazen
 - [Přehled životních údajů a mezer](../research/coverage.md) – generovaný ze zdrojových dat.
 - [Revize podkladů z 31. 12. 2026](../research/data-audit-2026-12-31.md) – přehled doplnění a zbývajících nejistot.
 - [Strojově čitelné CSV](../exports/) a [GEDCOM](../public/rodokmen.ged).
+
+- [Automatizace výzkumu](research-automation.md): plánování, evidence snímků, indexace, audit, statistiky a ochrana souběžných změn.

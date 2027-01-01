@@ -1,0 +1,2 @@
+# Autoritativní genealogická data
+Stávající funkční datový model je jediný zdroj údajů: `src/archive/people.ts`, `relationships.ts`, `sources.ts`, `personNotes.ts`, `src/data.ts` a otevřené otázky v `src/researchNotes.ts`. Webové doplňky `src/webEvidence.ts` jsou odlišeny od potvrzených faktů. Nevytváříme druhou databázi ani neměníme stabilní ID. `npm run archive` generuje GEDCOM, CSV, životní pokrytí a znalostní soubor pro Library; žádný generovaný výstup neopravuj ručně. Výzkumné indexy a protokol pokusů nejsou další autoritativní rodokmen.

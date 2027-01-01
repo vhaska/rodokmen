@@ -1,0 +1,3 @@
+# Indexy matrik
+`records.json` eviduje jednotlivé již přečtené historické záznamy včetně knihy, snímku, odkazu, přepisu/stručného popisu a jistoty čtení. Zdrojový katalog z kanonických dat a webových vodítek je prohledáván automaticky vedle tohoto seznamu. `npm run research:search -- --query "Walsch Sklené"` (všechny slova, normalizovaná diakritika; zkus i historické varianty).
+Přidávej jen doložené řádky z vlastního čtení či autorizovaného indexu, s daty a proveniencí. Jeden zápis smí mít několik osob, nikoli automaticky několik biologických vazeb. Stav čtení neprokazuje identitu předka. Originální své přepisy a přesné citace zachovej; nevytvářej fikce z názvu knihy.

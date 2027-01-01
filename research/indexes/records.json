@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "w2-1789",
+      "book": "FS:Sklené:M29-2391",
+      "frame": 5,
+      "kind": "marriage",
+      "date": "1789-07-19",
+      "place": "Sklené č. 6",
+      "names": [
+        "Mathes Walsch",
+        "Barbara Schestagin",
+        "Barbara Schestag"
+      ],
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G5D5-PS?i=4",
+      "evidence": "research/walsch-2027-01-01.md",
+      "reading": "original",
+      "note": "Přepis historického zápisu W2; příjmení Schestagin. Identita s přímým předkem je samostatná otázka."
+    },
+    {
+      "id": "w11-1792",
+      "book": "FS:Sklené:M29-2389",
+      "frame": 13,
+      "kind": "baptism",
+      "date": "1792-05-21",
+      "place": "Sklené č. 6",
+      "names": [
+        "Johanna Walsch",
+        "Mathes Walsch",
+        "Barbara Schestagin"
+      ],
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G5DP-988H?i=12",
+      "evidence": "research/walsch-2027-01-01.md",
+      "reading": "original",
+      "note": "Křest, nikoli doložené datum narození; totožnost s manželkou učitele ještě ověřit."
+    },
+    {
+      "id": "h26-1838",
+      "book": "MZA:Sulíkov:812",
+      "frame": 158,
+      "kind": "death",
+      "date": "1838-01-07",
+      "place": "Rozsíčka č. 2",
+      "names": [
+        "Paul Swoboda",
+        "Pavel Svoboda"
+      ],
+      "url": "https://www.mza.cz/actapublica/matrika/detail/3660?image=216000010-000253-003368-000000-000812-000000-00-B00151-01580.jp2",
+      "evidence": "research/death-research.md",
+      "reading": "original",
+      "note": "Úmrtí, pohřeb 9. 1. 1838, 37 let; H26."
+    },
+    {
+      "id": "h29-1800",
+      "book": "MZA:Sulíkov:805",
+      "frame": 264,
+      "kind": "birth-baptism",
+      "date": "1800-06-27",
+      "place": "Rozsíčka č. 2",
+      "names": [
+        "Paul Swoboda",
+        "Franz Swoboda",
+        "Magdalena"
+      ],
+      "url": "https://www.mza.cz/actapublica/matrika/detail/3656?image=216000010-000253-003368-000000-000805-000000-00-B02150-02640.jp2",
+      "evidence": "research/death-research.md",
+      "reading": "original",
+      "note": "Narození i křest H29; totožnost s Pavlem Svobodou pravděpodobná, vazba rodičů dosud vyžaduje potvrzení."
+    }
+  ]
+}

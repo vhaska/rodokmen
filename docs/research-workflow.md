@@ -4,11 +4,7 @@
 
 ## 1. Cíl a priority
 
-Budovat doložený vývod přímých biologických předků. Aktuální výzkumné pořadí:
-
-1. Gazdovi/Vahanovi (Huty).
-2. Haške/Haschke (Vítějeves, Sklené a okolí).
-3. Štěrbovi.
+Budovat doložený vývod přímých biologických předků. Aktuální pořadí je v [research/priorities.md](../research/priorities.md) a vybírá je plánovač. Viz [automatizace výzkumu](research-automation.md) a [pravidla pramenů](../research/source-policy.md). Při rozporu mají přednost aktuální AGENTS.md a pravidla pramenů.
 
 Vedlejší osoby se zaznamenávají pouze odděleně, pokud na ně při výzkumu narazíme; samostatný výzkum vedlejších linií není prioritou. Pokud dostupné zdroje vedou do slepé uličky, zaznamenej překážku a přejdi k dalšímu předkovi.
 
@@ -42,7 +38,7 @@ Cizí rodokmen, rejstřík nebo automatický index mohou být vodítky; k potvrz
 - Ponech rodnou formu příjmení a varianty jmen; neopravuj stabilní ID jen kvůli pravopisu.
 - Nevyplňuj fiktivní datum ani automatický věk.
 - Vedlejší příbuzné zapisuj odděleně pouze tehdy, když jsou skutečně identifikováni. Není-li vazba doložená, patří kandidát do výzkumných poznámek.
-- Soukromé skeny a identifikační údaje žijících lidí neveřejně archivuj, nikoliv do veřejných dat ani Git historie.
+- Historické údaje a prameny zpracuj podle aktuálních AGENTS.md; nečekej s textovým nálezem na výřez.
 
 ## 5. Záznam výsledku a pramene
 
@@ -68,7 +64,7 @@ Použitelný výřez / omezení zveřejnění:
 Změněná data a ID pramene:
 ```
 
-Ke každému použitému originálnímu matričnímu dokladu ulož skutečný snímek nebo čitelný výřez do soukromého badatelského archivu; v katalogu uveď soubory, signaturu, přímý odkaz, přepis a jistotu. Do veřejného webu přidej výřez pouze po ověření oprávnění k užití. Bez něj se v katalogu ukazuje přímý odkaz na originál a stav soukromé evidence (`privateEvidence` v `src/evidence.ts`), s filtrem »Se soukromým výřezem«. Prozatímní doklady Meisel–Weiß jsou v `src/webEvidence.ts`, aby byly k dispozici obratem v katalogu i detailu osoby, ale nezasahovaly do přímého vývodu a generovaných exportů před ověřením návaznosti. FamilySearch a Acta Publica vyžadují souhlas vlastníka k veřejné reprodukci; soukromé podklady a odkazy na soukromé úložiště nepatří do veřejného repozitáře.
+Ke každému použitému originálnímu matričnímu dokladu eviduj přesný odkaz, signaturu, přepis a jistotu. Je-li dostupný, ulož snímek nebo čitelný výřez v rodokmenovém archivu. Textové nálezy zveřejňuj nezávisle na dostupnosti reprodukce; obrazové doklady lze zveřejnit podle podmínek zdroje. Katalog podporuje metadata `privateEvidence` v `src/evidence.ts` i veřejné výřezy. Prozatímní vodítka Meisel–Weiß v `src/webEvidence.ts` nejsou automaticky potvrzenými genealogickými vazbami.
 
 ## 6. Technická úprava nálezu
 
@@ -108,7 +104,7 @@ Jednotná archivní citace vychází z doporučení [SOA Hradec Králové, Repro
 
 > Archiv, fond/sbírka, farnost a obec, druh matriky, sign. / kniha č., datum a jméno zápisu, strana/folio, snímek a poloha zápisu. Digitalizát: poskytovatel [cit. RRRR-MM-DD]. Přímý odkaz na snímek: URL.
 
-V katalogu `Prameny` i v detailu osoby je standardizovaná citace, tlačítko *Kopírovat citaci* včetně URL a označení, zda odkaz vede přímo na konkrétní snímek. Filtry *S přesným odkazem na snímek* a *Chybí přesný odkaz na snímek* oddělují dohledatelné snímky od starších neúplných záznamů, rejstříků a sekundárních vodítek. Chybějící datum nahlédnutí, signaturu ani archiv nesmíme domýšlet. Rozšířené archivní údaje pro ověřené prameny jsou uloženy v `src/citations.ts`; jde o citace ve webu, nikoli nově potvrzené genealogické vazby. Soukromé obrázky zůstávají mimo veřejný Git; žádosti a souhlasy eviduje [protokol oprávnění](../research/publication-permissions.md).
+V katalogu `Prameny` i v detailu osoby je standardizovaná citace, tlačítko *Kopírovat citaci* včetně URL a označení, zda odkaz vede přímo na konkrétní snímek. Filtry *S přesným odkazem na snímek* a *Chybí přesný odkaz na snímek* oddělují dohledatelné snímky od starších neúplných záznamů, rejstříků a sekundárních vodítek. Chybějící datum nahlédnutí, signaturu ani archiv nesmíme domýšlet. Rozšířené archivní údaje pro ověřené prameny jsou uloženy v `src/citations.ts`; jde o citace ve webu, nikoli nově potvrzené genealogické vazby. Historické obrazové doklady se zveřejňují podle podmínek zdroje; dosavadní žádosti a souhlasy zachovává [protokol oprávnění](../research/publication-permissions.md).
 
 ## Osobní poznámky a životní kontext
 
@@ -127,7 +123,7 @@ Sčítací arch je doklad stavu domácnosti k rozhodnému dni, ne matrika naroze
 
 ## Soukromý archiv a rychlá znalostní databáze
 
-Po potvrzení soukromé viditelnosti repozitáře lze ukládat originály a výřezy v `private/originals/`. Nejsou importovány frontendem a Pages publikuje pouze `dist/`. Pokud bude repozitář veřejný, soukromé originály do něj nevkládáme. Nové snímky nejsou veřejnými obrázky, ponechávají se pouze přesné citace a přepisy.
+Po potvrzení soukromé viditelnosti repozitáře lze ukládat originály a výřezy v `private/originals/`. Nejsou importovány frontendem a Pages publikuje pouze `dist/`. Pokud bude repozitář veřejný, soukromé originály do něj nevkládáme. Historické obrazové doklady lze zveřejnit podle podmínek zdroje. Nemožnost uložit či publikovat obraz nesmí zdržet ověřené údaje.
 
 `npm run archive` generuje také `exports/rodokmen-pro-chat.md`: souhrnný rejstřík, detail každé osoby a jejích pramenů, vazby, úkoly a protokoly, včetně soukromých textových přepisů. Soubor není ve veřejném buildu ani ve veřejném Git repozitáři; je v .gitignore stejně jako private/originals/. Veřejná CI kontroluje veřejné exporty, nikoli soukromý chatový soubor. Při vytváření úplné lokální verze obnovit soukromé originály z Library, pokud chybí. Při každém významném nálezu obnovit i stejnojmenný soubor v soukromé Library; běžné otázky čerpat nejprve z něj. Není to náhrada originálů a automaticky neřeší identitu sporných osob.
 

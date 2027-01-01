@@ -6,8 +6,16 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "node --experimental-strip-types scripts/validate.mts && node --experimental-strip-types scripts/validate-marriage.mts && node --experimental-strip-types scripts/validate-gedcom.mts && node --experimental-strip-types scripts/archive.mts --check",
-    "archive": "node --experimental-strip-types scripts/archive.mts --write"
+    "test": "node --experimental-strip-types scripts/validate.mts && node --experimental-strip-types scripts/validate-marriage.mts && node --experimental-strip-types scripts/validate-gedcom.mts && node --experimental-strip-types scripts/archive.mts --check && node scripts/validate-research.mjs && node --experimental-strip-types scripts/research.mts check",
+    "archive": "node --experimental-strip-types scripts/archive.mts --write",
+    "research:plan": "node --experimental-strip-types scripts/research.mts plan",
+    "research:stats": "node --experimental-strip-types scripts/research.mts stats",
+    "research:search": "node --experimental-strip-types scripts/research.mts search",
+    "research:coverage": "node --experimental-strip-types scripts/research.mts coverage",
+    "research:record": "node --experimental-strip-types scripts/research.mts record",
+    "research:index": "node --experimental-strip-types scripts/research.mts index",
+    "research:check": "node --experimental-strip-types scripts/research.mts check",
+    "research:guard": "node --experimental-strip-types scripts/research.mts guard"
   },
   "keywords": [],
   "author": "",

@@ -197,3 +197,7 @@ Commit: 6964b68e
 ## 1. 1. 2027 | Walschovi: ověření rodného příjmení Barbary
 - V samostatném [badatelském protokolu](https://github.com/vhaska/rodokmen/blob/356b12b995b9661fba8cb86cd0ea442afd68eb70/research/walsch-2027-01-01.md) zapsána opětovná kontrola originálů W2 a W11: sňatek Mathese Walsche s Barbarou 19. 7. 1789 a křest Johanny 21. 5. 1792, oba ve Skleném č. 6. Oba záznamy podporují čtení rodného příjmení Schestag (Schestagin). Totožnost Johanny s ženou učitele Haschkeho zůstává silně pravděpodobná, samostatná narození a úmrtí obou žen zatím neověřena.
 - Protokol zachycuje také výběrovou kontrolu sňatků Johanny, křtu Barbary a rejstříku úmrtí Svobodových bez bezpečného výsledku. Údaje z protokolu čekají na sjednocení s osobními kartami; nezaměňovat dokumentaci postupu za změnu již doložených vazeb.
+
+## 1. 1. 2027 | Strukturované řízení genealogického výzkumu
+- Zavedeny samostatné priority, živý backlog, pravidla pramenů, evidence konkrétních snímků a jednotlivých indexovaných zápisů, plánovač s rotací větví, statistiky, diagnostika a kontrola počáteční revize. Stávající genealogická data, jejich ID a generované veřejné výstupy se nemění.
+- První doložené pokusy jsou převzaty ze starších protokolů bez tvrzení, že byly celé knihy přečteny. Dokumentace: [automatizace výzkumu](../docs/research-automation.md). Historické protokoly zůstávají součástí výzkumu.

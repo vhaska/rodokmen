@@ -104,6 +104,14 @@
       "issue": 16,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T11:33:39.000Z"
+    },
+    {
+      "caseId": "valentin-schlogel-1718-death-1c695865f73b9cf9",
+      "version": "b6b445419655fcb1",
+      "choice": "confirmed",
+      "issue": 17,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T11:33:56.000Z"
     }
   ]
 }

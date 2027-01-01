@@ -1,4 +1,13 @@
 {
   "schema": 1,
-  "decisions": []
+  "decisions": [
+    {
+      "caseId": "terezie-meisl-birth-baptism-80ee45dcb28d57bb",
+      "version": "d2aa571976b80524",
+      "choice": "confirmed",
+      "issue": 3,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T08:54:40.000Z"
+    }
+  ]
 }

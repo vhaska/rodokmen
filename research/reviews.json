@@ -64,6 +64,14 @@
       "issue": 10,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T09:11:25.000Z"
+    },
+    {
+      "caseId": "pavel-svoboda-rosicka-birth-baptism-7c4b719771e3a6a0",
+      "version": "fa76dab59b88c3ce",
+      "choice": "confirmed",
+      "issue": 11,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T11:32:51.000Z"
     }
   ]
 }

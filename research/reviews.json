@@ -96,6 +96,14 @@
       "issue": 15,
       "reviewer": "vhaska",
       "reviewedAt": "2027-01-01T11:33:32.000Z"
+    },
+    {
+      "caseId": "mathias-walsch-baptism-d69bbef132acdf2d",
+      "version": "4763d03bed0d229e",
+      "choice": "confirmed",
+      "issue": 16,
+      "reviewer": "vhaska",
+      "reviewedAt": "2027-01-01T11:33:39.000Z"
     }
   ]
 }
